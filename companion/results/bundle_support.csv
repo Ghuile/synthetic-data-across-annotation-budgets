@@ -1,0 +1,401 @@
+grouping,bundle,family,tier,report_id,endpoints,required,result,archive,extraction,real_support,assisted_support,real_min,assisted_min,real_passing,assisted_passing,missing_coordinates,any_smaller,identical,lower,at,above,no_at_or_above
+original,AeroScapes-SkyScenes-FT,RPT-S-feeb289d4590d1957af1,practical_only,RPT-S-feeb289d4590d1957af1,9,9,smaller,archival,preprint,5|10|25|50|100,5|10|25|50|100,100,50,100,50|100,,1,1,1,1,0,0
+original,AeroScapes-SkyScenes-JT,RPT-S-feeb289d4590d1957af1,qualified,RPT-S-feeb289d4590d1957af1,9,9,smaller,archival,preprint,5|10|25|50|100,5|10|25|50|100,100,25,100,25|50|100,,1,1,1,1,0,0
+original,AeroScapes-SynDrone-FT,RPT-S-feeb289d4590d1957af1,practical_only,RPT-S-feeb289d4590d1957af1,9,9,smaller,archival,preprint,5|10|25|50|100,5|10|25|50|100,100,50,100,50|100,,1,1,1,1,0,0
+original,AeroScapes-SynDrone-JT,RPT-S-feeb289d4590d1957af1,qualified,RPT-S-feeb289d4590d1957af1,9,9,smaller,archival,preprint,5|10|25|50|100,5|10|25|50|100,100,10,100,10|25|50|100,,1,1,1,1,0,0
+original,CDI-PASCAL VOC2012-Synthetic foregrounds on real backgrounds,STU-9c6f3fa69e440fdf58ad,practical_only,RPT-f4687dc3bf65d135b232,2,2,smaller,preprint,preprint,20|200|1464,20|200,1464,200,1464,200,,1,0,1,0,0,1
+original,CDI-PASCAL VOC2012-mixed synthetic plus real,STU-9c6f3fa69e440fdf58ad,practical_only,RPT-f4687dc3bf65d135b232,2,2,smaller,preprint,preprint,20|200|1464,20|200|1464,1464,20,1464,20|200|1464,,1,1,1,1,0,0
+original,CDI-PASCAL VOC2012-real copy-paste,STU-9c6f3fa69e440fdf58ad,practical_only,RPT-f4687dc3bf65d135b232,2,2,shortfall,preprint,preprint,20|200|1464,20|200,1464,,1464,,,0,0,1,0,0,1
+original,DAFormer-AeroScapes-SkyScenes-FT,RPT-S-feeb289d4590d1957af1,practical_only,RPT-S-feeb289d4590d1957af1,9,9,shortfall,archival,preprint,5|10|25|50|100,5|10|25|50|100,100,,100,,,1,1,1,1,0,0
+original,DAFormer-AeroScapes-SkyScenes-JT,RPT-S-feeb289d4590d1957af1,qualified,RPT-S-feeb289d4590d1957af1,9,9,same,archival,preprint,5|10|25|50|100,5|10|25|50|100,100,100,100,100,,1,1,1,1,0,0
+original,DAFormer-AeroScapes-SynDrone-FT,RPT-S-feeb289d4590d1957af1,practical_only,RPT-S-feeb289d4590d1957af1,9,9,shortfall,archival,preprint,5|10|25|50|100,5|10|25|50|100,100,,100,,,1,1,1,1,0,0
+original,DAFormer-AeroScapes-SynDrone-JT,RPT-S-feeb289d4590d1957af1,qualified,RPT-S-feeb289d4590d1957af1,9,9,shortfall,archival,preprint,5|10|25|50|100,5|10|25|50|100,100,,100,,,1,1,1,1,0,0
+original,DAFormer-UAVid-SkyScenes-FT,RPT-S-feeb289d4590d1957af1,practical_only,RPT-S-feeb289d4590d1957af1,8,8,same,archival,archival|preprint,10|20|50|100|200,10|20|50|100|200,200,200,200,200,,1,1,1,1,0,0
+original,DAFormer-UAVid-SkyScenes-JT,RPT-S-feeb289d4590d1957af1,qualified,RPT-S-feeb289d4590d1957af1,8,8,shortfall,archival,archival|preprint,10|20|50|100|200,10|20|50|100|200,200,,200,,,1,1,1,1,0,0
+original,DAFormer-UAVid-SynDrone-FT,RPT-S-feeb289d4590d1957af1,practical_only,RPT-S-feeb289d4590d1957af1,8,8,same,archival,preprint,10|20|50|100|200,10|20|50|100|200,200,200,200,200,,1,1,1,1,0,0
+original,DAFormer-UAVid-SynDrone-JT,RPT-S-feeb289d4590d1957af1,qualified,RPT-S-feeb289d4590d1957af1,8,8,shortfall,archival,preprint,10|20|50|100|200,10|20|50|100|200,200,,200,,,0,1,1,1,0,0
+original,FIVES-ABD,STU-d276e83f8e333e368118,practical_only,Aranya2026SRASeg,2,2,smaller,preprint,preprint,28|56,28|56,56,28,56,28|56,,1,1,1,1,0,0
+original,FIVES-BCP,STU-d276e83f8e333e368118,practical_only,Aranya2026SRASeg,2,2,smaller,preprint,preprint,28|56,28|56,56,28,56,28|56,,1,1,1,1,0,0
+original,FIVES-CGS,STU-d276e83f8e333e368118,practical_only,Aranya2026SRASeg,2,2,smaller,preprint,preprint,28|56,28|56,56,28,56,28|56,,1,1,1,1,0,0
+original,FIVES-CrossMatch,STU-d276e83f8e333e368118,practical_only,Aranya2026SRASeg,2,2,smaller,preprint,preprint,28|56,28|56,56,28,56,28|56,,1,1,1,1,0,0
+original,FIVES-DiffRect,STU-d276e83f8e333e368118,practical_only,Aranya2026SRASeg,2,2,smaller,preprint,preprint,28|56,28|56,56,28,56,28|56,,1,1,1,1,0,0
+original,FIVES-SRA-Seg,STU-d276e83f8e333e368118,practical_only,Aranya2026SRASeg,2,2,smaller,preprint,preprint,28|56,28|56,56,28,56,28|56,,1,1,1,1,0,0
+original,Karam-GAN,RPT-S-c79cab0580d73a356ce0,practical_only,RPT-S-c79cab0580d73a356ce0,2,2,same,archival,archival,140|560,140|560,560,560,560,560,,1,1,1,1,0,0
+original,Karam-NoGAN,RPT-S-c79cab0580d73a356ce0,practical_only,RPT-S-c79cab0580d73a356ce0,2,2,same,archival,archival,140|560,140|560,560,560,560,560,,0,1,1,1,0,0
+original,LowData-0,RPT-S-3500d6f007b779ef5a89,practical_only,RPT-S-3500d6f007b779ef5a89,2,2,same,preprint,preprint,8|24,8|24,24,24,24,24,,0,1,1,1,0,0
+original,LowData-1,RPT-S-3500d6f007b779ef5a89,practical_only,RPT-S-3500d6f007b779ef5a89,2,2,same,preprint,preprint,8|24,8|24,24,24,24,24,,0,1,1,1,0,0
+original,LowData-2,RPT-S-3500d6f007b779ef5a89,practical_only,RPT-S-3500d6f007b779ef5a89,2,2,same,preprint,preprint,8|24,8|24,24,24,24,24,,0,1,1,1,0,0
+original,MPAD-COCO,RPT-S-134267e137ced775126a,practical_only,RPT-S-134267e137ced775126a,3,3,smaller,archival,archival,1|2|3|5,1|2|3|5,5,1,5,1|2|3|5,,1,1,1,1,0,0
+original,ODG-Underwater-YOLOv5s-GeoDiffusion-5000,RPT-S-ed3566ce57a7cfdf7ff7,qualified,RPT-S-ed3566ce57a7cfdf7ff7,2,2,shortfall,archival,archival,200|1000,200|1000,1000,,1000,,,0,1,1,1,0,0
+original,ODG-Underwater-YOLOv5s-ODGENunfiltered-5000,RPT-S-ed3566ce57a7cfdf7ff7,qualified,RPT-S-ed3566ce57a7cfdf7ff7,2,2,unassessed,unassessed,archival,1000,1000,,,,,real@200|assisted@200,0,,,,,
+original,ODG-Underwater-YOLOv5s-ReCo-5000,RPT-S-ed3566ce57a7cfdf7ff7,qualified,RPT-S-ed3566ce57a7cfdf7ff7,2,2,shortfall,archival,archival,200|1000,200|1000,1000,,1000,,,0,1,1,1,0,0
+original,ODG-Underwater-YOLOv7-GeoDiffusion-5000,RPT-S-ed3566ce57a7cfdf7ff7,qualified,RPT-S-ed3566ce57a7cfdf7ff7,2,2,same,archival,archival,200|1000,200|1000,1000,1000,1000,1000,,0,1,1,1,0,0
+original,ODG-Underwater-YOLOv7-ODGENunfiltered-5000,RPT-S-ed3566ce57a7cfdf7ff7,qualified,RPT-S-ed3566ce57a7cfdf7ff7,2,2,unassessed,unassessed,archival,1000,1000,,,,,real@200|assisted@200,0,,,,,
+original,ODG-Underwater-YOLOv7-ReCo-5000,RPT-S-ed3566ce57a7cfdf7ff7,qualified,RPT-S-ed3566ce57a7cfdf7ff7,2,2,same,archival,archival,200|1000,200|1000,1000,1000,1000,1000,,0,1,1,1,0,0
+original,P129-R4-MF,STU-db25a2743d1949e77141,practical_only,RPT-8ca925f3c4d955053ec9,4,4,unassessed,unassessed,archival,1,0.002|0.005|0.01,,,1,,assisted@0.001|assisted@0.003|assisted@0.004|assisted@0.05|assisted@0.1|assisted@0.5|assisted@1,1,,,,,
+original,P129-R4-MFprime,STU-db25a2743d1949e77141,practical_only,RPT-8ca925f3c4d955053ec9,4,4,shortfall,archival,archival,1,0.002|0.005|0.01,1,,1,,,1,0,1,0,0,1
+original,P129-R4-MM,STU-db25a2743d1949e77141,qualified,RPT-8ca925f3c4d955053ec9,4,4,unassessed,unassessed,archival,1,0.002|0.005|0.01,,,1,,assisted@0.001|assisted@0.003|assisted@0.004|assisted@0.05|assisted@0.1|assisted@0.5|assisted@1,1,,,,,
+original,R3-0a89c0c0704b4be2f2fa,STU-da42d02be14c81a9c6ee,practical_only,peng-active-synthesis-2021-2024,3,3,same,preprint,preprint,1|10|50|100,1|10|50|100,100,100,100,100,,1,1,1,1,0,0
+original,R3-0ff8e01c30be15060b90,STU-1be21a7d487a678f5a04,practical_only,quattrocchi2023ppe,3,3,shortfall,archival,archival,10|25|50|75|100,10|25|50|75|100,100,,100,,,1,1,1,1,0,0
+original,R3-103eb9c9b7cbda023586,RPT-S-d9a29ba93927ac93e2e7,practical_only,RPT-S-d9a29ba93927ac93e2e7,11,21,unassessed,unassessed,preprint,,,,,,,real@5000|real@10600|assisted@5000,1,,,,,
+original,R3-1e5027e1a9a4c8a41bf7,STU-f8de917d4a1338ff61d1,practical_only,shermeyer2021,3,3,shortfall,archival,archival,100,10,100,,100,,,0,0,1,0,0,1
+original,R3-1ecd6666dc2b6816675c,STU-f8de917d4a1338ff61d1,practical_only,shermeyer2021,6,6,shortfall,archival,archival,100,10,100,,100,,,0,0,1,0,0,1
+original,R3-23d2c3192eb486ea3793,STU-da42d02be14c81a9c6ee,practical_only,peng-active-synthesis-2021-2024,3,3,same,preprint,preprint,1|2|5|10|20|50|75|100,1|2|5|10|20|50|75|100,100,100,100,100,,1,1,1,1,0,0
+original,R3-28a53952095aa2b1498a,STU-c1ee6ccbaea154bb6e64,practical_only,SEG-WU2023,14,21,unassessed,unassessed,archival,,,,,,,real@5000|real@11500|assisted@5000,1,,,,,
+original,R3-2d4f54994b38370ca9e8,STU-0c3ad2ff48cee32bc21d,practical_only,DET-GEO2017,6,6,unassessed,unassessed,archival,100,1|10|50|100,,,100,,real@1|real@10|real@50,1,,,,,
+original,R3-355b7919d4e18c2bca5d,STU-da42d02be14c81a9c6ee,practical_only,peng-active-synthesis-2021-2024,3,3,same,preprint,preprint,1|10|50|100,1|10|50|100,100,100,100,100,,1,1,1,1,0,0
+original,R3-36bd42539ee5f4d87fd8,STU-853f1065198fcbae77f2,practical_only,dwibedi2017,7,7,smaller,archival,archival,10|40|70|100,10|40|70|100,100,70,100,70|100,,1,1,1,1,0,0
+original,R3-3befe1be11b92bec2419,RPT-S-783e13962ee5964bca4a,practical_only,RPT-S-783e13962ee5964bca4a,14,21,unassessed,unassessed,preprint,,,,,,,real@10600|assisted@5000,1,,,,,
+original,R3-4d99b87f0eab369c14f4,RPT-S-c0067a85cb6c88dc615f,practical_only,RPT-S-c0067a85cb6c88dc615f,12,12,shortfall,archival,archival,11500,5000|11500,11500,,11500,,,1,0,1,1,0,0
+original,R3-4ecf145272cc3fbba531,RPT-S-78be76a553caeea964c4,practical_only,RPT-S-78be76a553caeea964c4,2,2,smaller,preprint,preprint,10|25|50|100,10|25|50|100,100,25,100,25|50|100,,1,1,1,1,0,0
+original,R3-52fcc9f5800af8898c8a,STU-da42d02be14c81a9c6ee,practical_only,peng-active-synthesis-2021-2024,3,3,smaller,preprint,preprint,1|10|50|100,1|10|50|100,100,50,100,50|100,,1,1,1,1,0,0
+original,R3-5683e8b5b62639cbdaf6,RPT-S-c0067a85cb6c88dc615f,practical_only,RPT-S-c0067a85cb6c88dc615f,12,12,shortfall,archival,archival,11500,5000|11500,11500,,11500,,,1,0,1,1,0,0
+original,R3-5936ed1314fb0714f7fe,STU-1bfc86b6104931f75578,practical_only,synsur2026,4,4,shortfall,preprint,preprint,100,25|50|75,100,,100,,,0,0,1,0,0,1
+original,R3-5db793a2618e945f747a,STU-da42d02be14c81a9c6ee,practical_only,peng-active-synthesis-2021-2024,3,3,shortfall,preprint,preprint,5|10|20|50|75|100,5|10|20|50|75|100,100,,100,,,1,1,1,1,0,0
+original,R3-648a64da4f16db8b3db0,STU-da42d02be14c81a9c6ee,practical_only,peng-active-synthesis-2021-2024,3,3,smaller,preprint,preprint,1|2|5|10|20|50|75,1|2|5|10|20|50|75,75,50,75,50|75,,1,1,1,1,0,0
+original,R3-6c87976b863483d14a31,RPT-S-d9a29ba93927ac93e2e7,practical_only,RPT-S-d9a29ba93927ac93e2e7,11,21,unassessed,unassessed,preprint,,,,,,,real@10600|assisted@5000,1,,,,,
+original,R3-7a898812084c922bc013,STU-c1ee6ccbaea154bb6e64,practical_only,SEG-WU2023,3,3,smaller,archival,archival,1500|3000,1500,3000,1500,3000,1500,,1,0,1,0,0,1
+original,R3-88d37d0437aacce3d182,STU-da42d02be14c81a9c6ee,practical_only,peng-active-synthesis-2021-2024,3,3,same,preprint,preprint,1|10|50|100,1|10|50|100,100,100,100,100,,1,1,1,1,0,0
+original,R3-893d42afd1e1ebd591c7,RPT-S-28f7597b905dbb49ff13,practical_only,RPT-S-28f7597b905dbb49ff13,9,9,shortfall,preprint,preprint,1|5|50|200|1000,1|5|50|200|1000,1000,,1000,,,1,1,1,1,0,0
+original,R3-9a326870f10d056f467a,STU-da42d02be14c81a9c6ee,practical_only,peng-active-synthesis-2021-2024,3,3,smaller,preprint,preprint,1|2|5|10|20|50|75|100,1|2|5|10|20|50|75|100,100,75,100,75|100,,1,1,1,1,0,0
+original,R3-9c8bd860c71da150031e,STU-0c3ad2ff48cee32bc21d,practical_only,DET-GEO2017,12,12,unassessed,unassessed,archival,100,1|10|50|100,,,100,50|100,real@1|real@10|real@50,1,,,,,
+original,R3-a4a25539c69bb4d3fb65,STU-da42d02be14c81a9c6ee,practical_only,peng-active-synthesis-2021-2024,3,3,smaller,preprint,preprint,1|2|5|10|20|50|75,1|2|5|10|20|50|75,75,50,75,50|75,,1,1,1,1,0,0
+original,R3-a4b17d68f93396d7f8ee,STU-da42d02be14c81a9c6ee,practical_only,peng-active-synthesis-2021-2024,3,3,shortfall,preprint,preprint,5|10|20|50|75,5|10|20|50|75,75,,75,,,0,1,1,1,0,0
+original,R3-a589ed9d34a43279e0ac,RPT-S-c0067a85cb6c88dc615f,practical_only,RPT-S-c0067a85cb6c88dc615f,12,12,shortfall,archival,archival,11500,5000|11500,11500,,11500,,,1,0,1,1,0,0
+original,R3-a6bd0d038e7256bdf436,STU-1bfc86b6104931f75578,practical_only,synsur2026,4,4,shortfall,preprint,preprint,100,25|50|75,100,,100,,,1,0,1,0,0,1
+original,R3-a90580eb3d030b7ae3a5,STU-0c3ad2ff48cee32bc21d,practical_only,DET-GEO2017,12,12,unassessed,unassessed,archival,100,1|10|50|100,,,100,,real@1|real@10|real@50,1,,,,,
+original,R3-b2264e6efdcfe531993a,STU-0c3ad2ff48cee32bc21d,practical_only,DET-GEO2017,6,6,unassessed,unassessed,archival,100,1|10|50|100,,,100,50|100,real@1|real@10|real@50,1,,,,,
+original,R3-b9d33f631cc675abd84f,STU-c1ee6ccbaea154bb6e64,practical_only,SEG-WU2023,3,3,smaller,archival,archival,3000,1500,3000,1500,3000,1500,,1,0,1,0,0,1
+original,R3-c991793cb95a6e7545e7,STU-c1ee6ccbaea154bb6e64,practical_only,SEG-WU2023,14,21,unassessed,unassessed,archival,,,,,,,real@11500|assisted@5000,1,,,,,
+original,R3-cc8eb22d9b5cf54dda45,STU-1bfc86b6104931f75578,practical_only,synsur2026,4,4,shortfall,preprint,preprint,100,25|50|75,100,,100,,,0,0,1,0,0,1
+original,R3-d46983aed937a0e14ebe,RPT-S-78be76a553caeea964c4,practical_only,RPT-S-78be76a553caeea964c4,20,20,shortfall,preprint,preprint,10|25|50|100,10|25|50|100,100,,100,,,1,1,1,1,0,0
+original,R3-d6e7183fbe7407d4e99c,STU-b96050893e394ccb13dc,practical_only,SEG-DATASETDM2023,6,21,unassessed,unassessed,archival,,,,,,,real@100|real@10600|assisted@100|assisted@10600,1,,,,,
+original,R3-e2d60da48dab55d609a6,RPT-S-783e13962ee5964bca4a,practical_only,RPT-S-783e13962ee5964bca4a,14,21,unassessed,unassessed,preprint,,,,,,,real@5000|real@10600|assisted@5000,1,,,,,
+original,R3-f85347859b727c199250,STU-9c6f3fa69e440fdf58ad,practical_only,RPT-f4687dc3bf65d135b232,12,12,shortfall,preprint,preprint,100,10|40|70|100,100,,100,,,1,0,1,1,0,0
+original,Recipe-scratch-replace,RPT-S-a89dd8a5e81b765d45f5,qualified,RPT-S-a89dd8a5e81b765d45f5,5,5,shortfall,archival,archival,1,0.05|0.1|0.2|0.25|0.5|0.75,1,,1,,,0,0,1,0,0,1
+original,Recipe-transfer-replace,RPT-S-a89dd8a5e81b765d45f5,qualified,RPT-S-a89dd8a5e81b765d45f5,5,5,shortfall,archival,archival,1,0.05|0.1|0.2|0.25|0.5|0.75,1,,1,,,0,0,1,0,0,1
+original,Rein-UAVid-SkyScenes-FT,RPT-S-feeb289d4590d1957af1,practical_only,RPT-S-feeb289d4590d1957af1,8,8,shortfall,archival,archival|preprint,10|20|50|100|200,10|20|50|100|200,200,,200,,,1,1,1,1,0,0
+original,Rein-UAVid-SkyScenes-JT,RPT-S-feeb289d4590d1957af1,qualified,RPT-S-feeb289d4590d1957af1,8,8,shortfall,archival,archival|preprint,10|20|50|100|200,10|20|50|100|200,200,,200,,,1,1,1,1,0,0
+original,SimCS-both,STU-6f1c0b24b5011878980d,practical_only,RPT-e9007ee76cb214fef5a2,2,2,shortfall,preprint,preprint,3000,300,3000,,3000,,,0,0,1,0,0,1
+original,UAVid-SkyScenes-FT,RPT-S-feeb289d4590d1957af1,practical_only,RPT-S-feeb289d4590d1957af1,8,8,same,archival,archival|preprint,10|20|50|100|200,10|20|50|100|200,200,200,200,200,,1,1,1,1,0,0
+original,UAVid-SkyScenes-JT,RPT-S-feeb289d4590d1957af1,qualified,RPT-S-feeb289d4590d1957af1,8,8,smaller,archival,archival|preprint,10|20|50|100|200,10|20|50|100|200,200,100,200,100,,1,1,1,1,0,0
+original,UAVid-SynDrone-FT,RPT-S-feeb289d4590d1957af1,practical_only,RPT-S-feeb289d4590d1957af1,8,8,shortfall,archival,preprint,10|20|50|100|200,10|20|50|100|200,200,,200,,,0,1,1,1,0,0
+original,UAVid-SynDrone-JT,RPT-S-feeb289d4590d1957af1,qualified,RPT-S-feeb289d4590d1957af1,8,8,shortfall,archival,preprint,10|20|50|100|200,10|20|50|100|200,200,,200,,,1,1,1,1,0,0
+original,anysynth-coco-acp,RPT-S-e18780cf14ed6310e3f1,qualified,RPT-S-e18780cf14ed6310e3f1,3,3,shortfall,preprint,preprint,10|30,10|30,30,,30,,,0,1,1,1,0,0
+original,anysynth-coco-gligen,RPT-S-e18780cf14ed6310e3f1,qualified,RPT-S-e18780cf14ed6310e3f1,3,3,same,preprint,preprint,10|30,10|30,30,30,30,30,,0,1,1,1,0,0
+original,anysynth-coco-instdiff,RPT-S-e18780cf14ed6310e3f1,qualified,RPT-S-e18780cf14ed6310e3f1,3,3,same,preprint,preprint,10|30,10|30,30,30,30,30,,0,1,1,1,0,0
+original,anysynth-coco-llm-nofilter,RPT-S-e18780cf14ed6310e3f1,qualified,RPT-S-e18780cf14ed6310e3f1,3,3,same,preprint,preprint,10|30,10|30,30,30,30,30,,0,1,1,1,0,0
+original,anysynth-coco-llm-position,RPT-S-e18780cf14ed6310e3f1,qualified,RPT-S-e18780cf14ed6310e3f1,3,3,same,preprint,preprint,10|30,10|30,30,30,30,30,,0,1,1,1,0,0
+original,anysynth-coco-llm-quality,RPT-S-e18780cf14ed6310e3f1,qualified,RPT-S-e18780cf14ed6310e3f1,3,3,same,preprint,preprint,10|30,10|30,30,30,30,30,,0,1,1,1,0,0
+original,anysynth-coco-llm-raw,RPT-S-e18780cf14ed6310e3f1,qualified,RPT-S-e18780cf14ed6310e3f1,3,3,shortfall,preprint,preprint,10|30,10|30,30,,30,,,0,1,1,1,0,0
+original,anysynth-coco-ours,RPT-S-e18780cf14ed6310e3f1,qualified,RPT-S-e18780cf14ed6310e3f1,3,3,same,preprint,preprint,10|30,10|30,30,30,30,30,,0,1,1,1,0,0
+original,anysynth-coco-random,RPT-S-e18780cf14ed6310e3f1,qualified,RPT-S-e18780cf14ed6310e3f1,3,3,same,preprint,preprint,10|30,10|30,30,30,30,30,,0,1,1,1,0,0
+original,cell-RT-DETR-l-fixed 5000 replacement,RPT-S-f01b36563e21a4e58f0f,practical_only,RPT-S-f01b36563e21a4e58f0f,3,3,shortfall,preprint,preprint,5000,2500|3500|4500,5000,,5000,,,1,0,1,0,0,1
+original,cell-RT-DETR-x-fixed 5000 replacement,RPT-S-f01b36563e21a4e58f0f,practical_only,RPT-S-f01b36563e21a4e58f0f,3,3,shortfall,preprint,preprint,5000,2500|3500|4500,5000,,5000,,,0,0,1,0,0,1
+original,cell-YOLOv8m-fixed 5000 replacement,RPT-S-f01b36563e21a4e58f0f,practical_only,RPT-S-f01b36563e21a4e58f0f,3,3,shortfall,preprint,preprint,5000,2500|3500|4500,5000,,5000,,,0,0,1,0,0,1
+original,cell-YOLOv8s-fixed 5000 replacement,RPT-S-f01b36563e21a4e58f0f,practical_only,RPT-S-f01b36563e21a4e58f0f,3,3,shortfall,preprint,preprint,5000,2500|3500|4500,5000,,5000,,,1,0,1,0,0,1
+original,cell-YOLOv8x-fixed 5000 replacement,RPT-S-f01b36563e21a4e58f0f,practical_only,RPT-S-f01b36563e21a4e58f0f,3,3,shortfall,preprint,preprint,5000,2500|3500|4500,5000,,5000,,,0,0,1,0,0,1
+original,cell-YOLOv9c-fixed 5000 replacement,RPT-S-f01b36563e21a4e58f0f,practical_only,RPT-S-f01b36563e21a4e58f0f,3,3,shortfall,preprint,preprint,5000,2500|3500|4500,5000,,5000,,,0,0,1,0,0,1
+original,cell-YOLOv9e-fixed 5000 replacement,RPT-S-f01b36563e21a4e58f0f,practical_only,RPT-S-f01b36563e21a4e58f0f,3,3,shortfall,preprint,preprint,5000,2500|3500|4500,5000,,5000,,,1,0,1,0,0,1
+original,fang-coco-dino,STU-bf273625197e1986a916,qualified,fang2024,3,3,shortfall,archival,archival,5|10|30,5|10|30,30,,30,,,0,1,1,1,0,0
+original,fang-coco-yolox,STU-bf273625197e1986a916,qualified,fang2024,3,3,unassessed,unassessed,archival,5|10|30,5|10,,,30,,assisted@30,0,,,,,
+original,fang-coco-yolox-canny,STU-bf273625197e1986a916,qualified,fang2024,3,3,shortfall,archival,archival,5|10|30,5|10|30,30,,30,,,0,1,1,1,0,0
+original,fang-coco-yolox-pbe,STU-bf273625197e1986a916,qualified,fang2024,3,3,shortfall,archival,archival,5|10|30,5|10|30,30,,30,,,0,1,1,1,0,0
+original,fang-coco-yolox-scribble,STU-bf273625197e1986a916,qualified,fang2024,3,3,shortfall,archival,archival,5|10|30,5|10|30,30,,30,,,0,1,1,1,0,0
+original,fang-coco-yolox-sdinpaint,STU-bf273625197e1986a916,qualified,fang2024,3,3,shortfall,archival,archival,5|10|30,5|10|30,30,,30,,,0,1,1,1,0,0
+original,fang-coco-yolox-uniformer,STU-bf273625197e1986a916,qualified,fang2024,3,3,shortfall,archival,archival,5|10|30,5|10|30,30,,30,,,0,1,1,1,0,0
+original,li_tt100k_copy_paste_hard,STU-5ba73ff86172217fcefd,qualified,RPT-3b2e0d09da8f6031b210,2,2,same,preprint,preprint,10|20|50|100,10|20|50|100,100,100,100,100,,0,1,1,1,0,0
+original,li_tt100k_copy_paste_poisson,STU-5ba73ff86172217fcefd,qualified,RPT-3b2e0d09da8f6031b210,2,2,same,preprint,preprint,10|20|50|100,10|20|50|100,100,100,100,100,,0,1,1,1,0,0
+original,li_tt100k_diffusion,STU-5ba73ff86172217fcefd,practical_only,RPT-3b2e0d09da8f6031b210,2,2,same,preprint,preprint,10|20|50|100,10|20|50|100,100,100,100,100,,0,1,1,1,0,0
+original,node-Baseline Faster R-CNN DB-G1 + GB,STU-48151c86f2380cf7d181,practical_only,RPT-f6089dc479bf0ac278ca,4,4,smaller,archival,archival,488|976|2441|3661|4882,488|976|2441|3661|4882,4882,2441,4882,2441|3661|4882,,1,1,1,1,0,0
+original,node-Baseline Faster R-CNN DB-G1 only,STU-48151c86f2380cf7d181,practical_only,RPT-f6089dc479bf0ac278ca,4,4,same,archival,archival,488|976|2441|3661|4882,4882,4882,4882,4882,4882,,0,0,0,1,0,0
+original,node-Baseline Faster R-CNN DB-GB only,STU-48151c86f2380cf7d181,practical_only,RPT-f6089dc479bf0ac278ca,4,4,shortfall,archival,archival,488|976|2441|3661|4882,4882,4882,,4882,,,0,0,0,1,0,0
+original,nowruzi-BDD-7D-fine-tuning-car,STU-7a0bbcda520729c5dd6d,practical_only,nowruzi2019,2,2,shortfall,preprint,preprint,2.5|5|10|100,2.5|5|10,100,,100,,,1,0,1,0,0,1
+original,nowruzi-BDD-7D-fine-tuning-person,STU-7a0bbcda520729c5dd6d,practical_only,nowruzi2019,2,2,smaller,preprint,preprint,2.5|5|10|100,2.5|5|10,100,10,100,10,,1,0,1,0,0,1
+original,nowruzi-BDD-7D-mixed-car,STU-7a0bbcda520729c5dd6d,qualified,nowruzi2019,2,2,shortfall,preprint,preprint,2.5|5|10|100,2.5|5|10,100,,100,,,0,0,1,0,0,1
+original,nowruzi-BDD-7D-mixed-person,STU-7a0bbcda520729c5dd6d,qualified,nowruzi2019,2,2,smaller,preprint,preprint,2.5|5|10|100,2.5|5|10,100,10,100,10,,1,0,1,0,0,1
+original,nowruzi-BDD-CARLA-fine-tuning-car,STU-7a0bbcda520729c5dd6d,practical_only,nowruzi2019,2,2,shortfall,preprint,preprint,2.5|5|10|100,2.5|5|10,100,,100,,,0,0,1,0,0,1
+original,nowruzi-BDD-CARLA-fine-tuning-person,STU-7a0bbcda520729c5dd6d,practical_only,nowruzi2019,2,2,shortfall,preprint,preprint,2.5|5|10|100,2.5|5|10,100,,100,,,0,0,1,0,0,1
+original,nowruzi-BDD-CARLA-mixed-car,STU-7a0bbcda520729c5dd6d,qualified,nowruzi2019,2,2,shortfall,preprint,preprint,2.5|5|10|100,2.5|5|10,100,,100,,,0,0,1,0,0,1
+original,nowruzi-BDD-CARLA-mixed-person,STU-7a0bbcda520729c5dd6d,qualified,nowruzi2019,2,2,shortfall,preprint,preprint,2.5|5|10|100,2.5|5|10,100,,100,,,0,0,1,0,0,1
+original,nowruzi-BDD-P4B-fine-tuning-car,STU-7a0bbcda520729c5dd6d,practical_only,nowruzi2019,2,2,shortfall,preprint,preprint,2.5|5|10|100,2.5|5|10,100,,100,,,0,0,1,0,0,1
+original,nowruzi-BDD-P4B-fine-tuning-person,STU-7a0bbcda520729c5dd6d,practical_only,nowruzi2019,2,2,smaller,preprint,preprint,2.5|5|10|100,2.5|5|10,100,10,100,10,,1,0,1,0,0,1
+original,nowruzi-BDD-P4B-mixed-car,STU-7a0bbcda520729c5dd6d,qualified,nowruzi2019,2,2,shortfall,preprint,preprint,2.5|5|10|100,2.5|5|10,100,,100,,,0,0,1,0,0,1
+original,nowruzi-BDD-P4B-mixed-person,STU-7a0bbcda520729c5dd6d,qualified,nowruzi2019,2,2,smaller,preprint,preprint,2.5|5|10|100,2.5|5|10,100,5,100,5|10,,1,0,1,0,0,1
+original,nowruzi-KC-7D-fine-tuning-car,STU-7a0bbcda520729c5dd6d,practical_only,nowruzi2019,2,2,shortfall,preprint,preprint,2.5|5|10|100,2.5|5|10,100,,100,,,1,0,1,0,0,1
+original,nowruzi-KC-7D-fine-tuning-person,STU-7a0bbcda520729c5dd6d,practical_only,nowruzi2019,2,2,shortfall,preprint,preprint,2.5|5|10|100,2.5|5|10,100,,100,,,1,0,1,0,0,1
+original,nowruzi-KC-7D-mixed-car,STU-7a0bbcda520729c5dd6d,qualified,nowruzi2019,2,2,shortfall,preprint,preprint,2.5|5|10|100,2.5|5|10,100,,100,,,0,0,1,0,0,1
+original,nowruzi-KC-7D-mixed-person,STU-7a0bbcda520729c5dd6d,qualified,nowruzi2019,2,2,smaller,preprint,preprint,2.5|5|10|100,2.5|5|10,100,10,100,10,,1,0,1,0,0,1
+original,nowruzi-KC-CARLA-fine-tuning-car,STU-7a0bbcda520729c5dd6d,practical_only,nowruzi2019,2,2,shortfall,preprint,preprint,2.5|5|10|100,2.5|5|10,100,,100,,,0,0,1,0,0,1
+original,nowruzi-KC-CARLA-fine-tuning-person,STU-7a0bbcda520729c5dd6d,practical_only,nowruzi2019,2,2,shortfall,preprint,preprint,2.5|5|10|100,2.5|5|10,100,,100,,,0,0,1,0,0,1
+original,nowruzi-KC-CARLA-mixed-car,STU-7a0bbcda520729c5dd6d,qualified,nowruzi2019,2,2,shortfall,preprint,preprint,2.5|5|10|100,2.5|5|10,100,,100,,,0,0,1,0,0,1
+original,nowruzi-KC-CARLA-mixed-person,STU-7a0bbcda520729c5dd6d,qualified,nowruzi2019,2,2,shortfall,preprint,preprint,2.5|5|10|100,2.5|5|10,100,,100,,,1,0,1,0,0,1
+original,nowruzi-KC-P4B-fine-tuning-car,STU-7a0bbcda520729c5dd6d,practical_only,nowruzi2019,2,2,shortfall,preprint,preprint,2.5|5|10|100,2.5|5|10,100,,100,,,1,0,1,0,0,1
+original,nowruzi-KC-P4B-fine-tuning-person,STU-7a0bbcda520729c5dd6d,practical_only,nowruzi2019,2,2,shortfall,preprint,preprint,2.5|5|10|100,2.5|5|10,100,,100,,,1,0,1,0,0,1
+original,nowruzi-KC-P4B-mixed-car,STU-7a0bbcda520729c5dd6d,qualified,nowruzi2019,2,2,shortfall,preprint,preprint,2.5|5|10|100,2.5|5|10,100,,100,,,0,0,1,0,0,1
+original,nowruzi-KC-P4B-mixed-person,STU-7a0bbcda520729c5dd6d,qualified,nowruzi2019,2,2,shortfall,preprint,preprint,2.5|5|10|100,2.5|5|10,100,,100,,,1,0,1,0,0,1
+original,nowruzi-NS-7D-fine-tuning-car,STU-7a0bbcda520729c5dd6d,practical_only,nowruzi2019,2,2,shortfall,preprint,preprint,2.5|5|10|100,2.5|5|10,100,,100,,,0,0,1,0,0,1
+original,nowruzi-NS-7D-fine-tuning-person,STU-7a0bbcda520729c5dd6d,practical_only,nowruzi2019,2,2,shortfall,preprint,preprint,2.5|5|10|100,2.5|5|10,100,,100,,,1,0,1,0,0,1
+original,nowruzi-NS-7D-mixed-car,STU-7a0bbcda520729c5dd6d,qualified,nowruzi2019,2,2,shortfall,preprint,preprint,2.5|5|10|100,2.5|5|10,100,,100,,,0,0,1,0,0,1
+original,nowruzi-NS-7D-mixed-person,STU-7a0bbcda520729c5dd6d,qualified,nowruzi2019,2,2,shortfall,preprint,preprint,2.5|5|10|100,2.5|5|10,100,,100,,,1,0,1,0,0,1
+original,nowruzi-NS-CARLA-fine-tuning-car,STU-7a0bbcda520729c5dd6d,practical_only,nowruzi2019,2,2,shortfall,preprint,preprint,2.5|5|10|100,2.5|5|10,100,,100,,,0,0,1,0,0,1
+original,nowruzi-NS-CARLA-fine-tuning-person,STU-7a0bbcda520729c5dd6d,practical_only,nowruzi2019,2,2,shortfall,preprint,preprint,2.5|5|10|100,2.5|5|10,100,,100,,,0,0,1,0,0,1
+original,nowruzi-NS-CARLA-mixed-car,STU-7a0bbcda520729c5dd6d,qualified,nowruzi2019,2,2,shortfall,preprint,preprint,2.5|5|10|100,2.5|5|10,100,,100,,,0,0,1,0,0,1
+original,nowruzi-NS-CARLA-mixed-person,STU-7a0bbcda520729c5dd6d,qualified,nowruzi2019,2,2,shortfall,preprint,preprint,2.5|5|10|100,2.5|5|10,100,,100,,,0,0,1,0,0,1
+original,nowruzi-NS-P4B-fine-tuning-car,STU-7a0bbcda520729c5dd6d,practical_only,nowruzi2019,2,2,shortfall,preprint,preprint,2.5|5|10|100,2.5|5|10,100,,100,,,0,0,1,0,0,1
+original,nowruzi-NS-P4B-fine-tuning-person,STU-7a0bbcda520729c5dd6d,practical_only,nowruzi2019,2,2,shortfall,preprint,preprint,2.5|5|10|100,2.5|5|10,100,,100,,,1,0,1,0,0,1
+original,nowruzi-NS-P4B-mixed-car,STU-7a0bbcda520729c5dd6d,qualified,nowruzi2019,2,2,shortfall,preprint,preprint,2.5|5|10|100,2.5|5|10,100,,100,,,0,0,1,0,0,1
+original,nowruzi-NS-P4B-mixed-person,STU-7a0bbcda520729c5dd6d,qualified,nowruzi2019,2,2,shortfall,preprint,preprint,2.5|5|10|100,2.5|5|10,100,,100,,,0,0,1,0,0,1
+original,polyp-CVC-ClinicDB-10-Styled-Diff r=1,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+original,polyp-CVC-ClinicDB-10-Styled-Diff r=2,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+original,polyp-CVC-ClinicDB-10-Styled-Diff r=3,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+original,polyp-CVC-ClinicDB-20-Styled-Diff r=1,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+original,polyp-CVC-ClinicDB-20-Styled-Diff r=2,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+original,polyp-CVC-ClinicDB-20-Styled-Diff r=3,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+original,polyp-CVC-ClinicDB-30-Styled-Diff r=1,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+original,polyp-CVC-ClinicDB-30-Styled-Diff r=2,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+original,polyp-CVC-ClinicDB-30-Styled-Diff r=3,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+original,polyp-CVC-ClinicDB-40-Styled-Diff r=1,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+original,polyp-CVC-ClinicDB-40-Styled-Diff r=2,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+original,polyp-CVC-ClinicDB-40-Styled-Diff r=3,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+original,polyp-CVC-ClinicDB-GAN r=1,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+original,polyp-CVC-ClinicDB-GAN r=2,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+original,polyp-CVC-ClinicDB-GAN r=3,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+original,polyp-HyperKvasir-10-Styled-Diff r=1,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+original,polyp-HyperKvasir-10-Styled-Diff r=2,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+original,polyp-HyperKvasir-10-Styled-Diff r=3,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+original,polyp-HyperKvasir-20-Styled-Diff r=1,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+original,polyp-HyperKvasir-20-Styled-Diff r=2,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+original,polyp-HyperKvasir-20-Styled-Diff r=3,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+original,polyp-HyperKvasir-30-Styled-Diff r=1,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+original,polyp-HyperKvasir-30-Styled-Diff r=2,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+original,polyp-HyperKvasir-30-Styled-Diff r=3,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+original,polyp-HyperKvasir-40-Styled-Diff r=1,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+original,polyp-HyperKvasir-40-Styled-Diff r=2,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+original,polyp-HyperKvasir-40-Styled-Diff r=3,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+original,polyp-HyperKvasir-GAN r=1,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+original,polyp-HyperKvasir-GAN r=2,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+original,polyp-HyperKvasir-GAN r=3,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+original,polyp-PolypGen-10-Styled-Diff r=1,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+original,polyp-PolypGen-10-Styled-Diff r=2,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+original,polyp-PolypGen-10-Styled-Diff r=3,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+original,polyp-PolypGen-20-Styled-Diff r=1,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+original,polyp-PolypGen-20-Styled-Diff r=2,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+original,polyp-PolypGen-20-Styled-Diff r=3,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,same,archival,preprint,16|32|64|128,16|32|64|128,128,128,128,128,,0,1,1,1,0,0
+original,polyp-PolypGen-30-Styled-Diff r=1,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+original,polyp-PolypGen-30-Styled-Diff r=2,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+original,polyp-PolypGen-30-Styled-Diff r=3,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+original,polyp-PolypGen-40-Styled-Diff r=1,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+original,polyp-PolypGen-40-Styled-Diff r=2,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+original,polyp-PolypGen-40-Styled-Diff r=3,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+original,polyp-PolypGen-GAN r=1,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+original,polyp-PolypGen-GAN r=2,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+original,polyp-PolypGen-GAN r=3,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+original,pos-seg-ControlNet,STU-c3baeb6fc1ac2111802e,practical_only,RPT-9fd10dd3938f5ee657be,4,4,shortfall,preprint,preprint,20|50|100|200|400,20|50|100|200|400,400,,400,,,0,1,1,1,0,0
+original,pos-seg-Pos4CHD,STU-c3baeb6fc1ac2111802e,practical_only,RPT-9fd10dd3938f5ee657be,4,4,shortfall,preprint,preprint,20|50|100|200|400,20|50|100|200|400,400,,400,,,0,1,1,1,0,0
+original,trash-SeaClear domain B3-Copy-paste,STU-df8a677c3ccad25eedcc,practical_only,RPT-2480ee26fe86f1ce64b9,2,2,shortfall,preprint,preprint,100,25,100,,100,,,0,0,1,0,0,1
+original,trash-SeaClear domain B3-DALL-E,STU-df8a677c3ccad25eedcc,practical_only,RPT-2480ee26fe86f1ce64b9,2,2,shortfall,preprint,preprint,100,25,100,,100,,,0,0,1,0,0,1
+original,trash-SeaClear domain B3-SD inpaint,STU-df8a677c3ccad25eedcc,practical_only,RPT-2480ee26fe86f1ce64b9,2,2,shortfall,preprint,preprint,100,25,100,,100,,,0,0,1,0,0,1
+original,trash-SeaClear domain J2-Copy-paste,STU-df8a677c3ccad25eedcc,practical_only,RPT-2480ee26fe86f1ce64b9,2,2,shortfall,preprint,preprint,100,25,100,,100,,,0,0,1,0,0,1
+original,trash-SeaClear domain J2-DALL-E,STU-df8a677c3ccad25eedcc,practical_only,RPT-2480ee26fe86f1ce64b9,2,2,smaller,preprint,preprint,100,25,100,25,100,25,,1,0,1,0,0,1
+original,trash-SeaClear domain J2-SD inpaint,STU-df8a677c3ccad25eedcc,practical_only,RPT-2480ee26fe86f1ce64b9,2,2,shortfall,preprint,preprint,100,25,100,,100,,,0,0,1,0,0,1
+original,trash-SeaClear domain L2-Copy-paste,STU-df8a677c3ccad25eedcc,practical_only,RPT-2480ee26fe86f1ce64b9,2,2,shortfall,preprint,preprint,100,25,100,,100,,,0,0,1,0,0,1
+original,trash-SeaClear domain L2-DALL-E,STU-df8a677c3ccad25eedcc,practical_only,RPT-2480ee26fe86f1ce64b9,2,2,smaller,preprint,preprint,100,25,100,25,100,25,,1,0,1,0,0,1
+original,trash-SeaClear domain L2-SD inpaint,STU-df8a677c3ccad25eedcc,practical_only,RPT-2480ee26fe86f1ce64b9,2,2,shortfall,preprint,preprint,100,25,100,,100,,,0,0,1,0,0,1
+original,trash-SeaClear domain S1-Copy-paste,STU-df8a677c3ccad25eedcc,practical_only,RPT-2480ee26fe86f1ce64b9,2,2,shortfall,preprint,preprint,100,25,100,,100,,,0,0,1,0,0,1
+original,trash-SeaClear domain S1-DALL-E,STU-df8a677c3ccad25eedcc,practical_only,RPT-2480ee26fe86f1ce64b9,2,2,smaller,preprint,preprint,100,25,100,25,100,25,,1,0,1,0,0,1
+original,trash-SeaClear domain S1-SD inpaint,STU-df8a677c3ccad25eedcc,practical_only,RPT-2480ee26fe86f1ce64b9,2,2,shortfall,preprint,preprint,100,25,100,,100,,,0,0,1,0,0,1
+original,trash-SeaClear domain S2-Copy-paste,STU-df8a677c3ccad25eedcc,practical_only,RPT-2480ee26fe86f1ce64b9,2,2,shortfall,preprint,preprint,100,25,100,,100,,,0,0,1,0,0,1
+original,trash-SeaClear domain S2-DALL-E,STU-df8a677c3ccad25eedcc,practical_only,RPT-2480ee26fe86f1ce64b9,2,2,smaller,preprint,preprint,100,25,100,25,100,25,,1,0,1,0,0,1
+original,trash-SeaClear domain S2-SD inpaint,STU-df8a677c3ccad25eedcc,practical_only,RPT-2480ee26fe86f1ce64b9,2,2,shortfall,preprint,preprint,100,25,100,,100,,,0,0,1,0,0,1
+combined,AeroScapes-SkyScenes-FT,RPT-S-feeb289d4590d1957af1,practical_only,RPT-S-feeb289d4590d1957af1,9,9,smaller,archival,preprint,5|10|25|50|100,5|10|25|50|100,100,50,100,50|100,,1,1,1,1,0,0
+combined,AeroScapes-SkyScenes-JT,RPT-S-feeb289d4590d1957af1,qualified,RPT-S-feeb289d4590d1957af1,9,9,smaller,archival,preprint,5|10|25|50|100,5|10|25|50|100,100,25,100,25|50|100,,1,1,1,1,0,0
+combined,AeroScapes-SynDrone-FT,RPT-S-feeb289d4590d1957af1,practical_only,RPT-S-feeb289d4590d1957af1,9,9,smaller,archival,preprint,5|10|25|50|100,5|10|25|50|100,100,50,100,50|100,,1,1,1,1,0,0
+combined,AeroScapes-SynDrone-JT,RPT-S-feeb289d4590d1957af1,qualified,RPT-S-feeb289d4590d1957af1,9,9,smaller,archival,preprint,5|10|25|50|100,5|10|25|50|100,100,10,100,10|25|50|100,,1,1,1,1,0,0
+combined,CDI-PASCAL VOC2012-Synthetic foregrounds on real backgrounds,STU-9c6f3fa69e440fdf58ad,practical_only,RPT-f4687dc3bf65d135b232,2,2,smaller,preprint,preprint,20|200|1464,20|200,1464,200,1464,200,,1,0,1,0,0,1
+combined,CDI-PASCAL VOC2012-mixed synthetic plus real,STU-9c6f3fa69e440fdf58ad,practical_only,RPT-f4687dc3bf65d135b232,2,2,smaller,preprint,preprint,20|200|1464,20|200|1464,1464,20,1464,20|200|1464,,1,1,1,1,0,0
+combined,CDI-PASCAL VOC2012-real copy-paste,STU-9c6f3fa69e440fdf58ad,practical_only,RPT-f4687dc3bf65d135b232,2,2,shortfall,preprint,preprint,20|200|1464,20|200,1464,,1464,,,0,0,1,0,0,1
+combined,DAFormer-AeroScapes-SkyScenes-FT,RPT-S-feeb289d4590d1957af1,practical_only,RPT-S-feeb289d4590d1957af1,9,9,shortfall,archival,preprint,5|10|25|50|100,5|10|25|50|100,100,,100,,,1,1,1,1,0,0
+combined,DAFormer-AeroScapes-SkyScenes-JT,RPT-S-feeb289d4590d1957af1,qualified,RPT-S-feeb289d4590d1957af1,9,9,same,archival,preprint,5|10|25|50|100,5|10|25|50|100,100,100,100,100,,1,1,1,1,0,0
+combined,DAFormer-AeroScapes-SynDrone-FT,RPT-S-feeb289d4590d1957af1,practical_only,RPT-S-feeb289d4590d1957af1,9,9,shortfall,archival,preprint,5|10|25|50|100,5|10|25|50|100,100,,100,,,1,1,1,1,0,0
+combined,DAFormer-AeroScapes-SynDrone-JT,RPT-S-feeb289d4590d1957af1,qualified,RPT-S-feeb289d4590d1957af1,9,9,shortfall,archival,preprint,5|10|25|50|100,5|10|25|50|100,100,,100,,,1,1,1,1,0,0
+combined,DAFormer-UAVid-SkyScenes-FT,RPT-S-feeb289d4590d1957af1,practical_only,RPT-S-feeb289d4590d1957af1,8,8,same,archival,archival|preprint,10|20|50|100|200,10|20|50|100|200,200,200,200,200,,1,1,1,1,0,0
+combined,DAFormer-UAVid-SkyScenes-JT,RPT-S-feeb289d4590d1957af1,qualified,RPT-S-feeb289d4590d1957af1,8,8,shortfall,archival,archival|preprint,10|20|50|100|200,10|20|50|100|200,200,,200,,,1,1,1,1,0,0
+combined,DAFormer-UAVid-SynDrone-FT,RPT-S-feeb289d4590d1957af1,practical_only,RPT-S-feeb289d4590d1957af1,8,8,same,archival,preprint,10|20|50|100|200,10|20|50|100|200,200,200,200,200,,1,1,1,1,0,0
+combined,DAFormer-UAVid-SynDrone-JT,RPT-S-feeb289d4590d1957af1,qualified,RPT-S-feeb289d4590d1957af1,8,8,shortfall,archival,preprint,10|20|50|100|200,10|20|50|100|200,200,,200,,,0,1,1,1,0,0
+combined,FIVES-ABD,STU-d276e83f8e333e368118,practical_only,Aranya2026SRASeg,2,2,smaller,preprint,preprint,28|56,28|56,56,28,56,28|56,,1,1,1,1,0,0
+combined,FIVES-BCP,STU-d276e83f8e333e368118,practical_only,Aranya2026SRASeg,2,2,smaller,preprint,preprint,28|56,28|56,56,28,56,28|56,,1,1,1,1,0,0
+combined,FIVES-CGS,STU-d276e83f8e333e368118,practical_only,Aranya2026SRASeg,2,2,smaller,preprint,preprint,28|56,28|56,56,28,56,28|56,,1,1,1,1,0,0
+combined,FIVES-CrossMatch,STU-d276e83f8e333e368118,practical_only,Aranya2026SRASeg,2,2,smaller,preprint,preprint,28|56,28|56,56,28,56,28|56,,1,1,1,1,0,0
+combined,FIVES-DiffRect,STU-d276e83f8e333e368118,practical_only,Aranya2026SRASeg,2,2,smaller,preprint,preprint,28|56,28|56,56,28,56,28|56,,1,1,1,1,0,0
+combined,FIVES-SRA-Seg,STU-d276e83f8e333e368118,practical_only,Aranya2026SRASeg,2,2,smaller,preprint,preprint,28|56,28|56,56,28,56,28|56,,1,1,1,1,0,0
+combined,Karam-GAN,RPT-S-c79cab0580d73a356ce0,practical_only,RPT-S-c79cab0580d73a356ce0,2,2,same,archival,archival,140|560,140|560,560,560,560,560,,1,1,1,1,0,0
+combined,Karam-NoGAN,RPT-S-c79cab0580d73a356ce0,practical_only,RPT-S-c79cab0580d73a356ce0,2,2,same,archival,archival,140|560,140|560,560,560,560,560,,0,1,1,1,0,0
+combined,LowData-0,RPT-S-3500d6f007b779ef5a89,practical_only,RPT-S-3500d6f007b779ef5a89,2,2,same,preprint,preprint,8|24,8|24,24,24,24,24,,0,1,1,1,0,0
+combined,LowData-1,RPT-S-3500d6f007b779ef5a89,practical_only,RPT-S-3500d6f007b779ef5a89,2,2,same,preprint,preprint,8|24,8|24,24,24,24,24,,0,1,1,1,0,0
+combined,LowData-2,RPT-S-3500d6f007b779ef5a89,practical_only,RPT-S-3500d6f007b779ef5a89,2,2,same,preprint,preprint,8|24,8|24,24,24,24,24,,0,1,1,1,0,0
+combined,MPAD-COCO,RPT-S-134267e137ced775126a,practical_only,RPT-S-134267e137ced775126a,3,3,smaller,archival,archival,1|2|3|5,1|2|3|5,5,1,5,1|2|3|5,,1,1,1,1,0,0
+combined,ODG-Underwater-YOLOv5s-GeoDiffusion-5000,RPT-S-ed3566ce57a7cfdf7ff7,qualified,RPT-S-ed3566ce57a7cfdf7ff7,2,2,shortfall,archival,archival,200|1000,200|1000,1000,,1000,,,0,1,1,1,0,0
+combined,ODG-Underwater-YOLOv5s-ODGENunfiltered-5000,RPT-S-ed3566ce57a7cfdf7ff7,qualified,RPT-S-ed3566ce57a7cfdf7ff7,2,2,unassessed,unassessed,archival,1000,1000,,,,,real@200|assisted@200,0,,,,,
+combined,ODG-Underwater-YOLOv5s-ReCo-5000,RPT-S-ed3566ce57a7cfdf7ff7,qualified,RPT-S-ed3566ce57a7cfdf7ff7,2,2,shortfall,archival,archival,200|1000,200|1000,1000,,1000,,,0,1,1,1,0,0
+combined,ODG-Underwater-YOLOv7-GeoDiffusion-5000,RPT-S-ed3566ce57a7cfdf7ff7,qualified,RPT-S-ed3566ce57a7cfdf7ff7,2,2,same,archival,archival,200|1000,200|1000,1000,1000,1000,1000,,0,1,1,1,0,0
+combined,ODG-Underwater-YOLOv7-ODGENunfiltered-5000,RPT-S-ed3566ce57a7cfdf7ff7,qualified,RPT-S-ed3566ce57a7cfdf7ff7,2,2,unassessed,unassessed,archival,1000,1000,,,,,real@200|assisted@200,0,,,,,
+combined,ODG-Underwater-YOLOv7-ReCo-5000,RPT-S-ed3566ce57a7cfdf7ff7,qualified,RPT-S-ed3566ce57a7cfdf7ff7,2,2,same,archival,archival,200|1000,200|1000,1000,1000,1000,1000,,0,1,1,1,0,0
+combined,P129-R4-MF,STU-db25a2743d1949e77141,practical_only,RPT-8ca925f3c4d955053ec9,4,4,unassessed,unassessed,archival,1,0.002|0.005|0.01,,,1,,assisted@0.001|assisted@0.003|assisted@0.004|assisted@0.05|assisted@0.1|assisted@0.5|assisted@1,1,,,,,
+combined,P129-R4-MFprime,STU-db25a2743d1949e77141,practical_only,RPT-8ca925f3c4d955053ec9,4,4,shortfall,archival,archival,1,0.002|0.005|0.01,1,,1,,,1,0,1,0,0,1
+combined,P129-R4-MM,STU-db25a2743d1949e77141,qualified,RPT-8ca925f3c4d955053ec9,4,4,unassessed,unassessed,archival,1,0.002|0.005|0.01,,,1,,assisted@0.001|assisted@0.003|assisted@0.004|assisted@0.05|assisted@0.1|assisted@0.5|assisted@1,1,,,,,
+combined,R3-0a89c0c0704b4be2f2fa,STU-da42d02be14c81a9c6ee,practical_only,peng-active-synthesis-2021-2024,3,3,same,preprint,preprint,1|10|50|100,1|10|50|100,100,100,100,100,,1,1,1,1,0,0
+combined,R3-0ff8e01c30be15060b90,STU-1be21a7d487a678f5a04,practical_only,quattrocchi2023ppe,3,3,shortfall,archival,archival,10|25|50|75|100,10|25|50|75|100,100,,100,,,1,1,1,1,0,0
+combined,R3-103eb9c9b7cbda023586,RPT-S-d9a29ba93927ac93e2e7,practical_only,RPT-S-d9a29ba93927ac93e2e7,11,21,unassessed,unassessed,preprint,,,,,,,real@5000|real@10600|assisted@5000,1,,,,,
+combined,R3-1e5027e1a9a4c8a41bf7,STU-f8de917d4a1338ff61d1,practical_only,shermeyer2021,3,3,shortfall,archival,archival,100,10,100,,100,,,0,0,1,0,0,1
+combined,R3-1ecd6666dc2b6816675c,STU-f8de917d4a1338ff61d1,practical_only,shermeyer2021,6,6,shortfall,archival,archival,100,10,100,,100,,,0,0,1,0,0,1
+combined,R3-23d2c3192eb486ea3793,STU-da42d02be14c81a9c6ee,practical_only,peng-active-synthesis-2021-2024,3,3,same,preprint,preprint,1|2|5|10|20|50|75|100,1|2|5|10|20|50|75|100,100,100,100,100,,1,1,1,1,0,0
+combined,R3-28a53952095aa2b1498a,STU-c1ee6ccbaea154bb6e64,practical_only,SEG-WU2023,14,21,unassessed,unassessed,archival,,,,,,,real@5000|real@11500|assisted@5000,1,,,,,
+combined,R3-2d4f54994b38370ca9e8,STU-0c3ad2ff48cee32bc21d,practical_only,DET-GEO2017,6,6,unassessed,unassessed,archival,100,1|10|50|100,,,100,,real@1|real@10|real@50,1,,,,,
+combined,R3-355b7919d4e18c2bca5d,STU-da42d02be14c81a9c6ee,practical_only,peng-active-synthesis-2021-2024,3,3,same,preprint,preprint,1|10|50|100,1|10|50|100,100,100,100,100,,1,1,1,1,0,0
+combined,R3-36bd42539ee5f4d87fd8,STU-853f1065198fcbae77f2,practical_only,dwibedi2017,7,7,smaller,archival,archival,10|40|70|100,10|40|70|100,100,70,100,70|100,,1,1,1,1,0,0
+combined,R3-3befe1be11b92bec2419,RPT-S-783e13962ee5964bca4a,practical_only,RPT-S-783e13962ee5964bca4a,14,21,unassessed,unassessed,preprint,,,,,,,real@10600|assisted@5000,1,,,,,
+combined,R3-4d99b87f0eab369c14f4,RPT-S-c0067a85cb6c88dc615f,practical_only,RPT-S-c0067a85cb6c88dc615f,12,12,shortfall,archival,archival,11500,5000|11500,11500,,11500,,,1,0,1,1,0,0
+combined,R3-4ecf145272cc3fbba531,RPT-S-78be76a553caeea964c4,practical_only,RPT-S-78be76a553caeea964c4,2,2,smaller,preprint,preprint,10|25|50|100,10|25|50|100,100,25,100,25|50|100,,1,1,1,1,0,0
+combined,R3-52fcc9f5800af8898c8a,STU-da42d02be14c81a9c6ee,practical_only,peng-active-synthesis-2021-2024,3,3,smaller,preprint,preprint,1|10|50|100,1|10|50|100,100,50,100,50|100,,1,1,1,1,0,0
+combined,R3-5683e8b5b62639cbdaf6,RPT-S-c0067a85cb6c88dc615f,practical_only,RPT-S-c0067a85cb6c88dc615f,12,12,shortfall,archival,archival,11500,5000|11500,11500,,11500,,,1,0,1,1,0,0
+combined,R3-5936ed1314fb0714f7fe,STU-1bfc86b6104931f75578,practical_only,synsur2026,4,4,shortfall,preprint,preprint,100,25|50|75,100,,100,,,0,0,1,0,0,1
+combined,R3-5db793a2618e945f747a,STU-da42d02be14c81a9c6ee,practical_only,peng-active-synthesis-2021-2024,3,3,shortfall,preprint,preprint,5|10|20|50|75|100,5|10|20|50|75|100,100,,100,,,1,1,1,1,0,0
+combined,R3-648a64da4f16db8b3db0,STU-da42d02be14c81a9c6ee,practical_only,peng-active-synthesis-2021-2024,3,3,smaller,preprint,preprint,1|2|5|10|20|50|75,1|2|5|10|20|50|75,75,50,75,50|75,,1,1,1,1,0,0
+combined,R3-6c87976b863483d14a31,RPT-S-d9a29ba93927ac93e2e7,practical_only,RPT-S-d9a29ba93927ac93e2e7,11,21,unassessed,unassessed,preprint,,,,,,,real@10600|assisted@5000,1,,,,,
+combined,R3-7a898812084c922bc013,STU-c1ee6ccbaea154bb6e64,practical_only,SEG-WU2023,3,3,smaller,archival,archival,1500|3000,1500,3000,1500,3000,1500,,1,0,1,0,0,1
+combined,R3-88d37d0437aacce3d182,STU-da42d02be14c81a9c6ee,practical_only,peng-active-synthesis-2021-2024,3,3,same,preprint,preprint,1|10|50|100,1|10|50|100,100,100,100,100,,1,1,1,1,0,0
+combined,R3-893d42afd1e1ebd591c7,RPT-S-28f7597b905dbb49ff13,practical_only,RPT-S-28f7597b905dbb49ff13,9,9,shortfall,preprint,preprint,1|5|50|200|1000,1|5|50|200|1000,1000,,1000,,,1,1,1,1,0,0
+combined,R3-9a326870f10d056f467a,STU-da42d02be14c81a9c6ee,practical_only,peng-active-synthesis-2021-2024,3,3,smaller,preprint,preprint,1|2|5|10|20|50|75|100,1|2|5|10|20|50|75|100,100,75,100,75|100,,1,1,1,1,0,0
+combined,R3-9c8bd860c71da150031e,STU-0c3ad2ff48cee32bc21d,practical_only,DET-GEO2017,12,12,unassessed,unassessed,archival,100,1|10|50|100,,,100,50|100,real@1|real@10|real@50,1,,,,,
+combined,R3-a4a25539c69bb4d3fb65,STU-da42d02be14c81a9c6ee,practical_only,peng-active-synthesis-2021-2024,3,3,smaller,preprint,preprint,1|2|5|10|20|50|75,1|2|5|10|20|50|75,75,50,75,50|75,,1,1,1,1,0,0
+combined,R3-a4b17d68f93396d7f8ee,STU-da42d02be14c81a9c6ee,practical_only,peng-active-synthesis-2021-2024,3,3,shortfall,preprint,preprint,5|10|20|50|75,5|10|20|50|75,75,,75,,,0,1,1,1,0,0
+combined,R3-a589ed9d34a43279e0ac,RPT-S-c0067a85cb6c88dc615f,practical_only,RPT-S-c0067a85cb6c88dc615f,12,12,shortfall,archival,archival,11500,5000|11500,11500,,11500,,,1,0,1,1,0,0
+combined,R3-a6bd0d038e7256bdf436,STU-1bfc86b6104931f75578,practical_only,synsur2026,4,4,shortfall,preprint,preprint,100,25|50|75,100,,100,,,1,0,1,0,0,1
+combined,R3-a90580eb3d030b7ae3a5,STU-0c3ad2ff48cee32bc21d,practical_only,DET-GEO2017,12,12,unassessed,unassessed,archival,100,1|10|50|100,,,100,,real@1|real@10|real@50,1,,,,,
+combined,R3-b2264e6efdcfe531993a,STU-0c3ad2ff48cee32bc21d,practical_only,DET-GEO2017,6,6,unassessed,unassessed,archival,100,1|10|50|100,,,100,50|100,real@1|real@10|real@50,1,,,,,
+combined,R3-b9d33f631cc675abd84f,STU-c1ee6ccbaea154bb6e64,practical_only,SEG-WU2023,3,3,smaller,archival,archival,3000,1500,3000,1500,3000,1500,,1,0,1,0,0,1
+combined,R3-c991793cb95a6e7545e7,STU-c1ee6ccbaea154bb6e64,practical_only,SEG-WU2023,14,21,unassessed,unassessed,archival,,,,,,,real@11500|assisted@5000,1,,,,,
+combined,R3-cc8eb22d9b5cf54dda45,STU-1bfc86b6104931f75578,practical_only,synsur2026,4,4,shortfall,preprint,preprint,100,25|50|75,100,,100,,,0,0,1,0,0,1
+combined,R3-d46983aed937a0e14ebe,RPT-S-78be76a553caeea964c4,practical_only,RPT-S-78be76a553caeea964c4,20,20,shortfall,preprint,preprint,10|25|50|100,10|25|50|100,100,,100,,,1,1,1,1,0,0
+combined,R3-d6e7183fbe7407d4e99c,STU-b96050893e394ccb13dc,practical_only,SEG-DATASETDM2023,6,21,unassessed,unassessed,archival,,,,,,,real@100|real@10600|assisted@100|assisted@10600,1,,,,,
+combined,R3-e2d60da48dab55d609a6,RPT-S-783e13962ee5964bca4a,practical_only,RPT-S-783e13962ee5964bca4a,14,21,unassessed,unassessed,preprint,,,,,,,real@5000|real@10600|assisted@5000,1,,,,,
+combined,R3-f85347859b727c199250,STU-9c6f3fa69e440fdf58ad,practical_only,RPT-f4687dc3bf65d135b232,12,12,shortfall,preprint,preprint,100,10|40|70|100,100,,100,,,1,0,1,1,0,0
+combined,Recipe-scratch-replace,RPT-S-a89dd8a5e81b765d45f5,qualified,RPT-S-a89dd8a5e81b765d45f5,5,5,shortfall,archival,archival,1,0.05|0.1|0.2|0.25|0.5|0.75,1,,1,,,0,0,1,0,0,1
+combined,Recipe-transfer-replace,RPT-S-a89dd8a5e81b765d45f5,qualified,RPT-S-a89dd8a5e81b765d45f5,5,5,shortfall,archival,archival,1,0.05|0.1|0.2|0.25|0.5|0.75,1,,1,,,0,0,1,0,0,1
+combined,Rein-UAVid-SkyScenes-FT,RPT-S-feeb289d4590d1957af1,practical_only,RPT-S-feeb289d4590d1957af1,8,8,shortfall,archival,archival|preprint,10|20|50|100|200,10|20|50|100|200,200,,200,,,1,1,1,1,0,0
+combined,Rein-UAVid-SkyScenes-JT,RPT-S-feeb289d4590d1957af1,qualified,RPT-S-feeb289d4590d1957af1,8,8,shortfall,archival,archival|preprint,10|20|50|100|200,10|20|50|100|200,200,,200,,,1,1,1,1,0,0
+combined,SimCS-both,STU-6f1c0b24b5011878980d,practical_only,RPT-e9007ee76cb214fef5a2,2,2,shortfall,preprint,preprint,3000,300,3000,,3000,,,0,0,1,0,0,1
+combined,UAVid-SkyScenes-FT,RPT-S-feeb289d4590d1957af1,practical_only,RPT-S-feeb289d4590d1957af1,8,8,same,archival,archival|preprint,10|20|50|100|200,10|20|50|100|200,200,200,200,200,,1,1,1,1,0,0
+combined,UAVid-SkyScenes-JT,RPT-S-feeb289d4590d1957af1,qualified,RPT-S-feeb289d4590d1957af1,8,8,smaller,archival,archival|preprint,10|20|50|100|200,10|20|50|100|200,200,100,200,100,,1,1,1,1,0,0
+combined,UAVid-SynDrone-FT,RPT-S-feeb289d4590d1957af1,practical_only,RPT-S-feeb289d4590d1957af1,8,8,shortfall,archival,preprint,10|20|50|100|200,10|20|50|100|200,200,,200,,,0,1,1,1,0,0
+combined,UAVid-SynDrone-JT,RPT-S-feeb289d4590d1957af1,qualified,RPT-S-feeb289d4590d1957af1,8,8,shortfall,archival,preprint,10|20|50|100|200,10|20|50|100|200,200,,200,,,1,1,1,1,0,0
+combined,anysynth-coco-acp,RPT-S-e18780cf14ed6310e3f1,qualified,RPT-S-e18780cf14ed6310e3f1,3,3,shortfall,preprint,preprint,10|30,10|30,30,,30,,,0,1,1,1,0,0
+combined,anysynth-coco-gligen,RPT-S-e18780cf14ed6310e3f1,qualified,RPT-S-e18780cf14ed6310e3f1,3,3,same,preprint,preprint,10|30,10|30,30,30,30,30,,0,1,1,1,0,0
+combined,anysynth-coco-instdiff,RPT-S-e18780cf14ed6310e3f1,qualified,RPT-S-e18780cf14ed6310e3f1,3,3,same,preprint,preprint,10|30,10|30,30,30,30,30,,0,1,1,1,0,0
+combined,anysynth-coco-llm-nofilter,RPT-S-e18780cf14ed6310e3f1,qualified,RPT-S-e18780cf14ed6310e3f1,3,3,same,preprint,preprint,10|30,10|30,30,30,30,30,,0,1,1,1,0,0
+combined,anysynth-coco-llm-position,RPT-S-e18780cf14ed6310e3f1,qualified,RPT-S-e18780cf14ed6310e3f1,3,3,same,preprint,preprint,10|30,10|30,30,30,30,30,,0,1,1,1,0,0
+combined,anysynth-coco-llm-quality,RPT-S-e18780cf14ed6310e3f1,qualified,RPT-S-e18780cf14ed6310e3f1,3,3,same,preprint,preprint,10|30,10|30,30,30,30,30,,0,1,1,1,0,0
+combined,anysynth-coco-llm-raw,RPT-S-e18780cf14ed6310e3f1,qualified,RPT-S-e18780cf14ed6310e3f1,3,3,shortfall,preprint,preprint,10|30,10|30,30,,30,,,0,1,1,1,0,0
+combined,anysynth-coco-ours,RPT-S-e18780cf14ed6310e3f1,qualified,RPT-S-e18780cf14ed6310e3f1,3,3,same,preprint,preprint,10|30,10|30,30,30,30,30,,0,1,1,1,0,0
+combined,anysynth-coco-random,RPT-S-e18780cf14ed6310e3f1,qualified,RPT-S-e18780cf14ed6310e3f1,3,3,same,preprint,preprint,10|30,10|30,30,30,30,30,,0,1,1,1,0,0
+combined,cell-RT-DETR-l-fixed 5000 replacement,RPT-S-f01b36563e21a4e58f0f,practical_only,RPT-S-f01b36563e21a4e58f0f,3,3,shortfall,preprint,preprint,5000,2500|3500|4500,5000,,5000,,,1,0,1,0,0,1
+combined,cell-RT-DETR-x-fixed 5000 replacement,RPT-S-f01b36563e21a4e58f0f,practical_only,RPT-S-f01b36563e21a4e58f0f,3,3,shortfall,preprint,preprint,5000,2500|3500|4500,5000,,5000,,,0,0,1,0,0,1
+combined,cell-YOLOv8m-fixed 5000 replacement,RPT-S-f01b36563e21a4e58f0f,practical_only,RPT-S-f01b36563e21a4e58f0f,3,3,shortfall,preprint,preprint,5000,2500|3500|4500,5000,,5000,,,0,0,1,0,0,1
+combined,cell-YOLOv8s-fixed 5000 replacement,RPT-S-f01b36563e21a4e58f0f,practical_only,RPT-S-f01b36563e21a4e58f0f,3,3,shortfall,preprint,preprint,5000,2500|3500|4500,5000,,5000,,,1,0,1,0,0,1
+combined,cell-YOLOv8x-fixed 5000 replacement,RPT-S-f01b36563e21a4e58f0f,practical_only,RPT-S-f01b36563e21a4e58f0f,3,3,shortfall,preprint,preprint,5000,2500|3500|4500,5000,,5000,,,0,0,1,0,0,1
+combined,cell-YOLOv9c-fixed 5000 replacement,RPT-S-f01b36563e21a4e58f0f,practical_only,RPT-S-f01b36563e21a4e58f0f,3,3,shortfall,preprint,preprint,5000,2500|3500|4500,5000,,5000,,,0,0,1,0,0,1
+combined,cell-YOLOv9e-fixed 5000 replacement,RPT-S-f01b36563e21a4e58f0f,practical_only,RPT-S-f01b36563e21a4e58f0f,3,3,shortfall,preprint,preprint,5000,2500|3500|4500,5000,,5000,,,1,0,1,0,0,1
+combined,fang-coco-dino,STU-bf273625197e1986a916,qualified,fang2024,3,3,shortfall,archival,archival,5|10|30,5|10|30,30,,30,,,0,1,1,1,0,0
+combined,fang-coco-yolox,STU-bf273625197e1986a916,qualified,fang2024,3,3,unassessed,unassessed,archival,5|10|30,5|10,,,30,,assisted@30,0,,,,,
+combined,fang-coco-yolox-canny,STU-bf273625197e1986a916,qualified,fang2024,3,3,shortfall,archival,archival,5|10|30,5|10|30,30,,30,,,0,1,1,1,0,0
+combined,fang-coco-yolox-pbe,STU-bf273625197e1986a916,qualified,fang2024,3,3,shortfall,archival,archival,5|10|30,5|10|30,30,,30,,,0,1,1,1,0,0
+combined,fang-coco-yolox-scribble,STU-bf273625197e1986a916,qualified,fang2024,3,3,shortfall,archival,archival,5|10|30,5|10|30,30,,30,,,0,1,1,1,0,0
+combined,fang-coco-yolox-sdinpaint,STU-bf273625197e1986a916,qualified,fang2024,3,3,shortfall,archival,archival,5|10|30,5|10|30,30,,30,,,0,1,1,1,0,0
+combined,fang-coco-yolox-uniformer,STU-bf273625197e1986a916,qualified,fang2024,3,3,shortfall,archival,archival,5|10|30,5|10|30,30,,30,,,0,1,1,1,0,0
+combined,li_tt100k_copy_paste_hard,STU-5ba73ff86172217fcefd,qualified,RPT-3b2e0d09da8f6031b210,2,2,same,preprint,preprint,10|20|50|100,10|20|50|100,100,100,100,100,,0,1,1,1,0,0
+combined,li_tt100k_copy_paste_poisson,STU-5ba73ff86172217fcefd,qualified,RPT-3b2e0d09da8f6031b210,2,2,same,preprint,preprint,10|20|50|100,10|20|50|100,100,100,100,100,,0,1,1,1,0,0
+combined,li_tt100k_diffusion,STU-5ba73ff86172217fcefd,practical_only,RPT-3b2e0d09da8f6031b210,2,2,same,preprint,preprint,10|20|50|100,10|20|50|100,100,100,100,100,,0,1,1,1,0,0
+combined,node-Baseline Faster R-CNN DB-G1 + GB,STU-48151c86f2380cf7d181,practical_only,RPT-f6089dc479bf0ac278ca,4,4,smaller,archival,archival,488|976|2441|3661|4882,488|976|2441|3661|4882,4882,2441,4882,2441|3661|4882,,1,1,1,1,0,0
+combined,node-Baseline Faster R-CNN DB-G1 only,STU-48151c86f2380cf7d181,practical_only,RPT-f6089dc479bf0ac278ca,4,4,same,archival,archival,488|976|2441|3661|4882,4882,4882,4882,4882,4882,,0,0,0,1,0,0
+combined,node-Baseline Faster R-CNN DB-GB only,STU-48151c86f2380cf7d181,practical_only,RPT-f6089dc479bf0ac278ca,4,4,shortfall,archival,archival,488|976|2441|3661|4882,4882,4882,,4882,,,0,0,0,1,0,0
+combined,nowruzi-BDD-7D-fine-tuning-both,STU-7a0bbcda520729c5dd6d,practical_only,nowruzi2019,4,4,shortfall,preprint,preprint,2.5|5|10|100,2.5|5|10,100,,100,,,1,0,1,0,0,1
+combined,nowruzi-BDD-7D-mixed-both,STU-7a0bbcda520729c5dd6d,qualified,nowruzi2019,4,4,shortfall,preprint,preprint,2.5|5|10|100,2.5|5|10,100,,100,,,1,0,1,0,0,1
+combined,nowruzi-BDD-CARLA-fine-tuning-both,STU-7a0bbcda520729c5dd6d,practical_only,nowruzi2019,4,4,shortfall,preprint,preprint,2.5|5|10|100,2.5|5|10,100,,100,,,0,0,1,0,0,1
+combined,nowruzi-BDD-CARLA-mixed-both,STU-7a0bbcda520729c5dd6d,qualified,nowruzi2019,4,4,shortfall,preprint,preprint,2.5|5|10|100,2.5|5|10,100,,100,,,0,0,1,0,0,1
+combined,nowruzi-BDD-P4B-fine-tuning-both,STU-7a0bbcda520729c5dd6d,practical_only,nowruzi2019,4,4,shortfall,preprint,preprint,2.5|5|10|100,2.5|5|10,100,,100,,,1,0,1,0,0,1
+combined,nowruzi-BDD-P4B-mixed-both,STU-7a0bbcda520729c5dd6d,qualified,nowruzi2019,4,4,shortfall,preprint,preprint,2.5|5|10|100,2.5|5|10,100,,100,,,1,0,1,0,0,1
+combined,nowruzi-KC-7D-fine-tuning-both,STU-7a0bbcda520729c5dd6d,practical_only,nowruzi2019,4,4,shortfall,preprint,preprint,2.5|5|10|100,2.5|5|10,100,,100,,,1,0,1,0,0,1
+combined,nowruzi-KC-7D-mixed-both,STU-7a0bbcda520729c5dd6d,qualified,nowruzi2019,4,4,shortfall,preprint,preprint,2.5|5|10|100,2.5|5|10,100,,100,,,1,0,1,0,0,1
+combined,nowruzi-KC-CARLA-fine-tuning-both,STU-7a0bbcda520729c5dd6d,practical_only,nowruzi2019,4,4,shortfall,preprint,preprint,2.5|5|10|100,2.5|5|10,100,,100,,,0,0,1,0,0,1
+combined,nowruzi-KC-CARLA-mixed-both,STU-7a0bbcda520729c5dd6d,qualified,nowruzi2019,4,4,shortfall,preprint,preprint,2.5|5|10|100,2.5|5|10,100,,100,,,1,0,1,0,0,1
+combined,nowruzi-KC-P4B-fine-tuning-both,STU-7a0bbcda520729c5dd6d,practical_only,nowruzi2019,4,4,shortfall,preprint,preprint,2.5|5|10|100,2.5|5|10,100,,100,,,1,0,1,0,0,1
+combined,nowruzi-KC-P4B-mixed-both,STU-7a0bbcda520729c5dd6d,qualified,nowruzi2019,4,4,shortfall,preprint,preprint,2.5|5|10|100,2.5|5|10,100,,100,,,1,0,1,0,0,1
+combined,nowruzi-NS-7D-fine-tuning-both,STU-7a0bbcda520729c5dd6d,practical_only,nowruzi2019,4,4,shortfall,preprint,preprint,2.5|5|10|100,2.5|5|10,100,,100,,,1,0,1,0,0,1
+combined,nowruzi-NS-7D-mixed-both,STU-7a0bbcda520729c5dd6d,qualified,nowruzi2019,4,4,shortfall,preprint,preprint,2.5|5|10|100,2.5|5|10,100,,100,,,1,0,1,0,0,1
+combined,nowruzi-NS-CARLA-fine-tuning-both,STU-7a0bbcda520729c5dd6d,practical_only,nowruzi2019,4,4,shortfall,preprint,preprint,2.5|5|10|100,2.5|5|10,100,,100,,,0,0,1,0,0,1
+combined,nowruzi-NS-CARLA-mixed-both,STU-7a0bbcda520729c5dd6d,qualified,nowruzi2019,4,4,shortfall,preprint,preprint,2.5|5|10|100,2.5|5|10,100,,100,,,0,0,1,0,0,1
+combined,nowruzi-NS-P4B-fine-tuning-both,STU-7a0bbcda520729c5dd6d,practical_only,nowruzi2019,4,4,shortfall,preprint,preprint,2.5|5|10|100,2.5|5|10,100,,100,,,1,0,1,0,0,1
+combined,nowruzi-NS-P4B-mixed-both,STU-7a0bbcda520729c5dd6d,qualified,nowruzi2019,4,4,shortfall,preprint,preprint,2.5|5|10|100,2.5|5|10,100,,100,,,0,0,1,0,0,1
+combined,polyp-CVC-ClinicDB-10-Styled-Diff r=1,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+combined,polyp-CVC-ClinicDB-10-Styled-Diff r=2,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+combined,polyp-CVC-ClinicDB-10-Styled-Diff r=3,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+combined,polyp-CVC-ClinicDB-20-Styled-Diff r=1,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+combined,polyp-CVC-ClinicDB-20-Styled-Diff r=2,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+combined,polyp-CVC-ClinicDB-20-Styled-Diff r=3,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+combined,polyp-CVC-ClinicDB-30-Styled-Diff r=1,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+combined,polyp-CVC-ClinicDB-30-Styled-Diff r=2,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+combined,polyp-CVC-ClinicDB-30-Styled-Diff r=3,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+combined,polyp-CVC-ClinicDB-40-Styled-Diff r=1,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+combined,polyp-CVC-ClinicDB-40-Styled-Diff r=2,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+combined,polyp-CVC-ClinicDB-40-Styled-Diff r=3,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+combined,polyp-CVC-ClinicDB-GAN r=1,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+combined,polyp-CVC-ClinicDB-GAN r=2,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+combined,polyp-CVC-ClinicDB-GAN r=3,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+combined,polyp-HyperKvasir-10-Styled-Diff r=1,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+combined,polyp-HyperKvasir-10-Styled-Diff r=2,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+combined,polyp-HyperKvasir-10-Styled-Diff r=3,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+combined,polyp-HyperKvasir-20-Styled-Diff r=1,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+combined,polyp-HyperKvasir-20-Styled-Diff r=2,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+combined,polyp-HyperKvasir-20-Styled-Diff r=3,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+combined,polyp-HyperKvasir-30-Styled-Diff r=1,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+combined,polyp-HyperKvasir-30-Styled-Diff r=2,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+combined,polyp-HyperKvasir-30-Styled-Diff r=3,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+combined,polyp-HyperKvasir-40-Styled-Diff r=1,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+combined,polyp-HyperKvasir-40-Styled-Diff r=2,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+combined,polyp-HyperKvasir-40-Styled-Diff r=3,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+combined,polyp-HyperKvasir-GAN r=1,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+combined,polyp-HyperKvasir-GAN r=2,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+combined,polyp-HyperKvasir-GAN r=3,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+combined,polyp-PolypGen-10-Styled-Diff r=1,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+combined,polyp-PolypGen-10-Styled-Diff r=2,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+combined,polyp-PolypGen-10-Styled-Diff r=3,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+combined,polyp-PolypGen-20-Styled-Diff r=1,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+combined,polyp-PolypGen-20-Styled-Diff r=2,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+combined,polyp-PolypGen-20-Styled-Diff r=3,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,same,archival,preprint,16|32|64|128,16|32|64|128,128,128,128,128,,0,1,1,1,0,0
+combined,polyp-PolypGen-30-Styled-Diff r=1,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+combined,polyp-PolypGen-30-Styled-Diff r=2,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+combined,polyp-PolypGen-30-Styled-Diff r=3,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+combined,polyp-PolypGen-40-Styled-Diff r=1,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+combined,polyp-PolypGen-40-Styled-Diff r=2,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+combined,polyp-PolypGen-40-Styled-Diff r=3,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+combined,polyp-PolypGen-GAN r=1,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+combined,polyp-PolypGen-GAN r=2,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+combined,polyp-PolypGen-GAN r=3,STU-f1038cbd9fffb440faf8,practical_only,RPT-d6489fd4af9f38ecc853,2,2,shortfall,archival,preprint,16|32|64|128,16|32|64|128,128,,128,,,0,1,1,1,0,0
+combined,pos-seg-ControlNet,STU-c3baeb6fc1ac2111802e,practical_only,RPT-9fd10dd3938f5ee657be,4,4,shortfall,preprint,preprint,20|50|100|200|400,20|50|100|200|400,400,,400,,,0,1,1,1,0,0
+combined,pos-seg-Pos4CHD,STU-c3baeb6fc1ac2111802e,practical_only,RPT-9fd10dd3938f5ee657be,4,4,shortfall,preprint,preprint,20|50|100|200|400,20|50|100|200|400,400,,400,,,0,1,1,1,0,0
+combined,trash-SeaClear domain B3-Copy-paste,STU-df8a677c3ccad25eedcc,practical_only,RPT-2480ee26fe86f1ce64b9,2,2,shortfall,preprint,preprint,100,25,100,,100,,,0,0,1,0,0,1
+combined,trash-SeaClear domain B3-DALL-E,STU-df8a677c3ccad25eedcc,practical_only,RPT-2480ee26fe86f1ce64b9,2,2,shortfall,preprint,preprint,100,25,100,,100,,,0,0,1,0,0,1
+combined,trash-SeaClear domain B3-SD inpaint,STU-df8a677c3ccad25eedcc,practical_only,RPT-2480ee26fe86f1ce64b9,2,2,shortfall,preprint,preprint,100,25,100,,100,,,0,0,1,0,0,1
+combined,trash-SeaClear domain J2-Copy-paste,STU-df8a677c3ccad25eedcc,practical_only,RPT-2480ee26fe86f1ce64b9,2,2,shortfall,preprint,preprint,100,25,100,,100,,,0,0,1,0,0,1
+combined,trash-SeaClear domain J2-DALL-E,STU-df8a677c3ccad25eedcc,practical_only,RPT-2480ee26fe86f1ce64b9,2,2,smaller,preprint,preprint,100,25,100,25,100,25,,1,0,1,0,0,1
+combined,trash-SeaClear domain J2-SD inpaint,STU-df8a677c3ccad25eedcc,practical_only,RPT-2480ee26fe86f1ce64b9,2,2,shortfall,preprint,preprint,100,25,100,,100,,,0,0,1,0,0,1
+combined,trash-SeaClear domain L2-Copy-paste,STU-df8a677c3ccad25eedcc,practical_only,RPT-2480ee26fe86f1ce64b9,2,2,shortfall,preprint,preprint,100,25,100,,100,,,0,0,1,0,0,1
+combined,trash-SeaClear domain L2-DALL-E,STU-df8a677c3ccad25eedcc,practical_only,RPT-2480ee26fe86f1ce64b9,2,2,smaller,preprint,preprint,100,25,100,25,100,25,,1,0,1,0,0,1
+combined,trash-SeaClear domain L2-SD inpaint,STU-df8a677c3ccad25eedcc,practical_only,RPT-2480ee26fe86f1ce64b9,2,2,shortfall,preprint,preprint,100,25,100,,100,,,0,0,1,0,0,1
+combined,trash-SeaClear domain S1-Copy-paste,STU-df8a677c3ccad25eedcc,practical_only,RPT-2480ee26fe86f1ce64b9,2,2,shortfall,preprint,preprint,100,25,100,,100,,,0,0,1,0,0,1
+combined,trash-SeaClear domain S1-DALL-E,STU-df8a677c3ccad25eedcc,practical_only,RPT-2480ee26fe86f1ce64b9,2,2,smaller,preprint,preprint,100,25,100,25,100,25,,1,0,1,0,0,1
+combined,trash-SeaClear domain S1-SD inpaint,STU-df8a677c3ccad25eedcc,practical_only,RPT-2480ee26fe86f1ce64b9,2,2,shortfall,preprint,preprint,100,25,100,,100,,,0,0,1,0,0,1
+combined,trash-SeaClear domain S2-Copy-paste,STU-df8a677c3ccad25eedcc,practical_only,RPT-2480ee26fe86f1ce64b9,2,2,shortfall,preprint,preprint,100,25,100,,100,,,0,0,1,0,0,1
+combined,trash-SeaClear domain S2-DALL-E,STU-df8a677c3ccad25eedcc,practical_only,RPT-2480ee26fe86f1ce64b9,2,2,smaller,preprint,preprint,100,25,100,25,100,25,,1,0,1,0,0,1
+combined,trash-SeaClear domain S2-SD inpaint,STU-df8a677c3ccad25eedcc,practical_only,RPT-2480ee26fe86f1ce64b9,2,2,shortfall,preprint,preprint,100,25,100,,100,,,0,0,1,0,0,1

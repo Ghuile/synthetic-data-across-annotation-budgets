@@ -1,0 +1,3 @@
+report_id,key,cell_id,origin_family,source_report,evidence
+R8-MosaicFusion,R8-MosaicFusion-R50-MF-all-box-AP,P267-LVIS-MaskR-CNN-all-real,STU-43993c210172c6a0dad2,RPT-cb0dfbea173c3e844fe3,"Gen-n-Val Table 1 credits MosaicFusion for R50. The first ledger ID remains canonical. Same real score, support, endpoint and unit. Distinct assisted policies."
+R8-MosaicFusion,R8-MosaicFusion-R50-MF-rare-box-AP,P267-LVIS-MaskR-CNN-rare-real,STU-43993c210172c6a0dad2,RPT-cb0dfbea173c3e844fe3,"Gen-n-Val Table 1 credits MosaicFusion for R50. The first ledger ID remains canonical. Same real score, support, endpoint and unit. Distinct assisted policies."

@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-12",
+  "source_checkpoint": "ICLAMP-E7-e269b70aa4ba34d1",
+  "original_sample_date": "2026-12-11",
+  "stage1": "Uniform sequential draws without replacement from the ascending eligible family IDs.",
+  "stage2": "After all family draws, one uniform draw from ascending practical outcome IDs per selected family in stage-1 draw order.",
+  "algorithm": "SHA-256 of UTF-8 seed, one zero byte and the counter as 8 bytes unsigned big-endian. Increment counter after every digest. Interpret digest as unsigned big-endian h. Reject h >= 2^256 - (2^256 mod n), else use h mod n as zero-based index among n choices.",
+  "initial_state": {
+    "seed_utf8": "ICLAMP-E8|source-validation|broader-two-stage-sample|2026-12-11",
+    "counter": 0
+  },
+  "terminal_counter": 24,
+  "sampled_family_sequence": [
+    "RPT-S-d24bbd5eac4432249324",
+    "STU-1bfc86b6104931f75578",
+    "STU-62367e11b70c0c4d62cb",
+    "STU-da42d02be14c81a9c6ee",
+    "STU-1be21a7d487a678f5a04",
+    "RPT-S-a66bec77c208d0a25e31",
+    "RPT-S-4d8c481020c3acb190db",
+    "RPT-S-e194a55d4e420c304038",
+    "STU-1e951d1de962a556836a",
+    "RPT-S-4a39ab81230cefac01b0",
+    "STU-e44dec4d8b354e2d05bf",
+    "STU-0c3ad2ff48cee32bc21d"
+  ],
+  "sampled_outcome_sequence": [
+    "P2-O-1ff07f83471a25a10d25027d",
+    "P2-O-f907180e6373649dead37206",
+    "P2-O-fdda69f2665fb13793338216",
+    "P2-O-db24e6fa2d73966c8b0f76ec",
+    "P2-O-d7dd615f49a29f8bdaf7a941",
+    "P2-O-ec2348b59d1593af0e99a08b",
+    "P2-O-96744cfaff999e6f28b10212",
+    "P2-O-73900f0beb1b6db3c9863b8b",
+    "P2-O-2646bdd390d46608e67715f4",
+    "P2-O-117fc8131a1340562b2616ae",
+    "P2-O-18a75c9e0955e9300629b4b9",
+    "P2-O-bd6038fe6012b8ef5155efda"
+  ],
+  "draw_sequence_verified": true,
+  "all_selected_outcomes_linked_to_E10": true,
+  "projected_field_edits": 1209,
+  "distinct_corrected_sample_outcomes": 7,
+  "agreements_checked_against_selected_source_pairs": 12,
+  "prior_score_overlay_rows_outside_sample": 8,
+  "human_signoff_recorded": false
+}

@@ -1,0 +1,1461 @@
+report_id,family,design,r6_total,r6_comparable,r6_outcomes,r7_total,r7_comparable,r7_outcomes,changed
+Andreini2022TwoStageGAN,STU-a166ce6051f59580d367,A,0,0,{},0,0,{},0
+Aranya2026SRASeg,STU-d276e83f8e333e368118,A,12,0,"{""practical_only smaller"": 12}",12,0,"{""practical_only smaller"": 12}",0
+DET-FAB2021,STU-93e288fac574b328c156,A,0,0,{},0,0,{},0
+DET-GEO2017,STU-0c3ad2ff48cee32bc21d,A,36,0,"{""practical_only shortfall"": 3, ""practical_only smaller"": 33}",36,0,"{""practical_only shortfall"": 3, ""practical_only smaller"": 33}",0
+DET-HIN2019,STU-92e55a1738b13360cbb4,A,0,0,{},0,0,{},0
+DET-KEM2024,STU-4cc5cc6df6046d60b0bd,A,0,0,{},0,0,{},0
+DET-TANG2025,STU-33029b647ca4d28c9294,A,0,0,{},0,0,{},0
+Go2024Fundus,STU-cc957d76b18a60dfc93a,A,0,0,{},0,0,{},0
+Li2025Steel,STU-c017f0803008158ce1ed,A,0,0,{},0,0,{},0
+Menten2022OCTASim,STU-0811ada396956b2da29f,A,0,0,{},0,0,{},0
+Nazir2025DiffAug,STU-9d4743c166425709e5b6,A,0,0,{},0,0,{},0
+RPT-0340d6424564d84b7d66,STU-f381ea561760b8bfaf2b,A,0,0,{},0,0,{},0
+RPT-034a4c710d2985bcd239,STU-9a1409454ccb50cef927,A,0,0,{},0,0,{},0
+RPT-058187d05c4bf09bcd11,STU-fef3788dbf95b70335e2,A,0,0,{},0,0,{},0
+RPT-065ac8adef54b80c8b69,STU-d99424bd652d1fbe302f,A,0,0,{},0,0,{},0
+RPT-067b3460691e6710aa27,STU-e44dec4d8b354e2d05bf,A,0,0,{},0,0,{},0
+RPT-06b4496693c4e18afd9d,STU-cea81ce6ec190dc45e7b,A,0,0,{},0,0,{},0
+RPT-08ed126e8dd2ea31513c,STU-cd4a519d50ddd99342a8,A,0,0,{},0,0,{},0
+RPT-0907382c68acbee69a28,STU-50c47e16c4abdddcb2fe,A,0,0,{},0,0,{},0
+RPT-09fcfc1807016600ab45,STU-3424b8e8d4bc39d6166d,A,0,0,{},0,0,{},0
+RPT-0b4ce3f10a012a7feffa,STU-c52d3e0c3614ac825f22,A,0,0,{},0,0,{},0
+RPT-0ed35f78b652df6e8b30,STU-3bda13b1282fa1f166c6,A,0,0,{},0,0,{},0
+RPT-0eeb59be6721927bff9e,STU-ff1af6f539857b939282,A,0,0,{},0,0,{},0
+RPT-0f2127059df96be1fefd,STU-ad8d5b646bef451618f8,A,0,0,{},0,0,{},0
+RPT-11b3cad0b5be33736d7c,STU-a7fab347ab2cc491b6b7,A,0,0,{},0,0,{},0
+RPT-138e7c1d92607ae86953,STU-19a3dea559bd110a5268,A,0,0,{},0,0,{},0
+RPT-14578092262d5321f595,STU-d14b4d93cbf46a89638e,A,0,0,{},0,0,{},0
+RPT-168c6dabfac7bcc193c8,STU-940d68ecd7d1ce822ab3,A,2,0,"{""practical_only smaller"": 2}",2,0,"{""practical_only smaller"": 2}",0
+RPT-1d27542bfffa8df7060f,STU-48285c1271714759660b,A,0,0,{},0,0,{},0
+RPT-1e302513fda0da8f0576,STU-23b70447396335dc1ae7,A,0,0,{},0,0,{},0
+RPT-1e6723a6b619d38fa8fc,STU-38594584761043f078fb,A,0,0,{},0,0,{},0
+RPT-1ed9cd0293b6da5167c4,STU-6d0843ace4c17eec63f1,A,0,0,{},0,0,{},0
+RPT-1efe21bdd9f157298922,STU-d1be2fcb5503f4bd2332,A,0,0,{},0,0,{},0
+RPT-1f3b29ca42aa0e025da0,STU-81f7b6e8a40f604c0c68,A,0,0,{},0,0,{},0
+RPT-1f4ef5e05ec557779fbb,STU-aa075d6f42a81891bad3,A,0,0,{},0,0,{},0
+RPT-1fa5bbf754dd95b42e34,STU-0087b13d867d9e58e9f6,A,0,0,{},0,0,{},0
+RPT-21053065d9d1d758a46f,STU-13f645c0610ace3b4530,A,0,0,{},0,0,{},0
+RPT-23d504536879054d9e9e,STU-ae03ad6aa51d8796d139,A,0,0,{},0,0,{},0
+RPT-23d5af6f74e381419f98,STU-b1047f16cf2ec7e24b12,A,0,0,{},0,0,{},0
+RPT-2450b41f3b74504e2879,STU-1ca8a58f7c81e2d34b24,A,0,0,{},0,0,{},0
+RPT-2480ee26fe86f1ce64b9,STU-df8a677c3ccad25eedcc,A,30,0,"{""practical_only shortfall"": 22, ""practical_only smaller"": 8}",30,0,"{""practical_only shortfall"": 22, ""practical_only smaller"": 8}",0
+RPT-24ab404b9b236135ee10,STU-85374337f7a82bbbf5ba,A,0,0,{},0,0,{},0
+RPT-25556d894a074a767aed,STU-62f3eafd82166dcb066d,A,0,0,{},0,0,{},0
+RPT-2725352b54688ba4d012,STU-1aaf443fc26842cc0b28,A,0,0,{},0,0,{},0
+RPT-27371be5fee8d24e018e,STU-dfb7991dd74d876eda99,A,0,0,{},0,0,{},0
+RPT-2d9d1ee1b7716edc1206,STU-c9e6f85627d48b81d0ab,A,0,0,{},0,0,{},0
+RPT-305650fade25edd4fb0a,STU-a15db35a6266a29da154,A,0,0,{},0,0,{},0
+RPT-34c8cdbf6374a0ffbeb7,STU-f84f4224e5d56c76f261,A,0,0,{},0,0,{},0
+RPT-367f20921a424cde2b3d,STU-18bcc799f50e2bca64e4,A,0,0,{},0,0,{},0
+RPT-374b77734463a91b8efe,STU-ede74555020c403c3b0d,A,0,0,{},0,0,{},0
+RPT-37855b804b9bff3049f3,STU-2e0e38eb329e7d22dccc,A,0,0,{},0,0,{},0
+RPT-3812396f8261f39495d5,STU-6b35b60270139ef97c39,A,0,0,{},0,0,{},0
+RPT-382d8ac2c9f1085970ee,STU-dc29f5ee840bca1b10e3,A,0,0,{},0,0,{},0
+RPT-39bc69ea5577a8177582,STU-a8e1556d68498c980384,A,0,0,{},0,0,{},0
+RPT-3b2e0d09da8f6031b210,STU-5ba73ff86172217fcefd,A,6,4,"{""practical_only same"": 2, ""qualified same"": 4}",6,4,"{""practical_only same"": 2, ""qualified same"": 4}",0
+RPT-3b6f8403437afd50cc17,STU-72ab2b4956b300f6d817,A,0,0,{},0,0,{},0
+RPT-3c76962348a76f1ac260,STU-c29cd0c9385d69b2b17a,A,0,0,{},0,0,{},0
+RPT-3fddc52cdec149b01288,STU-2d2b121e4bf948a5bfda,A,0,0,{},0,0,{},0
+RPT-3feb02d25b4e991dd701,STU-2cd15703f3f91efe881d,A,0,0,{},0,0,{},0
+RPT-4565011ff4a3c88fb726,STU-b306c8d60d6fc827fae8,A,0,0,{},0,0,{},0
+RPT-475632c8a75e62888a28,STU-abf1f70d9d68c15596b4,A,0,0,{},0,0,{},0
+RPT-4832bc3716d7b283da17,STU-d16c5765113aaea26669,A,0,0,{},0,0,{},0
+RPT-4cc6f219b23001262750,STU-27258baca9b504f18276,A,0,0,{},0,0,{},0
+RPT-4e0dc35b4ad5daefa5ed,STU-a1637e0b48df1bfbd5cb,A,0,0,{},0,0,{},0
+RPT-53639b3a27ab991ad728,STU-22b347137da34945f1ef,A,0,0,{},0,0,{},0
+RPT-548bde7d6ddbc206b6b6,STU-cb3a01195356e5047948,A,0,0,{},1,1,"{""qualified same"": 1}",1
+RPT-548d2abbdbd2a6f1018d,STU-bcc118cd5b4bbe22e25b,A,0,0,{},0,0,{},0
+RPT-5600055429943b697cff,STU-058f48b0e8095e5dbed0,A,0,0,{},0,0,{},0
+RPT-574ddaef9b3874697c93,STU-6fab8d164358d92d5d22,A,0,0,{},0,0,{},0
+RPT-57be21d877988872596d,STU-9b59bd433608fd14148a,A,0,0,{},0,0,{},0
+RPT-5805e5638c30b4d65643,STU-1355c7ef58d8bd72a847,A,0,0,{},0,0,{},0
+RPT-58f1ec3803cdf1bd595f,STU-a8168215acb273f2be93,A,0,0,{},0,0,{},0
+RPT-5dd21b5e1de636e50915,STU-b0f0e7340f2d86719db2,A,0,0,{},0,0,{},0
+RPT-61d1c67877e2ae98bbbb,STU-ac3834a0144a86081d88,A,0,0,{},0,0,{},0
+RPT-61edf802dea25228387a,STU-068443960bbbbb8ee289,A,0,0,{},0,0,{},0
+RPT-62f5d2014bbd1e3ebc7d,STU-955271b91e18cc81cf5d,A,0,0,{},0,0,{},0
+RPT-636b45624c0d915df6c9,STU-2df9e23e08f6e1c2de03,A,0,0,{},0,0,{},0
+RPT-66257fc7e933f22bd951,STU-ac8aafa33c0b87a1540e,A,5,5,"{""qualified same"": 3, ""qualified smaller"": 2}",5,5,"{""qualified same"": 3, ""qualified smaller"": 2}",0
+RPT-6886242c2549fffd394c,STU-35fbc189bcc7ff7234ae,A,0,0,{},0,0,{},0
+RPT-6a18bcf60dd890b5ed17,STU-efb1a6186ec08dfeb64e,A,0,0,{},0,0,{},0
+RPT-6b4abd97e334ca12871c,STU-864954d4a9061707b85b,A,0,0,{},0,0,{},0
+RPT-6b8713682bb6aacfd530,STU-f6751e175f31f754fae6,A,0,0,{},0,0,{},0
+RPT-6ba12fdb383fbdf91c95,STU-62367e11b70c0c4d62cb,A,0,0,{},0,0,{},0
+RPT-6c81f93ba73aab0dc9cf,STU-0ff83ef163ca6325e5fc,A,0,0,{},0,0,{},0
+RPT-6d1169c396a41acac098,STU-d9e0d6e78326b0da4714,A,0,0,{},0,0,{},0
+RPT-6ffce6e94d7d2380f4be,STU-4cb6fa66a946aa1a4897,A,0,0,{},0,0,{},0
+RPT-74a01bb783cff093cb7c,STU-31e6b5615daeddef4883,A,0,0,{},0,0,{},0
+RPT-74ebfe170bf299aef0e5,STU-e9a133ae3bf7ff28abac,A,0,0,{},0,0,{},0
+RPT-75a86c0c863357d93b77,STU-881358c44ab5ffecabdc,A,0,0,{},0,0,{},0
+RPT-779ce0b320d1b51e5850,STU-b3c7785e4d016cb08e40,A,0,0,{},0,0,{},0
+RPT-78b2d7ad0427b25bd421,STU-c67616e4a5fdb3d1eb51,A,0,0,{},0,0,{},0
+RPT-7b0beebde0410dbb7f9a,STU-91818d0021b13545bf64,A,0,0,{},0,0,{},0
+RPT-7b0eefa9e3dcf328a3af,STU-ca5bf7a637d97acdd0bf,A,0,0,{},0,0,{},0
+RPT-7b1b0ed3fe4e28f632a6,STU-09e99fa7a26d21dea212,A,0,0,{},0,0,{},0
+RPT-7c0d29a9f477017da9bc,STU-2739589336650dc598dc,A,0,0,{},0,0,{},0
+RPT-817a3f6ef3293b2fd8f5,STU-4a5ca6b03a737b609e59,A,0,0,{},0,0,{},0
+RPT-84a439a1daf0751cad52,STU-d94402afa4eb84a84fda,A,1,0,"{""practical_only shortfall"": 1}",1,0,"{""practical_only shortfall"": 1}",0
+RPT-8bbbf87d2b3b520be10b,STU-1fbc15fb45be3cf1d62a,A,0,0,{},0,0,{},0
+RPT-8bd1e5b8be3d68ef41c1,STU-c215f6c6afcf472ab0da,A,0,0,{},0,0,{},0
+RPT-8ca925f3c4d955053ec9,STU-db25a2743d1949e77141,A,8,2,"{""practical_only shortfall"": 2, ""practical_only smaller"": 4, ""qualified smaller"": 2}",8,2,"{""practical_only shortfall"": 2, ""practical_only smaller"": 4, ""qualified smaller"": 2}",0
+RPT-903eb752436c642bd6d6,STU-e20182efc4ed7afa9537,A,0,0,{},0,0,{},0
+RPT-90493012624ff0a0bdd6,STU-b5226dd659f4c2359336,A,0,0,{},0,0,{},0
+RPT-9443f2621618443e1b0c,STU-29735208e30f6b708610,A,0,0,{},0,0,{},0
+RPT-991fdc08a53b22d30f69,STU-1e951d1de962a556836a,A,0,0,{},0,0,{},0
+RPT-9a185dd61d3dcc1d624a,STU-7679b897da2d735cba9c,A,0,0,{},0,0,{},0
+RPT-9a45232a65d14ea2e540,STU-1d14c41da376054874ba,A,0,0,{},0,0,{},0
+RPT-9aaaf0ab9db79cc737e8,STU-15d0162b2219888f1708,A,0,0,{},0,0,{},0
+RPT-9fd10dd3938f5ee657be,STU-c3baeb6fc1ac2111802e,A,8,0,"{""practical_only same"": 3, ""practical_only shortfall"": 5}",8,0,"{""practical_only same"": 3, ""practical_only shortfall"": 5}",0
+RPT-S-00bff12a82454d9287e2,RPT-S-00bff12a82454d9287e2,A,0,0,{},0,0,{},0
+RPT-S-03b57df77bc691ce5322,RPT-S-03b57df77bc691ce5322,A,0,0,{},0,0,{},0
+RPT-S-06bdb2c89fac9b5dd72f,RPT-S-06bdb2c89fac9b5dd72f,A,0,0,{},0,0,{},0
+RPT-S-0849aaab1f90c7c5e3a7,RPT-S-0849aaab1f90c7c5e3a7,A,0,0,{},0,0,{},0
+RPT-S-0a349a6521acfab11b41,RPT-S-0a349a6521acfab11b41,A,0,0,{},0,0,{},0
+RPT-S-0a6b6c49d60e31cddd94,RPT-S-0a6b6c49d60e31cddd94,A,0,0,{},0,0,{},0
+RPT-S-0bbd282c2ac04559546a,RPT-S-0bbd282c2ac04559546a,A,0,0,{},0,0,{},0
+RPT-S-0dda1ce1018ae690a8ba,RPT-S-0dda1ce1018ae690a8ba,A,3,0,"{""practical_only same"": 1, ""practical_only shortfall"": 2}",3,0,"{""practical_only same"": 1, ""practical_only shortfall"": 2}",0
+RPT-S-0e5b508f99407c938444,RPT-S-0e5b508f99407c938444,A,0,0,{},0,0,{},0
+RPT-S-0e824d981f427bbdafe3,RPT-S-0e824d981f427bbdafe3,A,0,0,{},0,0,{},0
+RPT-S-10db266e373a3ac71e29,RPT-S-10db266e373a3ac71e29,A,0,0,{},0,0,{},0
+RPT-S-11d09ad572ed0842e004,RPT-S-11d09ad572ed0842e004,A,0,0,{},0,0,{},0
+RPT-S-134267e137ced775126a,RPT-S-134267e137ced775126a,A,6,5,"{""practical_only smaller"": 1, ""qualified smaller"": 5}",6,5,"{""practical_only smaller"": 1, ""qualified smaller"": 5}",0
+RPT-S-13a211c54f0fa76d9431,RPT-S-13a211c54f0fa76d9431,A,0,0,{},0,0,{},0
+RPT-S-142a653c9867d52d5d9f,RPT-S-142a653c9867d52d5d9f,A,0,0,{},0,0,{},0
+RPT-S-14c6b17ee0e0ebab4e7e,RPT-S-14c6b17ee0e0ebab4e7e,A,0,0,{},0,0,{},0
+RPT-S-14f7d740ac292a0c2715,RPT-S-14f7d740ac292a0c2715,A,0,0,{},0,0,{},0
+RPT-S-157139c8e5b8682ad82d,RPT-S-157139c8e5b8682ad82d,A,0,0,{},0,0,{},0
+RPT-S-15e3b3b05b4a59b5e072,RPT-S-15e3b3b05b4a59b5e072,A,1,0,"{""practical_only same"": 1}",1,0,"{""practical_only same"": 1}",0
+RPT-S-17e7aa968e9c7acee556,RPT-S-17e7aa968e9c7acee556,A,0,0,{},0,0,{},0
+RPT-S-1b0ed45a61860128507a,RPT-S-1b0ed45a61860128507a,A,0,0,{},0,0,{},0
+RPT-S-1c8a9a24711c0a5c984d,RPT-S-1c8a9a24711c0a5c984d,A,0,0,{},0,0,{},0
+RPT-S-1ed804afc096321f4736,RPT-S-1ed804afc096321f4736,A,0,0,{},0,0,{},0
+RPT-S-1f1693b67d59be421d7a,RPT-S-1f1693b67d59be421d7a,A,0,0,{},0,0,{},0
+RPT-S-20c04682496846951e31,RPT-S-20c04682496846951e31,A,0,0,{},0,0,{},0
+RPT-S-213aa3440ba4cb3085d9,RPT-S-213aa3440ba4cb3085d9,A,0,0,{},0,0,{},0
+RPT-S-25a6515102345d1dfc17,RPT-S-25a6515102345d1dfc17,A,0,0,{},0,0,{},0
+RPT-S-27246959a703bcc14c80,RPT-S-27246959a703bcc14c80,A,29,0,"{""practical_only same"": 15, ""practical_only smaller"": 14}",29,0,"{""practical_only same"": 15, ""practical_only smaller"": 14}",0
+RPT-S-2799834c536b863c5625,RPT-S-2799834c536b863c5625,A,6,6,"{""qualified same"": 4, ""qualified shortfall"": 2}",6,6,"{""qualified same"": 4, ""qualified shortfall"": 2}",0
+RPT-S-289d961fb4277ca7de65,RPT-S-289d961fb4277ca7de65,A,0,0,{},0,0,{},0
+RPT-S-28f7597b905dbb49ff13,RPT-S-28f7597b905dbb49ff13,A,9,0,"{""practical_only larger"": 1, ""practical_only shortfall"": 1, ""practical_only smaller"": 7}",9,0,"{""practical_only larger"": 1, ""practical_only shortfall"": 1, ""practical_only smaller"": 7}",0
+RPT-S-292936a037324a2a1691,RPT-S-292936a037324a2a1691,A,0,0,{},0,0,{},0
+RPT-S-2b0a9f7ea75c965039fb,RPT-S-2b0a9f7ea75c965039fb,A,7,0,"{""practical_only same"": 7}",7,0,"{""practical_only same"": 7}",0
+RPT-S-2b8ec1894516ab6668f2,RPT-S-2b8ec1894516ab6668f2,A,0,0,{},0,0,{},0
+RPT-S-3500d6f007b779ef5a89,RPT-S-3500d6f007b779ef5a89,A,8,0,"{""practical_only same"": 8}",8,0,"{""practical_only same"": 8}",0
+RPT-S-36552b5a0cd23cf802bf,RPT-S-36552b5a0cd23cf802bf,A,0,0,{},0,0,{},0
+RPT-S-37c082a1b7c423c4ece8,RPT-S-37c082a1b7c423c4ece8,A,0,0,{},0,0,{},0
+RPT-S-3a8e068d6738a8265834,RPT-S-3a8e068d6738a8265834,A,0,0,{},0,0,{},0
+RPT-S-3b37350ecf149252dc6b,RPT-S-3b37350ecf149252dc6b,A,0,0,{},0,0,{},0
+RPT-S-3d47db2cc587c76e755a,RPT-S-3d47db2cc587c76e755a,A,0,0,{},0,0,{},0
+RPT-S-434a4e6c83a01f772613,RPT-S-434a4e6c83a01f772613,A,2,0,"{""practical_only smaller"": 2}",2,0,"{""practical_only smaller"": 2}",0
+RPT-S-468d575acde0d6e819c1,RPT-S-468d575acde0d6e819c1,A,0,0,{},0,0,{},0
+RPT-S-4a39ab81230cefac01b0,RPT-S-4a39ab81230cefac01b0,A,0,0,{},0,0,{},0
+RPT-S-4bdb86c2f96d3604e860,RPT-S-4bdb86c2f96d3604e860,A,0,0,{},0,0,{},0
+RPT-S-4c5ce4877a52ca4c3704,RPT-S-4c5ce4877a52ca4c3704,A,0,0,{},0,0,{},0
+RPT-S-4d7b33903d251919f99a,RPT-S-4d7b33903d251919f99a,A,2,0,"{""practical_only smaller"": 2}",2,0,"{""practical_only smaller"": 2}",0
+RPT-S-4d8c481020c3acb190db,RPT-S-4d8c481020c3acb190db,A,0,0,{},0,0,{},0
+RPT-S-50aa7c27cbb06adaa65a,RPT-S-50aa7c27cbb06adaa65a,A,0,0,{},0,0,{},0
+RPT-S-51e1c554bfa04e08a2e3,RPT-S-51e1c554bfa04e08a2e3,A,0,0,{},0,0,{},0
+RPT-S-54e02e65a3ad18a72f4c,RPT-S-54e02e65a3ad18a72f4c,A,3,3,"{""qualified same"": 3}",3,3,"{""qualified same"": 3}",0
+RPT-S-5baf7d58132535c4b00e,RPT-S-5baf7d58132535c4b00e,A,0,0,{},0,0,{},0
+RPT-S-6612b3f4d6957d23b7c2,RPT-S-6612b3f4d6957d23b7c2,A,0,0,{},0,0,{},0
+RPT-S-6889959f6fc2b2a88457,RPT-S-6889959f6fc2b2a88457,A,0,0,{},0,0,{},0
+RPT-S-783e13962ee5964bca4a,RPT-S-783e13962ee5964bca4a,A,28,0,"{""practical_only same"": 4, ""practical_only shortfall"": 12, ""practical_only smaller"": 12}",28,0,"{""practical_only same"": 4, ""practical_only shortfall"": 12, ""practical_only smaller"": 12}",0
+RPT-S-78be76a553caeea964c4,RPT-S-78be76a553caeea964c4,A,22,0,"{""practical_only larger"": 1, ""practical_only same"": 4, ""practical_only shortfall"": 4, ""practical_only smaller"": 13}",22,0,"{""practical_only larger"": 1, ""practical_only same"": 4, ""practical_only shortfall"": 4, ""practical_only smaller"": 13}",0
+RPT-S-7b61f71e8a36332b4a1f,RPT-S-7b61f71e8a36332b4a1f,A,0,0,{},0,0,{},0
+RPT-S-850bc8a486ffe4b83dd3,RPT-S-850bc8a486ffe4b83dd3,A,0,0,{},0,0,{},0
+RPT-S-8a5578562889527846c3,RPT-S-8a5578562889527846c3,A,0,0,{},0,0,{},0
+RPT-S-8ac55abe2e69150aca24,RPT-S-8ac55abe2e69150aca24,A,0,0,{},0,0,{},0
+RPT-S-91585ad9837fe194bd7a,RPT-S-91585ad9837fe194bd7a,A,0,0,{},0,0,{},0
+RPT-S-948851b770fad922089e,RPT-S-948851b770fad922089e,A,1,0,"{""practical_only smaller"": 1}",1,0,"{""practical_only smaller"": 1}",0
+RPT-S-96fa2d05a4b866307fe8,RPT-S-96fa2d05a4b866307fe8,A,0,0,{},0,0,{},0
+RPT-S-98d3756a2be94c8cd079,RPT-S-98d3756a2be94c8cd079,A,0,0,{},0,0,{},0
+RPT-S-9b125b1ca7e3438ecfc7,RPT-S-9b125b1ca7e3438ecfc7,A,0,0,{},0,0,{},0
+RPT-S-9b7d650cf1a4d08bda2a,RPT-S-9b7d650cf1a4d08bda2a,A,0,0,{},0,0,{},0
+RPT-S-9e18d68843863d7d20f9,RPT-S-9e18d68843863d7d20f9,A,0,0,{},0,0,{},0
+RPT-S-a06d2a7b3708b72ff4cd,RPT-S-a06d2a7b3708b72ff4cd,A,5,0,"{""practical_only same"": 3, ""practical_only smaller"": 2}",5,0,"{""practical_only same"": 3, ""practical_only smaller"": 2}",0
+RPT-S-a0c25f7b96f62dd2cf0a,RPT-S-a0c25f7b96f62dd2cf0a,A,0,0,{},0,0,{},0
+RPT-S-a33f40d6de67c6a3b88a,RPT-S-a33f40d6de67c6a3b88a,A,0,0,{},0,0,{},0
+RPT-S-a5ca6156d4a42a75031d,RPT-S-a5ca6156d4a42a75031d,A,0,0,{},0,0,{},0
+RPT-S-a66bec77c208d0a25e31,RPT-S-a66bec77c208d0a25e31,A,0,0,{},0,0,{},0
+RPT-S-a89dd8a5e81b765d45f5,RPT-S-a89dd8a5e81b765d45f5,A,10,10,"{""qualified shortfall"": 10}",10,10,"{""qualified shortfall"": 10}",0
+RPT-S-a97680ee36de80ffa21e,RPT-S-a97680ee36de80ffa21e,A,0,0,{},0,0,{},0
+RPT-S-abb883c69586dea77406,RPT-S-abb883c69586dea77406,A,0,0,{},0,0,{},0
+RPT-S-ac32ed5c60f3d0df21fc,RPT-S-ac32ed5c60f3d0df21fc,A,0,0,{},0,0,{},0
+RPT-S-b8e1633259e7dd2d2db6,RPT-S-b8e1633259e7dd2d2db6,A,0,0,{},0,0,{},0
+RPT-S-c0067a85cb6c88dc615f,RPT-S-c0067a85cb6c88dc615f,A,36,0,"{""practical_only same"": 11, ""practical_only shortfall"": 11, ""practical_only smaller"": 14}",36,0,"{""practical_only same"": 11, ""practical_only shortfall"": 11, ""practical_only smaller"": 14}",0
+RPT-S-c19ebdaca826198bffee,RPT-S-c19ebdaca826198bffee,A,0,0,{},0,0,{},0
+RPT-S-c25a1f0ef80330d1414b,RPT-S-c25a1f0ef80330d1414b,A,1,0,"{""practical_only same"": 1}",1,0,"{""practical_only same"": 1}",0
+RPT-S-c4b529aaa385aeaf7d53,RPT-S-c4b529aaa385aeaf7d53,A,0,0,{},0,0,{},0
+RPT-S-c524bd96f63b39e1b80c,RPT-S-c524bd96f63b39e1b80c,A,0,0,{},0,0,{},0
+RPT-S-c660d783f7b1912491be,RPT-S-c660d783f7b1912491be,A,0,0,{},0,0,{},0
+RPT-S-c79cab0580d73a356ce0,RPT-S-c79cab0580d73a356ce0,A,4,0,"{""practical_only same"": 3, ""practical_only smaller"": 1}",4,0,"{""practical_only same"": 3, ""practical_only smaller"": 1}",0
+RPT-S-c9675aa7d60c090ca0ac,RPT-S-c9675aa7d60c090ca0ac,A,0,0,{},0,0,{},0
+RPT-S-c9ab23ce00772bea6649,RPT-S-c9ab23ce00772bea6649,A,0,0,{},0,0,{},0
+RPT-S-cb87bb3d4d33c7b0036d,RPT-S-cb87bb3d4d33c7b0036d,A,0,0,{},0,0,{},0
+RPT-S-cfba036a28af5a260c90,RPT-S-cfba036a28af5a260c90,A,8,0,"{""practical_only smaller"": 8}",8,0,"{""practical_only smaller"": 8}",0
+RPT-S-d24bbd5eac4432249324,RPT-S-d24bbd5eac4432249324,A,2,0,"{""practical_only same"": 2}",2,0,"{""practical_only same"": 2}",0
+RPT-S-d98e7677d2ad093f9605,RPT-S-d98e7677d2ad093f9605,A,1,1,"{""qualified same"": 1}",1,1,"{""qualified same"": 1}",0
+RPT-S-d9a29ba93927ac93e2e7,RPT-S-d9a29ba93927ac93e2e7,A,22,0,"{""practical_only same"": 2, ""practical_only shortfall"": 12, ""practical_only smaller"": 8}",22,0,"{""practical_only same"": 2, ""practical_only shortfall"": 12, ""practical_only smaller"": 8}",0
+RPT-S-dc3c888119c7cccf1a83,RPT-S-dc3c888119c7cccf1a83,A,0,0,{},0,0,{},0
+RPT-S-dea73af4743a49041204,RPT-S-dea73af4743a49041204,A,0,0,{},0,0,{},0
+RPT-S-df2117484c88d587cc62,RPT-S-df2117484c88d587cc62,A,0,0,{},0,0,{},0
+RPT-S-e0beded56dd94b7d9e41,RPT-S-e0beded56dd94b7d9e41,A,2,2,"{""qualified same"": 2}",2,2,"{""qualified same"": 2}",0
+RPT-S-e18780cf14ed6310e3f1,RPT-S-e18780cf14ed6310e3f1,A,30,30,"{""qualified same"": 24, ""qualified shortfall"": 4, ""qualified smaller"": 2}",30,30,"{""qualified same"": 24, ""qualified shortfall"": 4, ""qualified smaller"": 2}",0
+RPT-S-e194a55d4e420c304038,RPT-S-e194a55d4e420c304038,A,0,0,{},0,0,{},0
+RPT-S-e3b2222d6b0b95f8e4a3,RPT-S-e3b2222d6b0b95f8e4a3,A,6,0,"{""practical_only shortfall"": 4, ""practical_only smaller"": 2}",6,0,"{""practical_only shortfall"": 4, ""practical_only smaller"": 2}",0
+RPT-S-e74608c18b61eb8aa03f,RPT-S-e74608c18b61eb8aa03f,A,0,0,{},0,0,{},0
+RPT-S-e7f4e10db2b78ec4aca4,RPT-S-e7f4e10db2b78ec4aca4,A,0,0,{},0,0,{},0
+RPT-S-ea91a0917ebfe2705d10,RPT-S-ea91a0917ebfe2705d10,A,0,0,{},0,0,{},0
+RPT-S-ed3566ce57a7cfdf7ff7,RPT-S-ed3566ce57a7cfdf7ff7,A,10,10,"{""qualified same"": 6, ""qualified shortfall"": 4}",10,10,"{""qualified same"": 6, ""qualified shortfall"": 4}",0
+RPT-S-eefa4be0c4418cf725e7,RPT-S-eefa4be0c4418cf725e7,A,15,8,"{""practical_only same"": 1, ""practical_only smaller"": 6, ""qualified same"": 5, ""qualified shortfall"": 1, ""qualified smaller"": 2}",15,8,"{""practical_only same"": 1, ""practical_only smaller"": 6, ""qualified same"": 5, ""qualified shortfall"": 1, ""qualified smaller"": 2}",0
+RPT-S-f01b36563e21a4e58f0f,RPT-S-f01b36563e21a4e58f0f,A,21,0,"{""practical_only shortfall"": 17, ""practical_only smaller"": 4}",21,0,"{""practical_only shortfall"": 17, ""practical_only smaller"": 4}",0
+RPT-S-f2c9f387b8f14711ce8f,RPT-S-f2c9f387b8f14711ce8f,A,0,0,{},0,0,{},0
+RPT-S-fb5ed042316bbd655a44,RPT-S-fb5ed042316bbd655a44,A,0,0,{},0,0,{},0
+RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,A,152,76,"{""practical_only same"": 32, ""practical_only shortfall"": 8, ""practical_only smaller"": 36, ""qualified larger"": 1, ""qualified same"": 12, ""qualified shortfall"": 19, ""qualified smaller"": 44}",152,76,"{""practical_only same"": 32, ""practical_only shortfall"": 8, ""practical_only smaller"": 36, ""qualified larger"": 1, ""qualified same"": 12, ""qualified shortfall"": 19, ""qualified smaller"": 44}",0
+RPT-a00533cba66a5085db64,STU-be2af942d241dfad8319,A,0,0,{},0,0,{},0
+RPT-a27e232df019a268b85f,STU-81120cae95b50629ff78,A,0,0,{},0,0,{},0
+RPT-a4f6f371574647d4fe7e,STU-b6437de29274e23cc057,A,0,0,{},0,0,{},0
+RPT-a7d96a48cb7e63ee3021,STU-0bbea0e2c1674694d22c,A,0,0,{},0,0,{},0
+RPT-abe5866dd61022dd0880,STU-97e48ca672424152b3c3,A,0,0,{},0,0,{},0
+RPT-ac9f3195c8839c91fd04,STU-fe34b4b0623a824176d9,A,0,0,{},0,0,{},0
+RPT-ae8439c7fdf772e55519,STU-c4d86691f60b8bfca281,A,0,0,{},0,0,{},0
+RPT-b00c28c5677595da8ae5,STU-8208f8fe3b4187360be8,A,0,0,{},0,0,{},0
+RPT-b0aa14b602dd89c76b96,STU-ea5c8ede7cb94fe5f1b3,A,0,0,{},0,0,{},0
+RPT-b2daa0bcd262e3f4e585,STU-2955bae5e5483f5a87c9,A,0,0,{},0,0,{},0
+RPT-b3afc910c82db3b3596b,STU-8f507b2975ffffdc6b6a,A,0,0,{},0,0,{},0
+RPT-b85cc15917685ffdb4fc,STU-0c91d7490a976da76d73,A,0,0,{},0,0,{},0
+RPT-b86c39cf8b0573d0d336,STU-273d0e3c55c18114696c,A,0,0,{},0,0,{},0
+RPT-ba7742b5267ce2298128,STU-61f55e2be6e5cd49672b,A,0,0,{},0,0,{},0
+RPT-ba9a713e205b22b25b05,STU-ce3e9ace6ddfe7e774ae,A,0,0,{},0,0,{},0
+RPT-bae5525beddb445b5e38,STU-e9fe1d92ddf619f9d848,A,0,0,{},0,0,{},0
+RPT-bb659c62d5939d9c8766,STU-0a4d900be10dc49a5d07,A,0,0,{},0,0,{},0
+RPT-c07d4334b03c053d45b3,STU-851306f4292dee661d45,A,0,0,{},0,0,{},0
+RPT-c1f0cc77aadaaf0f538d,STU-0f3910a295e74d0a605d,A,0,0,{},0,0,{},0
+RPT-c3bc66ec520fce8b775b,STU-62ed4280d75d898ea56e,A,0,0,{},0,0,{},0
+RPT-c43768bdd5d8fd04bcd4,STU-63495b901d39272ed259,A,0,0,{},0,0,{},0
+RPT-c7d89643d02a2131a77d,STU-3fdf593f6a6c09938847,A,0,0,{},0,0,{},0
+RPT-c9c86730f6db7c23f529,STU-4dedf8d9300912ec4b57,A,0,0,{},0,0,{},0
+RPT-cb0dfbea173c3e844fe3,STU-43993c210172c6a0dad2,A,1,1,"{""qualified smaller"": 1}",1,1,"{""qualified smaller"": 1}",0
+RPT-cc3857cb6c44cd4979a6,STU-b82840cf5cffa34e03af,A,0,0,{},0,0,{},0
+RPT-ccd6f7611375a18fa078,STU-02802464292348ed8ec0,A,0,0,{},0,0,{},0
+RPT-d06e11dd9213632ad48f,STU-7e2a9245a0cb711f37a8,A,0,0,{},0,0,{},0
+RPT-d07629ffad9dbde187e3,STU-5610cde055ee2a0da99e,A,0,0,{},0,0,{},0
+RPT-d2b4da4d23f2962a9860,STU-19a3dea559bd110a5268,A,0,0,{},0,0,{},0
+RPT-d51bafdc0faac020962d,STU-a62f97dbe0b88ab83bda,A,0,0,{},0,0,{},0
+RPT-d6489fd4af9f38ecc853,STU-f1038cbd9fffb440faf8,A,90,0,"{""practical_only same"": 19, ""practical_only shortfall"": 71}",90,0,"{""practical_only same"": 19, ""practical_only shortfall"": 71}",0
+RPT-d69cedada491924b5ac7,STU-d20ccf39a4b394c8d431,A,0,0,{},0,0,{},0
+RPT-d8f6d0c4de6e48406cdf,STU-1a467b30b8b4752507bc,A,0,0,{},0,0,{},0
+RPT-d91a787fd51aa6992490,STU-b58922c1a966a646d49b,A,0,0,{},0,0,{},0
+RPT-db21c75b2623a71b75f7,STU-294ebe73336d95bae442,A,0,0,{},0,0,{},0
+RPT-dcb5459a60e2dd34dfd1,STU-eeae1acec6a9047b92e0,A,0,0,{},0,0,{},0
+RPT-e391c321bf1c65d821b1,STU-d732dc8ae2faf4c2aaab,A,0,0,{},0,0,{},0
+RPT-e6e0f9b901d6b31306a2,STU-2f0f8438910e97c8dcbf,A,0,0,{},0,0,{},0
+RPT-e9007ee76cb214fef5a2,STU-6f1c0b24b5011878980d,A,2,0,"{""practical_only shortfall"": 2}",2,0,"{""practical_only shortfall"": 2}",0
+RPT-f061347eb15faa9c2e26,STU-96e16896c4461d694315,A,0,0,{},0,0,{},0
+RPT-f0b94dbf21409f80f764,STU-567292fde6abfd63a07a,A,0,0,{},0,0,{},0
+RPT-f4687dc3bf65d135b232,STU-9c6f3fa69e440fdf58ad,A,20,0,"{""practical_only shortfall"": 4, ""practical_only smaller"": 16}",20,0,"{""practical_only shortfall"": 4, ""practical_only smaller"": 16}",0
+RPT-f6089dc479bf0ac278ca,STU-48151c86f2380cf7d181,A,12,0,"{""practical_only larger"": 1, ""practical_only same"": 6, ""practical_only shortfall"": 1, ""practical_only smaller"": 4}",12,0,"{""practical_only larger"": 1, ""practical_only same"": 6, ""practical_only shortfall"": 1, ""practical_only smaller"": 4}",0
+RPT-f62eedf0e51eaf9fa3fa,STU-68b45c50dd234a6d650f,A,0,0,{},0,0,{},0
+RPT-f83545d0632ac62759fa,STU-7dbb9b943be18cc934ca,A,0,0,{},0,0,{},0
+RPT-f91eac2b35b4b65d82d6,STU-3dd918233b32df3a7fc3,A,0,0,{},0,0,{},0
+RPT-fb7c8b4310220a6e7480,STU-8f05f76d885834952a56,A,0,0,{},0,0,{},0
+RPT-febc36d9d43d33a130bc,STU-26a51302f5bcebd7763f,A,0,0,{},0,0,{},0
+RPT-ff71c697aa4ef4c4a1fe,STU-9c6f3fa69e440fdf58ad,A,2,0,"{""practical_only smaller"": 2}",2,0,"{""practical_only smaller"": 2}",0
+SEG-COO2026,STU-93e679c2f70f5ed02ea4,A,0,0,{},0,0,{},0
+SEG-DATASETDM2023,STU-b96050893e394ccb13dc,A,6,0,"{""practical_only same"": 5, ""practical_only smaller"": 1}",6,0,"{""practical_only same"": 5, ""practical_only smaller"": 1}",0
+SEG-FLOTZINGER2025,STU-0acdf6ed89bc3ae14f00,A,0,0,{},0,0,{},0
+SEG-GEOSIM2021,STU-55cdd25a4fc8940f7323,A,0,0,{},0,0,{},0
+SEG-KEL2024,STU-2b9c93d419772b50c7c4,A,0,0,{},0,0,{},0
+SEG-NEF2018,STU-178d634313a19ff587a5,A,0,0,{},0,0,{},0
+SEG-NGU2023,STU-44a588fb1b3c4497203b,A,0,0,{},0,0,{},0
+SEG-RIC2016,STU-8f19db66ce6ee310960a,A,1,0,"{""practical_only smaller"": 1}",1,0,"{""practical_only smaller"": 1}",0
+SEG-ROE2026,STU-5dd472263beac3e02b79,A,0,0,{},0,0,{},0
+SEG-ROS2016,STU-08a2322a47fec80b1af2,A,0,0,{},0,0,{},0
+SEG-SHA2016,STU-8e4cc54f059b05c817d6,A,0,0,{},0,0,{},0
+SEG-VAR2017,STU-af0cca4b4b2dbd77d1c0,A,0,0,{},0,0,{},0
+SEG-WU2023,STU-c1ee6ccbaea154bb6e64,A,34,0,"{""practical_only same"": 4, ""practical_only shortfall"": 13, ""practical_only smaller"": 17}",34,0,"{""practical_only same"": 4, ""practical_only shortfall"": 13, ""practical_only smaller"": 17}",0
+SEG-YE2024,STU-6e44591b37decc5eb32b,A,6,0,"{""practical_only same"": 6}",6,0,"{""practical_only same"": 6}",0
+Zhang2025GenSeg,STU-328549802dcafbadb5b5,A,36,0,"{""practical_only same"": 18, ""practical_only shortfall"": 1, ""practical_only smaller"": 17}",36,0,"{""practical_only same"": 18, ""practical_only shortfall"": 1, ""practical_only smaller"": 17}",0
+dwibedi2017,STU-853f1065198fcbae77f2,A,7,0,"{""practical_only smaller"": 7}",7,0,"{""practical_only smaller"": 7}",0
+fang2024,STU-bf273625197e1986a916,A,46,46,"{""qualified same"": 28, ""qualified shortfall"": 18}",46,46,"{""qualified same"": 28, ""qualified shortfall"": 18}",0
+feng2024,STU-833f1ccb8d627576b911,A,1,1,"{""qualified same"": 1}",1,1,"{""qualified same"": 1}",0
+freemask2023,STU-4e208f2f85f98719ab4b,A,0,0,{},0,0,{},0
+geodiffusion2024,STU-90950f670d924fa5369d,A,2,0,"{""practical_only smaller"": 2}",2,0,"{""practical_only smaller"": 2}",0
+kar2019,STU-4d2d0c83d55348e0a26b,A,0,0,{},0,0,{},0
+li2024,STU-e0b15e97f227dd0c888d,A,2,0,"{""practical_only same"": 1, ""practical_only smaller"": 1}",2,0,"{""practical_only same"": 1, ""practical_only smaller"": 1}",0
+nowruzi2019,STU-7a0bbcda520729c5dd6d,A,72,36,"{""practical_only shortfall"": 25, ""practical_only smaller"": 11, ""qualified shortfall"": 27, ""qualified smaller"": 9}",72,36,"{""practical_only shortfall"": 25, ""practical_only smaller"": 11, ""qualified shortfall"": 27, ""qualified smaller"": 9}",0
+peng-active-synthesis-2021-2024,STU-da42d02be14c81a9c6ee,A,30,0,"{""practical_only same"": 6, ""practical_only shortfall"": 4, ""practical_only smaller"": 20}",30,0,"{""practical_only same"": 6, ""practical_only shortfall"": 4, ""practical_only smaller"": 20}",0
+quattrocchi2023ppe,STU-1be21a7d487a678f5a04,A,3,0,"{""practical_only shortfall"": 1, ""practical_only smaller"": 2}",3,0,"{""practical_only shortfall"": 1, ""practical_only smaller"": 2}",0
+shermeyer2021,STU-f8de917d4a1338ff61d1,A,9,0,"{""practical_only shortfall"": 9}",9,0,"{""practical_only shortfall"": 9}",0
+synsur2026,STU-1bfc86b6104931f75578,A,12,0,"{""practical_only shortfall"": 8, ""practical_only smaller"": 4}",12,0,"{""practical_only shortfall"": 8, ""practical_only smaller"": 4}",0
+tremblay2018,STU-5f36e5168db6358459d6,A,0,0,{},0,0,{},0
+xu2022,STU-c66a98899fb7ba0bc603,A,0,0,{},0,0,{},0
+Andreini2022TwoStageGAN,STU-a166ce6051f59580d367,B,0,0,{},0,0,{},0
+Aranya2026SRASeg,STU-d276e83f8e333e368118,B,0,0,{},0,0,{},0
+DET-FAB2021,STU-93e288fac574b328c156,B,0,0,{},0,0,{},0
+DET-GEO2017,STU-0c3ad2ff48cee32bc21d,B,26,0,"{""practical_only below"": 26}",26,0,"{""practical_only below"": 26}",0
+DET-HIN2019,STU-92e55a1738b13360cbb4,B,0,0,{},0,0,{},0
+DET-KEM2024,STU-4cc5cc6df6046d60b0bd,B,0,0,{},0,0,{},0
+DET-TANG2025,STU-33029b647ca4d28c9294,B,0,0,{},0,0,{},0
+Go2024Fundus,STU-cc957d76b18a60dfc93a,B,0,0,{},0,0,{},0
+Li2025Steel,STU-c017f0803008158ce1ed,B,0,0,{},0,0,{},0
+Menten2022OCTASim,STU-0811ada396956b2da29f,B,0,0,{},0,0,{},0
+Nazir2025DiffAug,STU-9d4743c166425709e5b6,B,0,0,{},0,0,{},0
+RPT-0340d6424564d84b7d66,STU-f381ea561760b8bfaf2b,B,0,0,{},0,0,{},0
+RPT-034a4c710d2985bcd239,STU-9a1409454ccb50cef927,B,0,0,{},0,0,{},0
+RPT-058187d05c4bf09bcd11,STU-fef3788dbf95b70335e2,B,0,0,{},0,0,{},0
+RPT-065ac8adef54b80c8b69,STU-d99424bd652d1fbe302f,B,0,0,{},0,0,{},0
+RPT-067b3460691e6710aa27,STU-e44dec4d8b354e2d05bf,B,0,0,{},0,0,{},0
+RPT-06b4496693c4e18afd9d,STU-cea81ce6ec190dc45e7b,B,0,0,{},0,0,{},0
+RPT-08ed126e8dd2ea31513c,STU-cd4a519d50ddd99342a8,B,0,0,{},0,0,{},0
+RPT-0907382c68acbee69a28,STU-50c47e16c4abdddcb2fe,B,0,0,{},0,0,{},0
+RPT-09fcfc1807016600ab45,STU-3424b8e8d4bc39d6166d,B,0,0,{},0,0,{},0
+RPT-0b4ce3f10a012a7feffa,STU-c52d3e0c3614ac825f22,B,0,0,{},0,0,{},0
+RPT-0ed35f78b652df6e8b30,STU-3bda13b1282fa1f166c6,B,0,0,{},0,0,{},0
+RPT-0eeb59be6721927bff9e,STU-ff1af6f539857b939282,B,0,0,{},0,0,{},0
+RPT-0f2127059df96be1fefd,STU-ad8d5b646bef451618f8,B,0,0,{},0,0,{},0
+RPT-11b3cad0b5be33736d7c,STU-a7fab347ab2cc491b6b7,B,0,0,{},0,0,{},0
+RPT-138e7c1d92607ae86953,STU-19a3dea559bd110a5268,B,0,0,{},0,0,{},0
+RPT-14578092262d5321f595,STU-d14b4d93cbf46a89638e,B,0,0,{},0,0,{},0
+RPT-168c6dabfac7bcc193c8,STU-940d68ecd7d1ce822ab3,B,1,0,"{""practical_only below"": 1}",1,0,"{""practical_only below"": 1}",0
+RPT-1d27542bfffa8df7060f,STU-48285c1271714759660b,B,0,0,{},0,0,{},0
+RPT-1e302513fda0da8f0576,STU-23b70447396335dc1ae7,B,0,0,{},0,0,{},0
+RPT-1e6723a6b619d38fa8fc,STU-38594584761043f078fb,B,0,0,{},0,0,{},0
+RPT-1ed9cd0293b6da5167c4,STU-6d0843ace4c17eec63f1,B,0,0,{},0,0,{},0
+RPT-1efe21bdd9f157298922,STU-d1be2fcb5503f4bd2332,B,0,0,{},0,0,{},0
+RPT-1f3b29ca42aa0e025da0,STU-81f7b6e8a40f604c0c68,B,0,0,{},0,0,{},0
+RPT-1f4ef5e05ec557779fbb,STU-aa075d6f42a81891bad3,B,0,0,{},0,0,{},0
+RPT-1fa5bbf754dd95b42e34,STU-0087b13d867d9e58e9f6,B,0,0,{},0,0,{},0
+RPT-21053065d9d1d758a46f,STU-13f645c0610ace3b4530,B,0,0,{},0,0,{},0
+RPT-23d504536879054d9e9e,STU-ae03ad6aa51d8796d139,B,0,0,{},0,0,{},0
+RPT-23d5af6f74e381419f98,STU-b1047f16cf2ec7e24b12,B,0,0,{},0,0,{},0
+RPT-2450b41f3b74504e2879,STU-1ca8a58f7c81e2d34b24,B,0,0,{},0,0,{},0
+RPT-2480ee26fe86f1ce64b9,STU-df8a677c3ccad25eedcc,B,0,0,{},0,0,{},0
+RPT-24ab404b9b236135ee10,STU-85374337f7a82bbbf5ba,B,0,0,{},0,0,{},0
+RPT-25556d894a074a767aed,STU-62f3eafd82166dcb066d,B,0,0,{},0,0,{},0
+RPT-2725352b54688ba4d012,STU-1aaf443fc26842cc0b28,B,0,0,{},0,0,{},0
+RPT-27371be5fee8d24e018e,STU-dfb7991dd74d876eda99,B,0,0,{},0,0,{},0
+RPT-2d9d1ee1b7716edc1206,STU-c9e6f85627d48b81d0ab,B,0,0,{},0,0,{},0
+RPT-305650fade25edd4fb0a,STU-a15db35a6266a29da154,B,0,0,{},0,0,{},0
+RPT-34c8cdbf6374a0ffbeb7,STU-f84f4224e5d56c76f261,B,0,0,{},0,0,{},0
+RPT-367f20921a424cde2b3d,STU-18bcc799f50e2bca64e4,B,0,0,{},0,0,{},0
+RPT-374b77734463a91b8efe,STU-ede74555020c403c3b0d,B,0,0,{},0,0,{},0
+RPT-37855b804b9bff3049f3,STU-2e0e38eb329e7d22dccc,B,0,0,{},0,0,{},0
+RPT-3812396f8261f39495d5,STU-6b35b60270139ef97c39,B,0,0,{},0,0,{},0
+RPT-382d8ac2c9f1085970ee,STU-dc29f5ee840bca1b10e3,B,0,0,{},0,0,{},0
+RPT-39bc69ea5577a8177582,STU-a8e1556d68498c980384,B,0,0,{},0,0,{},0
+RPT-3b2e0d09da8f6031b210,STU-5ba73ff86172217fcefd,B,6,4,"{""practical_only below"": 2, ""qualified below"": 4}",6,4,"{""practical_only below"": 2, ""qualified below"": 4}",0
+RPT-3b6f8403437afd50cc17,STU-72ab2b4956b300f6d817,B,0,0,{},0,0,{},0
+RPT-3c76962348a76f1ac260,STU-c29cd0c9385d69b2b17a,B,0,0,{},0,0,{},0
+RPT-3fddc52cdec149b01288,STU-2d2b121e4bf948a5bfda,B,0,0,{},0,0,{},0
+RPT-3feb02d25b4e991dd701,STU-2cd15703f3f91efe881d,B,0,0,{},0,0,{},0
+RPT-4565011ff4a3c88fb726,STU-b306c8d60d6fc827fae8,B,0,0,{},0,0,{},0
+RPT-475632c8a75e62888a28,STU-abf1f70d9d68c15596b4,B,0,0,{},0,0,{},0
+RPT-4832bc3716d7b283da17,STU-d16c5765113aaea26669,B,0,0,{},0,0,{},0
+RPT-4cc6f219b23001262750,STU-27258baca9b504f18276,B,0,0,{},0,0,{},0
+RPT-4e0dc35b4ad5daefa5ed,STU-a1637e0b48df1bfbd5cb,B,0,0,{},0,0,{},0
+RPT-53639b3a27ab991ad728,STU-22b347137da34945f1ef,B,0,0,{},0,0,{},0
+RPT-548bde7d6ddbc206b6b6,STU-cb3a01195356e5047948,B,0,0,{},1,1,"{""qualified below"": 1}",1
+RPT-548d2abbdbd2a6f1018d,STU-bcc118cd5b4bbe22e25b,B,0,0,{},0,0,{},0
+RPT-5600055429943b697cff,STU-058f48b0e8095e5dbed0,B,0,0,{},0,0,{},0
+RPT-574ddaef9b3874697c93,STU-6fab8d164358d92d5d22,B,0,0,{},0,0,{},0
+RPT-57be21d877988872596d,STU-9b59bd433608fd14148a,B,0,0,{},0,0,{},0
+RPT-5805e5638c30b4d65643,STU-1355c7ef58d8bd72a847,B,0,0,{},0,0,{},0
+RPT-58f1ec3803cdf1bd595f,STU-a8168215acb273f2be93,B,0,0,{},0,0,{},0
+RPT-5dd21b5e1de636e50915,STU-b0f0e7340f2d86719db2,B,0,0,{},0,0,{},0
+RPT-61d1c67877e2ae98bbbb,STU-ac3834a0144a86081d88,B,0,0,{},0,0,{},0
+RPT-61edf802dea25228387a,STU-068443960bbbbb8ee289,B,0,0,{},0,0,{},0
+RPT-62f5d2014bbd1e3ebc7d,STU-955271b91e18cc81cf5d,B,0,0,{},0,0,{},0
+RPT-636b45624c0d915df6c9,STU-2df9e23e08f6e1c2de03,B,0,0,{},0,0,{},0
+RPT-66257fc7e933f22bd951,STU-ac8aafa33c0b87a1540e,B,2,2,"{""qualified below"": 2}",2,2,"{""qualified below"": 2}",0
+RPT-6886242c2549fffd394c,STU-35fbc189bcc7ff7234ae,B,0,0,{},0,0,{},0
+RPT-6a18bcf60dd890b5ed17,STU-efb1a6186ec08dfeb64e,B,0,0,{},0,0,{},0
+RPT-6b4abd97e334ca12871c,STU-864954d4a9061707b85b,B,0,0,{},0,0,{},0
+RPT-6b8713682bb6aacfd530,STU-f6751e175f31f754fae6,B,0,0,{},0,0,{},0
+RPT-6ba12fdb383fbdf91c95,STU-62367e11b70c0c4d62cb,B,0,0,{},0,0,{},0
+RPT-6c81f93ba73aab0dc9cf,STU-0ff83ef163ca6325e5fc,B,0,0,{},0,0,{},0
+RPT-6d1169c396a41acac098,STU-d9e0d6e78326b0da4714,B,0,0,{},0,0,{},0
+RPT-6ffce6e94d7d2380f4be,STU-4cb6fa66a946aa1a4897,B,0,0,{},0,0,{},0
+RPT-74a01bb783cff093cb7c,STU-31e6b5615daeddef4883,B,0,0,{},0,0,{},0
+RPT-74ebfe170bf299aef0e5,STU-e9a133ae3bf7ff28abac,B,0,0,{},0,0,{},0
+RPT-75a86c0c863357d93b77,STU-881358c44ab5ffecabdc,B,0,0,{},0,0,{},0
+RPT-779ce0b320d1b51e5850,STU-b3c7785e4d016cb08e40,B,0,0,{},0,0,{},0
+RPT-78b2d7ad0427b25bd421,STU-c67616e4a5fdb3d1eb51,B,0,0,{},0,0,{},0
+RPT-7b0beebde0410dbb7f9a,STU-91818d0021b13545bf64,B,0,0,{},0,0,{},0
+RPT-7b0eefa9e3dcf328a3af,STU-ca5bf7a637d97acdd0bf,B,0,0,{},0,0,{},0
+RPT-7b1b0ed3fe4e28f632a6,STU-09e99fa7a26d21dea212,B,0,0,{},0,0,{},0
+RPT-7c0d29a9f477017da9bc,STU-2739589336650dc598dc,B,0,0,{},0,0,{},0
+RPT-817a3f6ef3293b2fd8f5,STU-4a5ca6b03a737b609e59,B,0,0,{},0,0,{},0
+RPT-84a439a1daf0751cad52,STU-d94402afa4eb84a84fda,B,0,0,{},0,0,{},0
+RPT-8bbbf87d2b3b520be10b,STU-1fbc15fb45be3cf1d62a,B,0,0,{},0,0,{},0
+RPT-8bd1e5b8be3d68ef41c1,STU-c215f6c6afcf472ab0da,B,0,0,{},0,0,{},0
+RPT-8ca925f3c4d955053ec9,STU-db25a2743d1949e77141,B,3,0,"{""practical_only below"": 3}",3,0,"{""practical_only below"": 3}",0
+RPT-903eb752436c642bd6d6,STU-e20182efc4ed7afa9537,B,0,0,{},0,0,{},0
+RPT-90493012624ff0a0bdd6,STU-b5226dd659f4c2359336,B,0,0,{},0,0,{},0
+RPT-9443f2621618443e1b0c,STU-29735208e30f6b708610,B,0,0,{},0,0,{},0
+RPT-991fdc08a53b22d30f69,STU-1e951d1de962a556836a,B,0,0,{},0,0,{},0
+RPT-9a185dd61d3dcc1d624a,STU-7679b897da2d735cba9c,B,0,0,{},0,0,{},0
+RPT-9a45232a65d14ea2e540,STU-1d14c41da376054874ba,B,0,0,{},0,0,{},0
+RPT-9aaaf0ab9db79cc737e8,STU-15d0162b2219888f1708,B,0,0,{},0,0,{},0
+RPT-9fd10dd3938f5ee657be,STU-c3baeb6fc1ac2111802e,B,3,0,"{""practical_only below"": 3}",3,0,"{""practical_only below"": 3}",0
+RPT-S-00bff12a82454d9287e2,RPT-S-00bff12a82454d9287e2,B,0,0,{},0,0,{},0
+RPT-S-03b57df77bc691ce5322,RPT-S-03b57df77bc691ce5322,B,0,0,{},0,0,{},0
+RPT-S-06bdb2c89fac9b5dd72f,RPT-S-06bdb2c89fac9b5dd72f,B,0,0,{},0,0,{},0
+RPT-S-0849aaab1f90c7c5e3a7,RPT-S-0849aaab1f90c7c5e3a7,B,0,0,{},0,0,{},0
+RPT-S-0a349a6521acfab11b41,RPT-S-0a349a6521acfab11b41,B,0,0,{},0,0,{},0
+RPT-S-0a6b6c49d60e31cddd94,RPT-S-0a6b6c49d60e31cddd94,B,0,0,{},0,0,{},0
+RPT-S-0bbd282c2ac04559546a,RPT-S-0bbd282c2ac04559546a,B,0,0,{},0,0,{},0
+RPT-S-0dda1ce1018ae690a8ba,RPT-S-0dda1ce1018ae690a8ba,B,1,0,"{""practical_only below"": 1}",1,0,"{""practical_only below"": 1}",0
+RPT-S-0e5b508f99407c938444,RPT-S-0e5b508f99407c938444,B,0,0,{},0,0,{},0
+RPT-S-0e824d981f427bbdafe3,RPT-S-0e824d981f427bbdafe3,B,0,0,{},0,0,{},0
+RPT-S-10db266e373a3ac71e29,RPT-S-10db266e373a3ac71e29,B,0,0,{},0,0,{},0
+RPT-S-11d09ad572ed0842e004,RPT-S-11d09ad572ed0842e004,B,0,0,{},0,0,{},0
+RPT-S-134267e137ced775126a,RPT-S-134267e137ced775126a,B,0,0,{},0,0,{},0
+RPT-S-13a211c54f0fa76d9431,RPT-S-13a211c54f0fa76d9431,B,0,0,{},0,0,{},0
+RPT-S-142a653c9867d52d5d9f,RPT-S-142a653c9867d52d5d9f,B,0,0,{},0,0,{},0
+RPT-S-14c6b17ee0e0ebab4e7e,RPT-S-14c6b17ee0e0ebab4e7e,B,0,0,{},0,0,{},0
+RPT-S-14f7d740ac292a0c2715,RPT-S-14f7d740ac292a0c2715,B,0,0,{},0,0,{},0
+RPT-S-157139c8e5b8682ad82d,RPT-S-157139c8e5b8682ad82d,B,0,0,{},0,0,{},0
+RPT-S-15e3b3b05b4a59b5e072,RPT-S-15e3b3b05b4a59b5e072,B,0,0,{},0,0,{},0
+RPT-S-17e7aa968e9c7acee556,RPT-S-17e7aa968e9c7acee556,B,0,0,{},0,0,{},0
+RPT-S-1b0ed45a61860128507a,RPT-S-1b0ed45a61860128507a,B,0,0,{},0,0,{},0
+RPT-S-1c8a9a24711c0a5c984d,RPT-S-1c8a9a24711c0a5c984d,B,0,0,{},0,0,{},0
+RPT-S-1ed804afc096321f4736,RPT-S-1ed804afc096321f4736,B,0,0,{},0,0,{},0
+RPT-S-1f1693b67d59be421d7a,RPT-S-1f1693b67d59be421d7a,B,0,0,{},0,0,{},0
+RPT-S-20c04682496846951e31,RPT-S-20c04682496846951e31,B,0,0,{},0,0,{},0
+RPT-S-213aa3440ba4cb3085d9,RPT-S-213aa3440ba4cb3085d9,B,0,0,{},0,0,{},0
+RPT-S-25a6515102345d1dfc17,RPT-S-25a6515102345d1dfc17,B,0,0,{},0,0,{},0
+RPT-S-27246959a703bcc14c80,RPT-S-27246959a703bcc14c80,B,29,0,"{""practical_only below"": 29}",29,0,"{""practical_only below"": 29}",0
+RPT-S-2799834c536b863c5625,RPT-S-2799834c536b863c5625,B,4,4,"{""qualified below"": 4}",4,4,"{""qualified below"": 4}",0
+RPT-S-289d961fb4277ca7de65,RPT-S-289d961fb4277ca7de65,B,0,0,{},0,0,{},0
+RPT-S-28f7597b905dbb49ff13,RPT-S-28f7597b905dbb49ff13,B,6,0,"{""practical_only above"": 1, ""practical_only below"": 5}",6,0,"{""practical_only above"": 1, ""practical_only below"": 5}",0
+RPT-S-292936a037324a2a1691,RPT-S-292936a037324a2a1691,B,0,0,{},0,0,{},0
+RPT-S-2b0a9f7ea75c965039fb,RPT-S-2b0a9f7ea75c965039fb,B,7,0,"{""practical_only below"": 7}",7,0,"{""practical_only below"": 7}",0
+RPT-S-2b8ec1894516ab6668f2,RPT-S-2b8ec1894516ab6668f2,B,0,0,{},0,0,{},0
+RPT-S-3500d6f007b779ef5a89,RPT-S-3500d6f007b779ef5a89,B,8,0,"{""practical_only below"": 8}",8,0,"{""practical_only below"": 8}",0
+RPT-S-36552b5a0cd23cf802bf,RPT-S-36552b5a0cd23cf802bf,B,0,0,{},0,0,{},0
+RPT-S-37c082a1b7c423c4ece8,RPT-S-37c082a1b7c423c4ece8,B,0,0,{},0,0,{},0
+RPT-S-3a8e068d6738a8265834,RPT-S-3a8e068d6738a8265834,B,0,0,{},0,0,{},0
+RPT-S-3b37350ecf149252dc6b,RPT-S-3b37350ecf149252dc6b,B,0,0,{},0,0,{},0
+RPT-S-3d47db2cc587c76e755a,RPT-S-3d47db2cc587c76e755a,B,0,0,{},0,0,{},0
+RPT-S-434a4e6c83a01f772613,RPT-S-434a4e6c83a01f772613,B,1,0,"{""practical_only below"": 1}",1,0,"{""practical_only below"": 1}",0
+RPT-S-468d575acde0d6e819c1,RPT-S-468d575acde0d6e819c1,B,0,0,{},0,0,{},0
+RPT-S-4a39ab81230cefac01b0,RPT-S-4a39ab81230cefac01b0,B,0,0,{},0,0,{},0
+RPT-S-4bdb86c2f96d3604e860,RPT-S-4bdb86c2f96d3604e860,B,0,0,{},0,0,{},0
+RPT-S-4c5ce4877a52ca4c3704,RPT-S-4c5ce4877a52ca4c3704,B,0,0,{},0,0,{},0
+RPT-S-4d7b33903d251919f99a,RPT-S-4d7b33903d251919f99a,B,1,0,"{""practical_only below"": 1}",1,0,"{""practical_only below"": 1}",0
+RPT-S-4d8c481020c3acb190db,RPT-S-4d8c481020c3acb190db,B,0,0,{},0,0,{},0
+RPT-S-50aa7c27cbb06adaa65a,RPT-S-50aa7c27cbb06adaa65a,B,0,0,{},0,0,{},0
+RPT-S-51e1c554bfa04e08a2e3,RPT-S-51e1c554bfa04e08a2e3,B,0,0,{},0,0,{},0
+RPT-S-54e02e65a3ad18a72f4c,RPT-S-54e02e65a3ad18a72f4c,B,3,3,"{""qualified below"": 3}",3,3,"{""qualified below"": 3}",0
+RPT-S-5baf7d58132535c4b00e,RPT-S-5baf7d58132535c4b00e,B,0,0,{},0,0,{},0
+RPT-S-6612b3f4d6957d23b7c2,RPT-S-6612b3f4d6957d23b7c2,B,0,0,{},0,0,{},0
+RPT-S-6889959f6fc2b2a88457,RPT-S-6889959f6fc2b2a88457,B,0,0,{},0,0,{},0
+RPT-S-783e13962ee5964bca4a,RPT-S-783e13962ee5964bca4a,B,0,0,{},0,0,{},0
+RPT-S-78be76a553caeea964c4,RPT-S-78be76a553caeea964c4,B,8,0,"{""practical_only above"": 1, ""practical_only below"": 7}",8,0,"{""practical_only above"": 1, ""practical_only below"": 7}",0
+RPT-S-7b61f71e8a36332b4a1f,RPT-S-7b61f71e8a36332b4a1f,B,0,0,{},0,0,{},0
+RPT-S-850bc8a486ffe4b83dd3,RPT-S-850bc8a486ffe4b83dd3,B,0,0,{},0,0,{},0
+RPT-S-8a5578562889527846c3,RPT-S-8a5578562889527846c3,B,0,0,{},0,0,{},0
+RPT-S-8ac55abe2e69150aca24,RPT-S-8ac55abe2e69150aca24,B,0,0,{},0,0,{},0
+RPT-S-91585ad9837fe194bd7a,RPT-S-91585ad9837fe194bd7a,B,0,0,{},0,0,{},0
+RPT-S-948851b770fad922089e,RPT-S-948851b770fad922089e,B,1,0,"{""practical_only below"": 1}",1,0,"{""practical_only below"": 1}",0
+RPT-S-96fa2d05a4b866307fe8,RPT-S-96fa2d05a4b866307fe8,B,0,0,{},0,0,{},0
+RPT-S-98d3756a2be94c8cd079,RPT-S-98d3756a2be94c8cd079,B,0,0,{},0,0,{},0
+RPT-S-9b125b1ca7e3438ecfc7,RPT-S-9b125b1ca7e3438ecfc7,B,0,0,{},0,0,{},0
+RPT-S-9b7d650cf1a4d08bda2a,RPT-S-9b7d650cf1a4d08bda2a,B,0,0,{},0,0,{},0
+RPT-S-9e18d68843863d7d20f9,RPT-S-9e18d68843863d7d20f9,B,0,0,{},0,0,{},0
+RPT-S-a06d2a7b3708b72ff4cd,RPT-S-a06d2a7b3708b72ff4cd,B,3,0,"{""practical_only below"": 3}",3,0,"{""practical_only below"": 3}",0
+RPT-S-a0c25f7b96f62dd2cf0a,RPT-S-a0c25f7b96f62dd2cf0a,B,0,0,{},0,0,{},0
+RPT-S-a33f40d6de67c6a3b88a,RPT-S-a33f40d6de67c6a3b88a,B,0,0,{},0,0,{},0
+RPT-S-a5ca6156d4a42a75031d,RPT-S-a5ca6156d4a42a75031d,B,0,0,{},0,0,{},0
+RPT-S-a66bec77c208d0a25e31,RPT-S-a66bec77c208d0a25e31,B,0,0,{},0,0,{},0
+RPT-S-a89dd8a5e81b765d45f5,RPT-S-a89dd8a5e81b765d45f5,B,0,0,{},0,0,{},0
+RPT-S-a97680ee36de80ffa21e,RPT-S-a97680ee36de80ffa21e,B,0,0,{},0,0,{},0
+RPT-S-abb883c69586dea77406,RPT-S-abb883c69586dea77406,B,0,0,{},0,0,{},0
+RPT-S-ac32ed5c60f3d0df21fc,RPT-S-ac32ed5c60f3d0df21fc,B,0,0,{},0,0,{},0
+RPT-S-b8e1633259e7dd2d2db6,RPT-S-b8e1633259e7dd2d2db6,B,0,0,{},0,0,{},0
+RPT-S-c0067a85cb6c88dc615f,RPT-S-c0067a85cb6c88dc615f,B,11,0,"{""practical_only below"": 11}",11,0,"{""practical_only below"": 11}",0
+RPT-S-c19ebdaca826198bffee,RPT-S-c19ebdaca826198bffee,B,0,0,{},0,0,{},0
+RPT-S-c25a1f0ef80330d1414b,RPT-S-c25a1f0ef80330d1414b,B,1,0,"{""practical_only below"": 1}",1,0,"{""practical_only below"": 1}",0
+RPT-S-c4b529aaa385aeaf7d53,RPT-S-c4b529aaa385aeaf7d53,B,0,0,{},0,0,{},0
+RPT-S-c524bd96f63b39e1b80c,RPT-S-c524bd96f63b39e1b80c,B,0,0,{},0,0,{},0
+RPT-S-c660d783f7b1912491be,RPT-S-c660d783f7b1912491be,B,0,0,{},0,0,{},0
+RPT-S-c79cab0580d73a356ce0,RPT-S-c79cab0580d73a356ce0,B,3,0,"{""practical_only below"": 3}",3,0,"{""practical_only below"": 3}",0
+RPT-S-c9675aa7d60c090ca0ac,RPT-S-c9675aa7d60c090ca0ac,B,0,0,{},0,0,{},0
+RPT-S-c9ab23ce00772bea6649,RPT-S-c9ab23ce00772bea6649,B,0,0,{},0,0,{},0
+RPT-S-cb87bb3d4d33c7b0036d,RPT-S-cb87bb3d4d33c7b0036d,B,0,0,{},0,0,{},0
+RPT-S-cfba036a28af5a260c90,RPT-S-cfba036a28af5a260c90,B,0,0,{},0,0,{},0
+RPT-S-d24bbd5eac4432249324,RPT-S-d24bbd5eac4432249324,B,2,0,"{""practical_only below"": 2}",2,0,"{""practical_only below"": 2}",0
+RPT-S-d98e7677d2ad093f9605,RPT-S-d98e7677d2ad093f9605,B,1,1,"{""qualified below"": 1}",1,1,"{""qualified below"": 1}",0
+RPT-S-d9a29ba93927ac93e2e7,RPT-S-d9a29ba93927ac93e2e7,B,0,0,{},0,0,{},0
+RPT-S-dc3c888119c7cccf1a83,RPT-S-dc3c888119c7cccf1a83,B,0,0,{},0,0,{},0
+RPT-S-dea73af4743a49041204,RPT-S-dea73af4743a49041204,B,0,0,{},0,0,{},0
+RPT-S-df2117484c88d587cc62,RPT-S-df2117484c88d587cc62,B,0,0,{},0,0,{},0
+RPT-S-e0beded56dd94b7d9e41,RPT-S-e0beded56dd94b7d9e41,B,2,2,"{""qualified below"": 2}",2,2,"{""qualified below"": 2}",0
+RPT-S-e18780cf14ed6310e3f1,RPT-S-e18780cf14ed6310e3f1,B,25,25,"{""qualified below"": 25}",25,25,"{""qualified below"": 25}",0
+RPT-S-e194a55d4e420c304038,RPT-S-e194a55d4e420c304038,B,0,0,{},0,0,{},0
+RPT-S-e3b2222d6b0b95f8e4a3,RPT-S-e3b2222d6b0b95f8e4a3,B,1,0,"{""practical_only below"": 1}",1,0,"{""practical_only below"": 1}",0
+RPT-S-e74608c18b61eb8aa03f,RPT-S-e74608c18b61eb8aa03f,B,0,0,{},0,0,{},0
+RPT-S-e7f4e10db2b78ec4aca4,RPT-S-e7f4e10db2b78ec4aca4,B,0,0,{},0,0,{},0
+RPT-S-ea91a0917ebfe2705d10,RPT-S-ea91a0917ebfe2705d10,B,0,0,{},0,0,{},0
+RPT-S-ed3566ce57a7cfdf7ff7,RPT-S-ed3566ce57a7cfdf7ff7,B,6,6,"{""qualified below"": 6}",6,6,"{""qualified below"": 6}",0
+RPT-S-eefa4be0c4418cf725e7,RPT-S-eefa4be0c4418cf725e7,B,8,4,"{""practical_only below"": 4, ""qualified below"": 4}",8,4,"{""practical_only below"": 4, ""qualified below"": 4}",0
+RPT-S-f01b36563e21a4e58f0f,RPT-S-f01b36563e21a4e58f0f,B,4,0,"{""practical_only below"": 4}",4,0,"{""practical_only below"": 4}",0
+RPT-S-f2c9f387b8f14711ce8f,RPT-S-f2c9f387b8f14711ce8f,B,0,0,{},0,0,{},0
+RPT-S-fb5ed042316bbd655a44,RPT-S-fb5ed042316bbd655a44,B,0,0,{},0,0,{},0
+RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,B,112,46,"{""practical_only below"": 66, ""qualified above"": 1, ""qualified below"": 45}",112,46,"{""practical_only below"": 66, ""qualified above"": 1, ""qualified below"": 45}",0
+RPT-a00533cba66a5085db64,STU-be2af942d241dfad8319,B,0,0,{},0,0,{},0
+RPT-a27e232df019a268b85f,STU-81120cae95b50629ff78,B,0,0,{},0,0,{},0
+RPT-a4f6f371574647d4fe7e,STU-b6437de29274e23cc057,B,0,0,{},0,0,{},0
+RPT-a7d96a48cb7e63ee3021,STU-0bbea0e2c1674694d22c,B,0,0,{},0,0,{},0
+RPT-abe5866dd61022dd0880,STU-97e48ca672424152b3c3,B,0,0,{},0,0,{},0
+RPT-ac9f3195c8839c91fd04,STU-fe34b4b0623a824176d9,B,0,0,{},0,0,{},0
+RPT-ae8439c7fdf772e55519,STU-c4d86691f60b8bfca281,B,0,0,{},0,0,{},0
+RPT-b00c28c5677595da8ae5,STU-8208f8fe3b4187360be8,B,0,0,{},0,0,{},0
+RPT-b0aa14b602dd89c76b96,STU-ea5c8ede7cb94fe5f1b3,B,0,0,{},0,0,{},0
+RPT-b2daa0bcd262e3f4e585,STU-2955bae5e5483f5a87c9,B,0,0,{},0,0,{},0
+RPT-b3afc910c82db3b3596b,STU-8f507b2975ffffdc6b6a,B,0,0,{},0,0,{},0
+RPT-b85cc15917685ffdb4fc,STU-0c91d7490a976da76d73,B,0,0,{},0,0,{},0
+RPT-b86c39cf8b0573d0d336,STU-273d0e3c55c18114696c,B,0,0,{},0,0,{},0
+RPT-ba7742b5267ce2298128,STU-61f55e2be6e5cd49672b,B,0,0,{},0,0,{},0
+RPT-ba9a713e205b22b25b05,STU-ce3e9ace6ddfe7e774ae,B,0,0,{},0,0,{},0
+RPT-bae5525beddb445b5e38,STU-e9fe1d92ddf619f9d848,B,0,0,{},0,0,{},0
+RPT-bb659c62d5939d9c8766,STU-0a4d900be10dc49a5d07,B,0,0,{},0,0,{},0
+RPT-c07d4334b03c053d45b3,STU-851306f4292dee661d45,B,0,0,{},0,0,{},0
+RPT-c1f0cc77aadaaf0f538d,STU-0f3910a295e74d0a605d,B,0,0,{},0,0,{},0
+RPT-c3bc66ec520fce8b775b,STU-62ed4280d75d898ea56e,B,0,0,{},0,0,{},0
+RPT-c43768bdd5d8fd04bcd4,STU-63495b901d39272ed259,B,0,0,{},0,0,{},0
+RPT-c7d89643d02a2131a77d,STU-3fdf593f6a6c09938847,B,0,0,{},0,0,{},0
+RPT-c9c86730f6db7c23f529,STU-4dedf8d9300912ec4b57,B,0,0,{},0,0,{},0
+RPT-cb0dfbea173c3e844fe3,STU-43993c210172c6a0dad2,B,0,0,{},0,0,{},0
+RPT-cc3857cb6c44cd4979a6,STU-b82840cf5cffa34e03af,B,0,0,{},0,0,{},0
+RPT-ccd6f7611375a18fa078,STU-02802464292348ed8ec0,B,0,0,{},0,0,{},0
+RPT-d06e11dd9213632ad48f,STU-7e2a9245a0cb711f37a8,B,0,0,{},0,0,{},0
+RPT-d07629ffad9dbde187e3,STU-5610cde055ee2a0da99e,B,0,0,{},0,0,{},0
+RPT-d2b4da4d23f2962a9860,STU-19a3dea559bd110a5268,B,0,0,{},0,0,{},0
+RPT-d51bafdc0faac020962d,STU-a62f97dbe0b88ab83bda,B,0,0,{},0,0,{},0
+RPT-d6489fd4af9f38ecc853,STU-f1038cbd9fffb440faf8,B,19,0,"{""practical_only below"": 19}",19,0,"{""practical_only below"": 19}",0
+RPT-d69cedada491924b5ac7,STU-d20ccf39a4b394c8d431,B,0,0,{},0,0,{},0
+RPT-d8f6d0c4de6e48406cdf,STU-1a467b30b8b4752507bc,B,0,0,{},0,0,{},0
+RPT-d91a787fd51aa6992490,STU-b58922c1a966a646d49b,B,0,0,{},0,0,{},0
+RPT-db21c75b2623a71b75f7,STU-294ebe73336d95bae442,B,0,0,{},0,0,{},0
+RPT-dcb5459a60e2dd34dfd1,STU-eeae1acec6a9047b92e0,B,0,0,{},0,0,{},0
+RPT-e391c321bf1c65d821b1,STU-d732dc8ae2faf4c2aaab,B,0,0,{},0,0,{},0
+RPT-e6e0f9b901d6b31306a2,STU-2f0f8438910e97c8dcbf,B,0,0,{},0,0,{},0
+RPT-e9007ee76cb214fef5a2,STU-6f1c0b24b5011878980d,B,0,0,{},0,0,{},0
+RPT-f061347eb15faa9c2e26,STU-96e16896c4461d694315,B,0,0,{},0,0,{},0
+RPT-f0b94dbf21409f80f764,STU-567292fde6abfd63a07a,B,0,0,{},0,0,{},0
+RPT-f4687dc3bf65d135b232,STU-9c6f3fa69e440fdf58ad,B,7,0,"{""practical_only below"": 7}",7,0,"{""practical_only below"": 7}",0
+RPT-f6089dc479bf0ac278ca,STU-48151c86f2380cf7d181,B,3,0,"{""practical_only below"": 3}",3,0,"{""practical_only below"": 3}",0
+RPT-f62eedf0e51eaf9fa3fa,STU-68b45c50dd234a6d650f,B,0,0,{},0,0,{},0
+RPT-f83545d0632ac62759fa,STU-7dbb9b943be18cc934ca,B,0,0,{},0,0,{},0
+RPT-f91eac2b35b4b65d82d6,STU-3dd918233b32df3a7fc3,B,0,0,{},0,0,{},0
+RPT-fb7c8b4310220a6e7480,STU-8f05f76d885834952a56,B,0,0,{},0,0,{},0
+RPT-febc36d9d43d33a130bc,STU-26a51302f5bcebd7763f,B,0,0,{},0,0,{},0
+RPT-ff71c697aa4ef4c4a1fe,STU-9c6f3fa69e440fdf58ad,B,0,0,{},0,0,{},0
+SEG-COO2026,STU-93e679c2f70f5ed02ea4,B,0,0,{},0,0,{},0
+SEG-DATASETDM2023,STU-b96050893e394ccb13dc,B,5,0,"{""practical_only below"": 5}",5,0,"{""practical_only below"": 5}",0
+SEG-FLOTZINGER2025,STU-0acdf6ed89bc3ae14f00,B,0,0,{},0,0,{},0
+SEG-GEOSIM2021,STU-55cdd25a4fc8940f7323,B,0,0,{},0,0,{},0
+SEG-KEL2024,STU-2b9c93d419772b50c7c4,B,0,0,{},0,0,{},0
+SEG-NEF2018,STU-178d634313a19ff587a5,B,0,0,{},0,0,{},0
+SEG-NGU2023,STU-44a588fb1b3c4497203b,B,0,0,{},0,0,{},0
+SEG-RIC2016,STU-8f19db66ce6ee310960a,B,1,0,"{""practical_only below"": 1}",1,0,"{""practical_only below"": 1}",0
+SEG-ROE2026,STU-5dd472263beac3e02b79,B,0,0,{},0,0,{},0
+SEG-ROS2016,STU-08a2322a47fec80b1af2,B,0,0,{},0,0,{},0
+SEG-SHA2016,STU-8e4cc54f059b05c817d6,B,0,0,{},0,0,{},0
+SEG-VAR2017,STU-af0cca4b4b2dbd77d1c0,B,0,0,{},0,0,{},0
+SEG-WU2023,STU-c1ee6ccbaea154bb6e64,B,0,0,{},0,0,{},0
+SEG-YE2024,STU-6e44591b37decc5eb32b,B,6,0,"{""practical_only below"": 6}",6,0,"{""practical_only below"": 6}",0
+Zhang2025GenSeg,STU-328549802dcafbadb5b5,B,30,0,"{""practical_only below"": 30}",30,0,"{""practical_only below"": 30}",0
+dwibedi2017,STU-853f1065198fcbae77f2,B,3,0,"{""practical_only below"": 3}",3,0,"{""practical_only below"": 3}",0
+fang2024,STU-bf273625197e1986a916,B,26,26,"{""qualified below"": 26}",26,26,"{""qualified below"": 26}",0
+feng2024,STU-833f1ccb8d627576b911,B,1,1,"{""qualified below"": 1}",1,1,"{""qualified below"": 1}",0
+freemask2023,STU-4e208f2f85f98719ab4b,B,0,0,{},0,0,{},0
+geodiffusion2024,STU-90950f670d924fa5369d,B,2,0,"{""practical_only below"": 2}",2,0,"{""practical_only below"": 2}",0
+kar2019,STU-4d2d0c83d55348e0a26b,B,0,0,{},0,0,{},0
+li2024,STU-e0b15e97f227dd0c888d,B,2,0,"{""practical_only below"": 2}",2,0,"{""practical_only below"": 2}",0
+nowruzi2019,STU-7a0bbcda520729c5dd6d,B,13,5,"{""practical_only below"": 8, ""qualified below"": 5}",13,5,"{""practical_only below"": 8, ""qualified below"": 5}",0
+peng-active-synthesis-2021-2024,STU-da42d02be14c81a9c6ee,B,26,0,"{""practical_only below"": 26}",26,0,"{""practical_only below"": 26}",0
+quattrocchi2023ppe,STU-1be21a7d487a678f5a04,B,1,0,"{""practical_only below"": 1}",1,0,"{""practical_only below"": 1}",0
+shermeyer2021,STU-f8de917d4a1338ff61d1,B,0,0,{},0,0,{},0
+synsur2026,STU-1bfc86b6104931f75578,B,3,0,"{""practical_only below"": 3}",3,0,"{""practical_only below"": 3}",0
+tremblay2018,STU-5f36e5168db6358459d6,B,0,0,{},0,0,{},0
+xu2022,STU-c66a98899fb7ba0bc603,B,0,0,{},0,0,{},0
+Andreini2022TwoStageGAN,STU-a166ce6051f59580d367,C,4,0,"{""practical_only gain"": 4}",4,0,"{""practical_only gain"": 4}",0
+Aranya2026SRASeg,STU-d276e83f8e333e368118,C,24,0,"{""practical_only gain"": 24}",24,0,"{""practical_only gain"": 24}",0
+DET-FAB2021,STU-93e288fac574b328c156,C,0,0,{},0,0,{},0
+DET-GEO2017,STU-0c3ad2ff48cee32bc21d,C,52,0,"{""practical_only decline"": 7, ""practical_only gain"": 44, ""practical_only tie"": 1}",52,0,"{""practical_only decline"": 7, ""practical_only gain"": 44, ""practical_only tie"": 1}",0
+DET-HIN2019,STU-92e55a1738b13360cbb4,C,0,0,{},0,0,{},0
+DET-KEM2024,STU-4cc5cc6df6046d60b0bd,C,0,0,{},0,0,{},0
+DET-TANG2025,STU-33029b647ca4d28c9294,C,0,0,{},54,50,"{""practical_only gain"": 4, ""qualified decline"": 4, ""qualified gain"": 43, ""qualified tie"": 3}",1
+Go2024Fundus,STU-cc957d76b18a60dfc93a,C,28,0,"{""practical_only decline"": 1, ""practical_only gain"": 27}",28,0,"{""practical_only decline"": 1, ""practical_only gain"": 27}",0
+Li2025Steel,STU-c017f0803008158ce1ed,C,8,8,"{""qualified gain"": 8}",8,8,"{""qualified gain"": 8}",0
+Menten2022OCTASim,STU-0811ada396956b2da29f,C,0,0,{},0,0,{},0
+Nazir2025DiffAug,STU-9d4743c166425709e5b6,C,20,20,"{""qualified gain"": 20}",20,20,"{""qualified gain"": 20}",0
+RPT-0340d6424564d84b7d66,STU-f381ea561760b8bfaf2b,C,0,0,{},0,0,{},0
+RPT-034a4c710d2985bcd239,STU-9a1409454ccb50cef927,C,0,0,{},0,0,{},0
+RPT-058187d05c4bf09bcd11,STU-fef3788dbf95b70335e2,C,0,0,{},0,0,{},0
+RPT-065ac8adef54b80c8b69,STU-d99424bd652d1fbe302f,C,0,0,{},0,0,{},0
+RPT-067b3460691e6710aa27,STU-e44dec4d8b354e2d05bf,C,26,26,"{""qualified decline"": 1, ""qualified gain"": 25}",26,26,"{""qualified decline"": 1, ""qualified gain"": 25}",0
+RPT-06b4496693c4e18afd9d,STU-cea81ce6ec190dc45e7b,C,0,0,{},0,0,{},0
+RPT-08ed126e8dd2ea31513c,STU-cd4a519d50ddd99342a8,C,0,0,{},0,0,{},0
+RPT-0907382c68acbee69a28,STU-50c47e16c4abdddcb2fe,C,0,0,{},0,0,{},0
+RPT-09fcfc1807016600ab45,STU-3424b8e8d4bc39d6166d,C,0,0,{},0,0,{},0
+RPT-0b4ce3f10a012a7feffa,STU-c52d3e0c3614ac825f22,C,0,0,{},0,0,{},0
+RPT-0ed35f78b652df6e8b30,STU-3bda13b1282fa1f166c6,C,0,0,{},0,0,{},0
+RPT-0eeb59be6721927bff9e,STU-ff1af6f539857b939282,C,0,0,{},0,0,{},0
+RPT-0f2127059df96be1fefd,STU-ad8d5b646bef451618f8,C,0,0,{},0,0,{},0
+RPT-11b3cad0b5be33736d7c,STU-a7fab347ab2cc491b6b7,C,21,0,"{""practical_only gain"": 21}",21,0,"{""practical_only gain"": 21}",0
+RPT-138e7c1d92607ae86953,STU-19a3dea559bd110a5268,C,48,48,"{""qualified gain"": 48}",48,48,"{""qualified gain"": 48}",0
+RPT-14578092262d5321f595,STU-d14b4d93cbf46a89638e,C,0,0,{},0,0,{},0
+RPT-168c6dabfac7bcc193c8,STU-940d68ecd7d1ce822ab3,C,54,0,"{""practical_only decline"": 2, ""practical_only gain"": 52}",54,0,"{""practical_only decline"": 2, ""practical_only gain"": 52}",0
+RPT-1d27542bfffa8df7060f,STU-48285c1271714759660b,C,0,0,{},0,0,{},0
+RPT-1e302513fda0da8f0576,STU-23b70447396335dc1ae7,C,0,0,{},0,0,{},0
+RPT-1e6723a6b619d38fa8fc,STU-38594584761043f078fb,C,0,0,{},0,0,{},0
+RPT-1ed9cd0293b6da5167c4,STU-6d0843ace4c17eec63f1,C,0,0,{},0,0,{},0
+RPT-1efe21bdd9f157298922,STU-d1be2fcb5503f4bd2332,C,0,0,{},0,0,{},0
+RPT-1f3b29ca42aa0e025da0,STU-81f7b6e8a40f604c0c68,C,4,0,"{""practical_only gain"": 4}",4,0,"{""practical_only gain"": 4}",0
+RPT-1f4ef5e05ec557779fbb,STU-aa075d6f42a81891bad3,C,0,0,{},0,0,{},0
+RPT-1fa5bbf754dd95b42e34,STU-0087b13d867d9e58e9f6,C,0,0,{},16,16,"{""qualified gain"": 16}",1
+RPT-21053065d9d1d758a46f,STU-13f645c0610ace3b4530,C,0,0,{},0,0,{},0
+RPT-23d504536879054d9e9e,STU-ae03ad6aa51d8796d139,C,9,3,"{""practical_only gain"": 6, ""qualified gain"": 3}",9,3,"{""practical_only gain"": 6, ""qualified gain"": 3}",0
+RPT-23d5af6f74e381419f98,STU-b1047f16cf2ec7e24b12,C,0,0,{},0,0,{},0
+RPT-2450b41f3b74504e2879,STU-1ca8a58f7c81e2d34b24,C,0,0,{},0,0,{},0
+RPT-2480ee26fe86f1ce64b9,STU-df8a677c3ccad25eedcc,C,0,0,{},0,0,{},0
+RPT-24ab404b9b236135ee10,STU-85374337f7a82bbbf5ba,C,0,0,{},0,0,{},0
+RPT-25556d894a074a767aed,STU-62f3eafd82166dcb066d,C,0,0,{},0,0,{},0
+RPT-2725352b54688ba4d012,STU-1aaf443fc26842cc0b28,C,98,98,"{""qualified decline"": 19, ""qualified gain"": 74, ""qualified tie"": 5}",98,98,"{""qualified decline"": 19, ""qualified gain"": 74, ""qualified tie"": 5}",0
+RPT-27371be5fee8d24e018e,STU-dfb7991dd74d876eda99,C,0,0,{},0,0,{},0
+RPT-2d9d1ee1b7716edc1206,STU-c9e6f85627d48b81d0ab,C,0,0,{},0,0,{},0
+RPT-305650fade25edd4fb0a,STU-a15db35a6266a29da154,C,0,0,{},0,0,{},0
+RPT-34c8cdbf6374a0ffbeb7,STU-f84f4224e5d56c76f261,C,0,0,{},0,0,{},0
+RPT-367f20921a424cde2b3d,STU-18bcc799f50e2bca64e4,C,0,0,{},0,0,{},0
+RPT-374b77734463a91b8efe,STU-ede74555020c403c3b0d,C,0,0,{},0,0,{},0
+RPT-37855b804b9bff3049f3,STU-2e0e38eb329e7d22dccc,C,0,0,{},0,0,{},0
+RPT-3812396f8261f39495d5,STU-6b35b60270139ef97c39,C,238,238,"{""qualified decline"": 64, ""qualified gain"": 137, ""qualified tie"": 37}",238,238,"{""qualified decline"": 64, ""qualified gain"": 137, ""qualified tie"": 37}",0
+RPT-382d8ac2c9f1085970ee,STU-dc29f5ee840bca1b10e3,C,0,0,{},0,0,{},0
+RPT-39bc69ea5577a8177582,STU-a8e1556d68498c980384,C,0,0,{},0,0,{},0
+RPT-3b2e0d09da8f6031b210,STU-5ba73ff86172217fcefd,C,24,16,"{""practical_only gain"": 8, ""qualified gain"": 16}",24,16,"{""practical_only gain"": 8, ""qualified gain"": 16}",0
+RPT-3b6f8403437afd50cc17,STU-72ab2b4956b300f6d817,C,0,0,{},0,0,{},0
+RPT-3c76962348a76f1ac260,STU-c29cd0c9385d69b2b17a,C,0,0,{},0,0,{},0
+RPT-3fddc52cdec149b01288,STU-2d2b121e4bf948a5bfda,C,0,0,{},0,0,{},0
+RPT-3feb02d25b4e991dd701,STU-2cd15703f3f91efe881d,C,0,0,{},0,0,{},0
+RPT-4565011ff4a3c88fb726,STU-b306c8d60d6fc827fae8,C,0,0,{},0,0,{},0
+RPT-475632c8a75e62888a28,STU-abf1f70d9d68c15596b4,C,0,0,{},0,0,{},0
+RPT-4832bc3716d7b283da17,STU-d16c5765113aaea26669,C,0,0,{},0,0,{},0
+RPT-4cc6f219b23001262750,STU-27258baca9b504f18276,C,0,0,{},0,0,{},0
+RPT-4e0dc35b4ad5daefa5ed,STU-a1637e0b48df1bfbd5cb,C,14,0,"{""practical_only decline"": 3, ""practical_only gain"": 10, ""practical_only tie"": 1}",14,0,"{""practical_only decline"": 3, ""practical_only gain"": 10, ""practical_only tie"": 1}",0
+RPT-53639b3a27ab991ad728,STU-22b347137da34945f1ef,C,46,46,"{""qualified decline"": 17, ""qualified gain"": 29}",46,46,"{""qualified decline"": 17, ""qualified gain"": 29}",0
+RPT-548bde7d6ddbc206b6b6,STU-cb3a01195356e5047948,C,0,0,{},8,8,"{""qualified gain"": 8}",1
+RPT-548d2abbdbd2a6f1018d,STU-bcc118cd5b4bbe22e25b,C,0,0,{},0,0,{},0
+RPT-5600055429943b697cff,STU-058f48b0e8095e5dbed0,C,3,0,"{""practical_only decline"": 1, ""practical_only gain"": 2}",3,0,"{""practical_only decline"": 1, ""practical_only gain"": 2}",0
+RPT-574ddaef9b3874697c93,STU-6fab8d164358d92d5d22,C,0,0,{},0,0,{},0
+RPT-57be21d877988872596d,STU-9b59bd433608fd14148a,C,0,0,{},0,0,{},0
+RPT-5805e5638c30b4d65643,STU-1355c7ef58d8bd72a847,C,0,0,{},0,0,{},0
+RPT-58f1ec3803cdf1bd595f,STU-a8168215acb273f2be93,C,0,0,{},0,0,{},0
+RPT-5dd21b5e1de636e50915,STU-b0f0e7340f2d86719db2,C,0,0,{},0,0,{},0
+RPT-61d1c67877e2ae98bbbb,STU-ac3834a0144a86081d88,C,0,0,{},0,0,{},0
+RPT-61edf802dea25228387a,STU-068443960bbbbb8ee289,C,0,0,{},0,0,{},0
+RPT-62f5d2014bbd1e3ebc7d,STU-955271b91e18cc81cf5d,C,0,0,{},0,0,{},0
+RPT-636b45624c0d915df6c9,STU-2df9e23e08f6e1c2de03,C,4,4,"{""qualified gain"": 4}",4,4,"{""qualified gain"": 4}",0
+RPT-66257fc7e933f22bd951,STU-ac8aafa33c0b87a1540e,C,20,20,"{""qualified decline"": 3, ""qualified gain"": 17}",20,20,"{""qualified decline"": 3, ""qualified gain"": 17}",0
+RPT-6886242c2549fffd394c,STU-35fbc189bcc7ff7234ae,C,0,0,{},0,0,{},0
+RPT-6a18bcf60dd890b5ed17,STU-efb1a6186ec08dfeb64e,C,0,0,{},0,0,{},0
+RPT-6b4abd97e334ca12871c,STU-864954d4a9061707b85b,C,0,0,{},0,0,{},0
+RPT-6b8713682bb6aacfd530,STU-f6751e175f31f754fae6,C,0,0,{},0,0,{},0
+RPT-6ba12fdb383fbdf91c95,STU-62367e11b70c0c4d62cb,C,68,0,"{""practical_only gain"": 68}",68,0,"{""practical_only gain"": 68}",0
+RPT-6c81f93ba73aab0dc9cf,STU-0ff83ef163ca6325e5fc,C,0,0,{},0,0,{},0
+RPT-6d1169c396a41acac098,STU-d9e0d6e78326b0da4714,C,90,90,"{""qualified decline"": 64, ""qualified gain"": 26}",90,90,"{""qualified decline"": 64, ""qualified gain"": 26}",0
+RPT-6ffce6e94d7d2380f4be,STU-4cb6fa66a946aa1a4897,C,0,0,{},0,0,{},0
+RPT-74a01bb783cff093cb7c,STU-31e6b5615daeddef4883,C,0,0,{},0,0,{},0
+RPT-74ebfe170bf299aef0e5,STU-e9a133ae3bf7ff28abac,C,0,0,{},0,0,{},0
+RPT-75a86c0c863357d93b77,STU-881358c44ab5ffecabdc,C,0,0,{},0,0,{},0
+RPT-779ce0b320d1b51e5850,STU-b3c7785e4d016cb08e40,C,0,0,{},0,0,{},0
+RPT-78b2d7ad0427b25bd421,STU-c67616e4a5fdb3d1eb51,C,0,0,{},0,0,{},0
+RPT-7b0beebde0410dbb7f9a,STU-91818d0021b13545bf64,C,0,0,{},0,0,{},0
+RPT-7b0eefa9e3dcf328a3af,STU-ca5bf7a637d97acdd0bf,C,0,0,{},0,0,{},0
+RPT-7b1b0ed3fe4e28f632a6,STU-09e99fa7a26d21dea212,C,0,0,{},0,0,{},0
+RPT-7c0d29a9f477017da9bc,STU-2739589336650dc598dc,C,0,0,{},0,0,{},0
+RPT-817a3f6ef3293b2fd8f5,STU-4a5ca6b03a737b609e59,C,0,0,{},0,0,{},0
+RPT-84a439a1daf0751cad52,STU-d94402afa4eb84a84fda,C,9,0,"{""practical_only decline"": 9}",9,0,"{""practical_only decline"": 9}",0
+RPT-8bbbf87d2b3b520be10b,STU-1fbc15fb45be3cf1d62a,C,0,0,{},0,0,{},0
+RPT-8bd1e5b8be3d68ef41c1,STU-c215f6c6afcf472ab0da,C,7,6,"{""practical_only gain"": 1, ""qualified gain"": 6}",7,6,"{""practical_only gain"": 1, ""qualified gain"": 6}",0
+RPT-8ca925f3c4d955053ec9,STU-db25a2743d1949e77141,C,0,0,{},0,0,{},0
+RPT-903eb752436c642bd6d6,STU-e20182efc4ed7afa9537,C,16,0,"{""practical_only decline"": 1, ""practical_only gain"": 15}",16,0,"{""practical_only decline"": 1, ""practical_only gain"": 15}",0
+RPT-90493012624ff0a0bdd6,STU-b5226dd659f4c2359336,C,0,0,{},0,0,{},0
+RPT-9443f2621618443e1b0c,STU-29735208e30f6b708610,C,0,0,{},0,0,{},0
+RPT-991fdc08a53b22d30f69,STU-1e951d1de962a556836a,C,27,0,"{""practical_only gain"": 27}",27,0,"{""practical_only gain"": 27}",0
+RPT-9a185dd61d3dcc1d624a,STU-7679b897da2d735cba9c,C,2,2,"{""qualified gain"": 2}",2,2,"{""qualified gain"": 2}",0
+RPT-9a45232a65d14ea2e540,STU-1d14c41da376054874ba,C,0,0,{},0,0,{},0
+RPT-9aaaf0ab9db79cc737e8,STU-15d0162b2219888f1708,C,0,0,{},0,0,{},0
+RPT-9fd10dd3938f5ee657be,STU-c3baeb6fc1ac2111802e,C,64,0,"{""practical_only decline"": 9, ""practical_only gain"": 55}",64,0,"{""practical_only decline"": 9, ""practical_only gain"": 55}",0
+RPT-S-00bff12a82454d9287e2,RPT-S-00bff12a82454d9287e2,C,0,0,{},0,0,{},0
+RPT-S-03b57df77bc691ce5322,RPT-S-03b57df77bc691ce5322,C,28,0,"{""practical_only decline"": 2, ""practical_only gain"": 26}",28,0,"{""practical_only decline"": 2, ""practical_only gain"": 26}",0
+RPT-S-06bdb2c89fac9b5dd72f,RPT-S-06bdb2c89fac9b5dd72f,C,0,0,{},0,0,{},0
+RPT-S-0849aaab1f90c7c5e3a7,RPT-S-0849aaab1f90c7c5e3a7,C,0,0,{},0,0,{},0
+RPT-S-0a349a6521acfab11b41,RPT-S-0a349a6521acfab11b41,C,18,18,"{""qualified gain"": 18}",18,18,"{""qualified gain"": 18}",0
+RPT-S-0a6b6c49d60e31cddd94,RPT-S-0a6b6c49d60e31cddd94,C,12,0,"{""practical_only decline"": 1, ""practical_only gain"": 11}",12,0,"{""practical_only decline"": 1, ""practical_only gain"": 11}",0
+RPT-S-0bbd282c2ac04559546a,RPT-S-0bbd282c2ac04559546a,C,0,0,{},0,0,{},0
+RPT-S-0dda1ce1018ae690a8ba,RPT-S-0dda1ce1018ae690a8ba,C,1,0,"{""practical_only gain"": 1}",1,0,"{""practical_only gain"": 1}",0
+RPT-S-0e5b508f99407c938444,RPT-S-0e5b508f99407c938444,C,0,0,{},0,0,{},0
+RPT-S-0e824d981f427bbdafe3,RPT-S-0e824d981f427bbdafe3,C,216,216,"{""qualified decline"": 80, ""qualified gain"": 134, ""qualified tie"": 2}",216,216,"{""qualified decline"": 80, ""qualified gain"": 134, ""qualified tie"": 2}",0
+RPT-S-10db266e373a3ac71e29,RPT-S-10db266e373a3ac71e29,C,0,0,{},0,0,{},0
+RPT-S-11d09ad572ed0842e004,RPT-S-11d09ad572ed0842e004,C,0,0,{},0,0,{},0
+RPT-S-134267e137ced775126a,RPT-S-134267e137ced775126a,C,27,26,"{""practical_only gain"": 1, ""qualified gain"": 26}",27,26,"{""practical_only gain"": 1, ""qualified gain"": 26}",0
+RPT-S-13a211c54f0fa76d9431,RPT-S-13a211c54f0fa76d9431,C,0,0,{},0,0,{},0
+RPT-S-142a653c9867d52d5d9f,RPT-S-142a653c9867d52d5d9f,C,0,0,{},0,0,{},0
+RPT-S-14c6b17ee0e0ebab4e7e,RPT-S-14c6b17ee0e0ebab4e7e,C,0,0,{},0,0,{},0
+RPT-S-14f7d740ac292a0c2715,RPT-S-14f7d740ac292a0c2715,C,0,0,{},0,0,{},0
+RPT-S-157139c8e5b8682ad82d,RPT-S-157139c8e5b8682ad82d,C,29,0,"{""practical_only gain"": 29}",29,0,"{""practical_only gain"": 29}",0
+RPT-S-15e3b3b05b4a59b5e072,RPT-S-15e3b3b05b4a59b5e072,C,44,0,"{""practical_only decline"": 24, ""practical_only gain"": 20}",44,0,"{""practical_only decline"": 24, ""practical_only gain"": 20}",0
+RPT-S-17e7aa968e9c7acee556,RPT-S-17e7aa968e9c7acee556,C,12,0,"{""practical_only decline"": 3, ""practical_only gain"": 9}",12,0,"{""practical_only decline"": 3, ""practical_only gain"": 9}",0
+RPT-S-1b0ed45a61860128507a,RPT-S-1b0ed45a61860128507a,C,0,0,{},0,0,{},0
+RPT-S-1c8a9a24711c0a5c984d,RPT-S-1c8a9a24711c0a5c984d,C,0,0,{},0,0,{},0
+RPT-S-1ed804afc096321f4736,RPT-S-1ed804afc096321f4736,C,210,84,"{""practical_only decline"": 8, ""practical_only gain"": 104, ""practical_only tie"": 14, ""qualified decline"": 7, ""qualified gain"": 66, ""qualified tie"": 11}",210,84,"{""practical_only decline"": 8, ""practical_only gain"": 104, ""practical_only tie"": 14, ""qualified decline"": 7, ""qualified gain"": 66, ""qualified tie"": 11}",0
+RPT-S-1f1693b67d59be421d7a,RPT-S-1f1693b67d59be421d7a,C,0,0,{},0,0,{},0
+RPT-S-20c04682496846951e31,RPT-S-20c04682496846951e31,C,26,26,"{""qualified gain"": 26}",26,26,"{""qualified gain"": 26}",0
+RPT-S-213aa3440ba4cb3085d9,RPT-S-213aa3440ba4cb3085d9,C,0,0,{},0,0,{},0
+RPT-S-25a6515102345d1dfc17,RPT-S-25a6515102345d1dfc17,C,0,0,{},0,0,{},0
+RPT-S-27246959a703bcc14c80,RPT-S-27246959a703bcc14c80,C,147,0,"{""practical_only decline"": 8, ""practical_only gain"": 139}",147,0,"{""practical_only decline"": 8, ""practical_only gain"": 139}",0
+RPT-S-2799834c536b863c5625,RPT-S-2799834c536b863c5625,C,58,47,"{""practical_only gain"": 11, ""qualified decline"": 7, ""qualified gain"": 40}",58,47,"{""practical_only gain"": 11, ""qualified decline"": 7, ""qualified gain"": 40}",0
+RPT-S-289d961fb4277ca7de65,RPT-S-289d961fb4277ca7de65,C,0,0,{},0,0,{},0
+RPT-S-28f7597b905dbb49ff13,RPT-S-28f7597b905dbb49ff13,C,45,0,"{""practical_only decline"": 9, ""practical_only gain"": 36}",45,0,"{""practical_only decline"": 9, ""practical_only gain"": 36}",0
+RPT-S-292936a037324a2a1691,RPT-S-292936a037324a2a1691,C,0,0,{},0,0,{},0
+RPT-S-2b0a9f7ea75c965039fb,RPT-S-2b0a9f7ea75c965039fb,C,117,10,"{""practical_only decline"": 13, ""practical_only gain"": 93, ""practical_only tie"": 1, ""qualified decline"": 5, ""qualified gain"": 5}",117,10,"{""practical_only decline"": 13, ""practical_only gain"": 93, ""practical_only tie"": 1, ""qualified decline"": 5, ""qualified gain"": 5}",0
+RPT-S-2b8ec1894516ab6668f2,RPT-S-2b8ec1894516ab6668f2,C,24,12,"{""practical_only gain"": 12, ""qualified decline"": 3, ""qualified gain"": 8, ""qualified tie"": 1}",24,12,"{""practical_only gain"": 12, ""qualified decline"": 3, ""qualified gain"": 8, ""qualified tie"": 1}",0
+RPT-S-3500d6f007b779ef5a89,RPT-S-3500d6f007b779ef5a89,C,16,0,"{""practical_only gain"": 16}",16,0,"{""practical_only gain"": 16}",0
+RPT-S-36552b5a0cd23cf802bf,RPT-S-36552b5a0cd23cf802bf,C,0,0,{},0,0,{},0
+RPT-S-37c082a1b7c423c4ece8,RPT-S-37c082a1b7c423c4ece8,C,28,28,"{""qualified decline"": 1, ""qualified gain"": 27}",28,28,"{""qualified decline"": 1, ""qualified gain"": 27}",0
+RPT-S-3a8e068d6738a8265834,RPT-S-3a8e068d6738a8265834,C,0,0,{},0,0,{},0
+RPT-S-3b37350ecf149252dc6b,RPT-S-3b37350ecf149252dc6b,C,0,0,{},0,0,{},0
+RPT-S-3d47db2cc587c76e755a,RPT-S-3d47db2cc587c76e755a,C,0,0,{},0,0,{},0
+RPT-S-434a4e6c83a01f772613,RPT-S-434a4e6c83a01f772613,C,16,0,"{""practical_only gain"": 16}",16,0,"{""practical_only gain"": 16}",0
+RPT-S-468d575acde0d6e819c1,RPT-S-468d575acde0d6e819c1,C,7,7,"{""qualified decline"": 2, ""qualified gain"": 5}",7,7,"{""qualified decline"": 2, ""qualified gain"": 5}",0
+RPT-S-4a39ab81230cefac01b0,RPT-S-4a39ab81230cefac01b0,C,14,14,"{""qualified gain"": 14}",14,14,"{""qualified gain"": 14}",0
+RPT-S-4bdb86c2f96d3604e860,RPT-S-4bdb86c2f96d3604e860,C,48,48,"{""qualified decline"": 7, ""qualified gain"": 41}",48,48,"{""qualified decline"": 7, ""qualified gain"": 41}",0
+RPT-S-4c5ce4877a52ca4c3704,RPT-S-4c5ce4877a52ca4c3704,C,0,0,{},0,0,{},0
+RPT-S-4d7b33903d251919f99a,RPT-S-4d7b33903d251919f99a,C,10,0,"{""practical_only decline"": 1, ""practical_only gain"": 9}",10,0,"{""practical_only decline"": 1, ""practical_only gain"": 9}",0
+RPT-S-4d8c481020c3acb190db,RPT-S-4d8c481020c3acb190db,C,196,196,"{""qualified decline"": 100, ""qualified gain"": 85, ""qualified tie"": 11}",196,196,"{""qualified decline"": 100, ""qualified gain"": 85, ""qualified tie"": 11}",0
+RPT-S-50aa7c27cbb06adaa65a,RPT-S-50aa7c27cbb06adaa65a,C,0,0,{},0,0,{},0
+RPT-S-51e1c554bfa04e08a2e3,RPT-S-51e1c554bfa04e08a2e3,C,152,0,"{""practical_only decline"": 74, ""practical_only gain"": 75, ""practical_only tie"": 3}",152,0,"{""practical_only decline"": 74, ""practical_only gain"": 75, ""practical_only tie"": 3}",0
+RPT-S-54e02e65a3ad18a72f4c,RPT-S-54e02e65a3ad18a72f4c,C,24,24,"{""qualified gain"": 24}",24,24,"{""qualified gain"": 24}",0
+RPT-S-5baf7d58132535c4b00e,RPT-S-5baf7d58132535c4b00e,C,91,91,"{""qualified decline"": 25, ""qualified gain"": 63, ""qualified tie"": 3}",91,91,"{""qualified decline"": 25, ""qualified gain"": 63, ""qualified tie"": 3}",0
+RPT-S-6612b3f4d6957d23b7c2,RPT-S-6612b3f4d6957d23b7c2,C,0,0,{},0,0,{},0
+RPT-S-6889959f6fc2b2a88457,RPT-S-6889959f6fc2b2a88457,C,0,0,{},0,0,{},0
+RPT-S-783e13962ee5964bca4a,RPT-S-783e13962ee5964bca4a,C,14,0,"{""practical_only decline"": 1, ""practical_only gain"": 13}",14,0,"{""practical_only decline"": 1, ""practical_only gain"": 13}",0
+RPT-S-78be76a553caeea964c4,RPT-S-78be76a553caeea964c4,C,88,0,"{""practical_only decline"": 14, ""practical_only gain"": 74}",88,0,"{""practical_only decline"": 14, ""practical_only gain"": 74}",0
+RPT-S-7b61f71e8a36332b4a1f,RPT-S-7b61f71e8a36332b4a1f,C,0,0,{},0,0,{},0
+RPT-S-850bc8a486ffe4b83dd3,RPT-S-850bc8a486ffe4b83dd3,C,0,0,{},0,0,{},0
+RPT-S-8a5578562889527846c3,RPT-S-8a5578562889527846c3,C,0,0,{},0,0,{},0
+RPT-S-8ac55abe2e69150aca24,RPT-S-8ac55abe2e69150aca24,C,0,0,{},0,0,{},0
+RPT-S-91585ad9837fe194bd7a,RPT-S-91585ad9837fe194bd7a,C,0,0,{},0,0,{},0
+RPT-S-948851b770fad922089e,RPT-S-948851b770fad922089e,C,33,0,"{""practical_only decline"": 2, ""practical_only gain"": 31}",33,0,"{""practical_only decline"": 2, ""practical_only gain"": 31}",0
+RPT-S-96fa2d05a4b866307fe8,RPT-S-96fa2d05a4b866307fe8,C,24,0,"{""practical_only decline"": 5, ""practical_only gain"": 18, ""practical_only tie"": 1}",24,0,"{""practical_only decline"": 5, ""practical_only gain"": 18, ""practical_only tie"": 1}",0
+RPT-S-98d3756a2be94c8cd079,RPT-S-98d3756a2be94c8cd079,C,160,112,"{""practical_only decline"": 21, ""practical_only gain"": 24, ""practical_only tie"": 3, ""qualified decline"": 67, ""qualified gain"": 43, ""qualified tie"": 2}",160,112,"{""practical_only decline"": 21, ""practical_only gain"": 24, ""practical_only tie"": 3, ""qualified decline"": 67, ""qualified gain"": 43, ""qualified tie"": 2}",0
+RPT-S-9b125b1ca7e3438ecfc7,RPT-S-9b125b1ca7e3438ecfc7,C,0,0,{},0,0,{},0
+RPT-S-9b7d650cf1a4d08bda2a,RPT-S-9b7d650cf1a4d08bda2a,C,0,0,{},0,0,{},0
+RPT-S-9e18d68843863d7d20f9,RPT-S-9e18d68843863d7d20f9,C,0,0,{},0,0,{},0
+RPT-S-a06d2a7b3708b72ff4cd,RPT-S-a06d2a7b3708b72ff4cd,C,10,0,"{""practical_only gain"": 10}",10,0,"{""practical_only gain"": 10}",0
+RPT-S-a0c25f7b96f62dd2cf0a,RPT-S-a0c25f7b96f62dd2cf0a,C,0,0,{},0,0,{},0
+RPT-S-a33f40d6de67c6a3b88a,RPT-S-a33f40d6de67c6a3b88a,C,244,177,"{""practical_only decline"": 11, ""practical_only gain"": 56, ""qualified decline"": 62, ""qualified gain"": 115}",244,177,"{""practical_only decline"": 11, ""practical_only gain"": 56, ""qualified decline"": 62, ""qualified gain"": 115}",0
+RPT-S-a5ca6156d4a42a75031d,RPT-S-a5ca6156d4a42a75031d,C,0,0,{},0,0,{},0
+RPT-S-a66bec77c208d0a25e31,RPT-S-a66bec77c208d0a25e31,C,8,8,"{""qualified gain"": 8}",8,8,"{""qualified gain"": 8}",0
+RPT-S-a89dd8a5e81b765d45f5,RPT-S-a89dd8a5e81b765d45f5,C,104,104,"{""qualified gain"": 104}",104,104,"{""qualified gain"": 104}",0
+RPT-S-a97680ee36de80ffa21e,RPT-S-a97680ee36de80ffa21e,C,0,0,{},0,0,{},0
+RPT-S-abb883c69586dea77406,RPT-S-abb883c69586dea77406,C,0,0,{},0,0,{},0
+RPT-S-ac32ed5c60f3d0df21fc,RPT-S-ac32ed5c60f3d0df21fc,C,4,4,"{""qualified gain"": 4}",4,4,"{""qualified gain"": 4}",0
+RPT-S-b8e1633259e7dd2d2db6,RPT-S-b8e1633259e7dd2d2db6,C,13,0,"{""practical_only decline"": 1, ""practical_only gain"": 12}",13,0,"{""practical_only decline"": 1, ""practical_only gain"": 12}",0
+RPT-S-c0067a85cb6c88dc615f,RPT-S-c0067a85cb6c88dc615f,C,36,0,"{""practical_only decline"": 14, ""practical_only gain"": 22}",36,0,"{""practical_only decline"": 14, ""practical_only gain"": 22}",0
+RPT-S-c19ebdaca826198bffee,RPT-S-c19ebdaca826198bffee,C,6,0,"{""practical_only gain"": 6}",6,0,"{""practical_only gain"": 6}",0
+RPT-S-c25a1f0ef80330d1414b,RPT-S-c25a1f0ef80330d1414b,C,37,24,"{""practical_only gain"": 13, ""qualified decline"": 1, ""qualified gain"": 22, ""qualified tie"": 1}",37,24,"{""practical_only gain"": 13, ""qualified decline"": 1, ""qualified gain"": 22, ""qualified tie"": 1}",0
+RPT-S-c4b529aaa385aeaf7d53,RPT-S-c4b529aaa385aeaf7d53,C,0,0,{},0,0,{},0
+RPT-S-c524bd96f63b39e1b80c,RPT-S-c524bd96f63b39e1b80c,C,0,0,{},0,0,{},0
+RPT-S-c660d783f7b1912491be,RPT-S-c660d783f7b1912491be,C,3,3,"{""qualified gain"": 3}",3,3,"{""qualified gain"": 3}",0
+RPT-S-c79cab0580d73a356ce0,RPT-S-c79cab0580d73a356ce0,C,8,0,"{""practical_only gain"": 8}",8,0,"{""practical_only gain"": 8}",0
+RPT-S-c9675aa7d60c090ca0ac,RPT-S-c9675aa7d60c090ca0ac,C,0,0,{},0,0,{},0
+RPT-S-c9ab23ce00772bea6649,RPT-S-c9ab23ce00772bea6649,C,0,0,{},0,0,{},0
+RPT-S-cb87bb3d4d33c7b0036d,RPT-S-cb87bb3d4d33c7b0036d,C,0,0,{},0,0,{},0
+RPT-S-cfba036a28af5a260c90,RPT-S-cfba036a28af5a260c90,C,20,0,"{""practical_only gain"": 20}",20,0,"{""practical_only gain"": 20}",0
+RPT-S-d24bbd5eac4432249324,RPT-S-d24bbd5eac4432249324,C,18,0,"{""practical_only decline"": 5, ""practical_only gain"": 13}",18,0,"{""practical_only decline"": 5, ""practical_only gain"": 13}",0
+RPT-S-d98e7677d2ad093f9605,RPT-S-d98e7677d2ad093f9605,C,3,3,"{""qualified gain"": 3}",3,3,"{""qualified gain"": 3}",0
+RPT-S-d9a29ba93927ac93e2e7,RPT-S-d9a29ba93927ac93e2e7,C,11,0,"{""practical_only decline"": 2, ""practical_only gain"": 9}",11,0,"{""practical_only decline"": 2, ""practical_only gain"": 9}",0
+RPT-S-dc3c888119c7cccf1a83,RPT-S-dc3c888119c7cccf1a83,C,0,0,{},0,0,{},0
+RPT-S-dea73af4743a49041204,RPT-S-dea73af4743a49041204,C,34,17,"{""practical_only gain"": 17, ""qualified decline"": 3, ""qualified gain"": 12, ""qualified tie"": 2}",34,17,"{""practical_only gain"": 17, ""qualified decline"": 3, ""qualified gain"": 12, ""qualified tie"": 2}",0
+RPT-S-df2117484c88d587cc62,RPT-S-df2117484c88d587cc62,C,0,0,{},5,5,"{""qualified gain"": 5}",1
+RPT-S-e0beded56dd94b7d9e41,RPT-S-e0beded56dd94b7d9e41,C,15,15,"{""qualified decline"": 2, ""qualified gain"": 13}",15,15,"{""qualified decline"": 2, ""qualified gain"": 13}",0
+RPT-S-e18780cf14ed6310e3f1,RPT-S-e18780cf14ed6310e3f1,C,69,69,"{""qualified decline"": 4, ""qualified gain"": 65}",69,69,"{""qualified decline"": 4, ""qualified gain"": 65}",0
+RPT-S-e194a55d4e420c304038,RPT-S-e194a55d4e420c304038,C,102,102,"{""qualified decline"": 34, ""qualified gain"": 68}",102,102,"{""qualified decline"": 34, ""qualified gain"": 68}",0
+RPT-S-e3b2222d6b0b95f8e4a3,RPT-S-e3b2222d6b0b95f8e4a3,C,19,0,"{""practical_only decline"": 5, ""practical_only gain"": 14}",19,0,"{""practical_only decline"": 5, ""practical_only gain"": 14}",0
+RPT-S-e74608c18b61eb8aa03f,RPT-S-e74608c18b61eb8aa03f,C,3,0,"{""practical_only decline"": 1, ""practical_only gain"": 2}",3,0,"{""practical_only decline"": 1, ""practical_only gain"": 2}",0
+RPT-S-e7f4e10db2b78ec4aca4,RPT-S-e7f4e10db2b78ec4aca4,C,0,0,{},0,0,{},0
+RPT-S-ea91a0917ebfe2705d10,RPT-S-ea91a0917ebfe2705d10,C,0,0,{},0,0,{},0
+RPT-S-ed3566ce57a7cfdf7ff7,RPT-S-ed3566ce57a7cfdf7ff7,C,232,204,"{""practical_only decline"": 17, ""practical_only gain"": 8, ""practical_only tie"": 3, ""qualified decline"": 76, ""qualified gain"": 128}",232,204,"{""practical_only decline"": 17, ""practical_only gain"": 8, ""practical_only tie"": 3, ""qualified decline"": 76, ""qualified gain"": 128}",0
+RPT-S-eefa4be0c4418cf725e7,RPT-S-eefa4be0c4418cf725e7,C,49,26,"{""practical_only decline"": 3, ""practical_only gain"": 20, ""qualified decline"": 14, ""qualified gain"": 12}",49,26,"{""practical_only decline"": 3, ""practical_only gain"": 20, ""qualified decline"": 14, ""qualified gain"": 12}",0
+RPT-S-f01b36563e21a4e58f0f,RPT-S-f01b36563e21a4e58f0f,C,63,0,"{""practical_only decline"": 49, ""practical_only gain"": 12, ""practical_only tie"": 2}",63,0,"{""practical_only decline"": 49, ""practical_only gain"": 12, ""practical_only tie"": 2}",0
+RPT-S-f2c9f387b8f14711ce8f,RPT-S-f2c9f387b8f14711ce8f,C,0,0,{},0,0,{},0
+RPT-S-fb5ed042316bbd655a44,RPT-S-fb5ed042316bbd655a44,C,51,0,"{""practical_only decline"": 7, ""practical_only gain"": 44}",51,0,"{""practical_only decline"": 7, ""practical_only gain"": 44}",0
+RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,C,760,380,"{""practical_only decline"": 39, ""practical_only gain"": 338, ""practical_only tie"": 3, ""qualified decline"": 67, ""qualified gain"": 313}",760,380,"{""practical_only decline"": 39, ""practical_only gain"": 338, ""practical_only tie"": 3, ""qualified decline"": 67, ""qualified gain"": 313}",0
+RPT-a00533cba66a5085db64,STU-be2af942d241dfad8319,C,0,0,{},0,0,{},0
+RPT-a27e232df019a268b85f,STU-81120cae95b50629ff78,C,0,0,{},0,0,{},0
+RPT-a4f6f371574647d4fe7e,STU-b6437de29274e23cc057,C,4,0,"{""practical_only gain"": 4}",4,0,"{""practical_only gain"": 4}",0
+RPT-a7d96a48cb7e63ee3021,STU-0bbea0e2c1674694d22c,C,0,0,{},0,0,{},0
+RPT-abe5866dd61022dd0880,STU-97e48ca672424152b3c3,C,0,0,{},0,0,{},0
+RPT-ac9f3195c8839c91fd04,STU-fe34b4b0623a824176d9,C,0,0,{},0,0,{},0
+RPT-ae8439c7fdf772e55519,STU-c4d86691f60b8bfca281,C,0,0,{},0,0,{},0
+RPT-b00c28c5677595da8ae5,STU-8208f8fe3b4187360be8,C,0,0,{},0,0,{},0
+RPT-b0aa14b602dd89c76b96,STU-ea5c8ede7cb94fe5f1b3,C,0,0,{},0,0,{},0
+RPT-b2daa0bcd262e3f4e585,STU-2955bae5e5483f5a87c9,C,15,15,"{""qualified decline"": 6, ""qualified gain"": 9}",15,15,"{""qualified decline"": 6, ""qualified gain"": 9}",0
+RPT-b3afc910c82db3b3596b,STU-8f507b2975ffffdc6b6a,C,0,0,{},0,0,{},0
+RPT-b85cc15917685ffdb4fc,STU-0c91d7490a976da76d73,C,0,0,{},0,0,{},0
+RPT-b86c39cf8b0573d0d336,STU-273d0e3c55c18114696c,C,0,0,{},0,0,{},0
+RPT-ba7742b5267ce2298128,STU-61f55e2be6e5cd49672b,C,0,0,{},0,0,{},0
+RPT-ba9a713e205b22b25b05,STU-ce3e9ace6ddfe7e774ae,C,0,0,{},0,0,{},0
+RPT-bae5525beddb445b5e38,STU-e9fe1d92ddf619f9d848,C,0,0,{},0,0,{},0
+RPT-bb659c62d5939d9c8766,STU-0a4d900be10dc49a5d07,C,10,0,"{""practical_only decline"": 2, ""practical_only gain"": 5, ""practical_only tie"": 3}",10,0,"{""practical_only decline"": 2, ""practical_only gain"": 5, ""practical_only tie"": 3}",0
+RPT-c07d4334b03c053d45b3,STU-851306f4292dee661d45,C,0,0,{},0,0,{},0
+RPT-c1f0cc77aadaaf0f538d,STU-0f3910a295e74d0a605d,C,0,0,{},0,0,{},0
+RPT-c3bc66ec520fce8b775b,STU-62ed4280d75d898ea56e,C,12,0,"{""practical_only gain"": 12}",12,0,"{""practical_only gain"": 12}",0
+RPT-c43768bdd5d8fd04bcd4,STU-63495b901d39272ed259,C,24,0,"{""practical_only decline"": 1, ""practical_only gain"": 23}",24,0,"{""practical_only decline"": 1, ""practical_only gain"": 23}",0
+RPT-c7d89643d02a2131a77d,STU-3fdf593f6a6c09938847,C,0,0,{},0,0,{},0
+RPT-c9c86730f6db7c23f529,STU-4dedf8d9300912ec4b57,C,86,0,"{""practical_only decline"": 11, ""practical_only gain"": 74, ""practical_only tie"": 1}",86,0,"{""practical_only decline"": 11, ""practical_only gain"": 74, ""practical_only tie"": 1}",0
+RPT-cb0dfbea173c3e844fe3,STU-43993c210172c6a0dad2,C,41,41,"{""qualified decline"": 2, ""qualified gain"": 38, ""qualified tie"": 1}",41,41,"{""qualified decline"": 2, ""qualified gain"": 38, ""qualified tie"": 1}",0
+RPT-cc3857cb6c44cd4979a6,STU-b82840cf5cffa34e03af,C,0,0,{},0,0,{},0
+RPT-ccd6f7611375a18fa078,STU-02802464292348ed8ec0,C,36,0,"{""practical_only decline"": 7, ""practical_only gain"": 25, ""practical_only tie"": 4}",36,0,"{""practical_only decline"": 7, ""practical_only gain"": 25, ""practical_only tie"": 4}",0
+RPT-d06e11dd9213632ad48f,STU-7e2a9245a0cb711f37a8,C,216,216,"{""qualified decline"": 31, ""qualified gain"": 185}",216,216,"{""qualified decline"": 31, ""qualified gain"": 185}",0
+RPT-d07629ffad9dbde187e3,STU-5610cde055ee2a0da99e,C,0,0,{},0,0,{},0
+RPT-d2b4da4d23f2962a9860,STU-19a3dea559bd110a5268,C,0,0,{},0,0,{},0
+RPT-d51bafdc0faac020962d,STU-a62f97dbe0b88ab83bda,C,0,0,{},0,0,{},0
+RPT-d6489fd4af9f38ecc853,STU-f1038cbd9fffb440faf8,C,360,0,"{""practical_only decline"": 140, ""practical_only gain"": 220}",360,0,"{""practical_only decline"": 140, ""practical_only gain"": 220}",0
+RPT-d69cedada491924b5ac7,STU-d20ccf39a4b394c8d431,C,0,0,{},0,0,{},0
+RPT-d8f6d0c4de6e48406cdf,STU-1a467b30b8b4752507bc,C,0,0,{},0,0,{},0
+RPT-d91a787fd51aa6992490,STU-b58922c1a966a646d49b,C,0,0,{},0,0,{},0
+RPT-db21c75b2623a71b75f7,STU-294ebe73336d95bae442,C,0,0,{},0,0,{},0
+RPT-dcb5459a60e2dd34dfd1,STU-eeae1acec6a9047b92e0,C,1,1,"{""qualified decline"": 1}",1,1,"{""qualified decline"": 1}",0
+RPT-e391c321bf1c65d821b1,STU-d732dc8ae2faf4c2aaab,C,12,9,"{""practical_only gain"": 3, ""qualified decline"": 1, ""qualified gain"": 8}",12,9,"{""practical_only gain"": 3, ""qualified decline"": 1, ""qualified gain"": 8}",0
+RPT-e6e0f9b901d6b31306a2,STU-2f0f8438910e97c8dcbf,C,0,0,{},0,0,{},0
+RPT-e9007ee76cb214fef5a2,STU-6f1c0b24b5011878980d,C,0,0,{},0,0,{},0
+RPT-f061347eb15faa9c2e26,STU-96e16896c4461d694315,C,0,0,{},0,0,{},0
+RPT-f0b94dbf21409f80f764,STU-567292fde6abfd63a07a,C,0,0,{},0,0,{},0
+RPT-f4687dc3bf65d135b232,STU-9c6f3fa69e440fdf58ad,C,36,0,"{""practical_only decline"": 2, ""practical_only gain"": 34}",36,0,"{""practical_only decline"": 2, ""practical_only gain"": 34}",0
+RPT-f6089dc479bf0ac278ca,STU-48151c86f2380cf7d181,C,64,0,"{""practical_only decline"": 10, ""practical_only gain"": 54}",64,0,"{""practical_only decline"": 10, ""practical_only gain"": 54}",0
+RPT-f62eedf0e51eaf9fa3fa,STU-68b45c50dd234a6d650f,C,0,0,{},0,0,{},0
+RPT-f83545d0632ac62759fa,STU-7dbb9b943be18cc934ca,C,6,0,"{""practical_only gain"": 6}",6,0,"{""practical_only gain"": 6}",0
+RPT-f91eac2b35b4b65d82d6,STU-3dd918233b32df3a7fc3,C,164,0,"{""practical_only decline"": 22, ""practical_only gain"": 134, ""practical_only tie"": 8}",164,0,"{""practical_only decline"": 22, ""practical_only gain"": 134, ""practical_only tie"": 8}",0
+RPT-fb7c8b4310220a6e7480,STU-8f05f76d885834952a56,C,0,0,{},0,0,{},0
+RPT-febc36d9d43d33a130bc,STU-26a51302f5bcebd7763f,C,0,0,{},0,0,{},0
+RPT-ff71c697aa4ef4c4a1fe,STU-9c6f3fa69e440fdf58ad,C,12,0,"{""practical_only gain"": 12}",12,0,"{""practical_only gain"": 12}",0
+SEG-COO2026,STU-93e679c2f70f5ed02ea4,C,20,10,"{""practical_only gain"": 8, ""practical_only tie"": 2, ""qualified decline"": 6, ""qualified gain"": 2, ""qualified tie"": 2}",20,10,"{""practical_only gain"": 8, ""practical_only tie"": 2, ""qualified decline"": 6, ""qualified gain"": 2, ""qualified tie"": 2}",0
+SEG-DATASETDM2023,STU-b96050893e394ccb13dc,C,90,0,"{""practical_only decline"": 6, ""practical_only gain"": 84}",90,0,"{""practical_only decline"": 6, ""practical_only gain"": 84}",0
+SEG-FLOTZINGER2025,STU-0acdf6ed89bc3ae14f00,C,210,210,"{""qualified decline"": 78, ""qualified gain"": 132}",210,210,"{""qualified decline"": 78, ""qualified gain"": 132}",0
+SEG-GEOSIM2021,STU-55cdd25a4fc8940f7323,C,0,0,{},0,0,{},0
+SEG-KEL2024,STU-2b9c93d419772b50c7c4,C,1,0,"{""practical_only decline"": 1}",1,0,"{""practical_only decline"": 1}",0
+SEG-NEF2018,STU-178d634313a19ff587a5,C,4,0,"{""practical_only decline"": 1, ""practical_only gain"": 2, ""practical_only tie"": 1}",4,0,"{""practical_only decline"": 1, ""practical_only gain"": 2, ""practical_only tie"": 1}",0
+SEG-NGU2023,STU-44a588fb1b3c4497203b,C,0,0,{},0,0,{},0
+SEG-RIC2016,STU-8f19db66ce6ee310960a,C,13,0,"{""practical_only decline"": 4, ""practical_only gain"": 9}",13,0,"{""practical_only decline"": 4, ""practical_only gain"": 9}",0
+SEG-ROE2026,STU-5dd472263beac3e02b79,C,0,0,{},0,0,{},0
+SEG-ROS2016,STU-08a2322a47fec80b1af2,C,104,104,"{""qualified decline"": 24, ""qualified gain"": 71, ""qualified tie"": 9}",104,104,"{""qualified decline"": 24, ""qualified gain"": 71, ""qualified tie"": 9}",0
+SEG-SHA2016,STU-8e4cc54f059b05c817d6,C,36,0,"{""practical_only decline"": 3, ""practical_only gain"": 30, ""practical_only tie"": 3}",36,0,"{""practical_only decline"": 3, ""practical_only gain"": 30, ""practical_only tie"": 3}",0
+SEG-VAR2017,STU-af0cca4b4b2dbd77d1c0,C,0,0,{},0,0,{},0
+SEG-WU2023,STU-c1ee6ccbaea154bb6e64,C,17,0,"{""practical_only decline"": 1, ""practical_only gain"": 16}",17,0,"{""practical_only decline"": 1, ""practical_only gain"": 16}",0
+SEG-YE2024,STU-6e44591b37decc5eb32b,C,24,0,"{""practical_only gain"": 23, ""practical_only tie"": 1}",24,0,"{""practical_only gain"": 23, ""practical_only tie"": 1}",0
+Zhang2025GenSeg,STU-328549802dcafbadb5b5,C,165,0,"{""practical_only decline"": 13, ""practical_only gain"": 151, ""practical_only tie"": 1}",165,0,"{""practical_only decline"": 13, ""practical_only gain"": 151, ""practical_only tie"": 1}",0
+dwibedi2017,STU-853f1065198fcbae77f2,C,40,0,"{""practical_only decline"": 1, ""practical_only gain"": 39}",40,0,"{""practical_only decline"": 1, ""practical_only gain"": 39}",0
+fang2024,STU-bf273625197e1986a916,C,164,164,"{""qualified decline"": 25, ""qualified gain"": 131, ""qualified tie"": 8}",164,164,"{""qualified decline"": 25, ""qualified gain"": 131, ""qualified tie"": 8}",0
+feng2024,STU-833f1ccb8d627576b911,C,5,5,"{""qualified gain"": 5}",5,5,"{""qualified gain"": 5}",0
+freemask2023,STU-4e208f2f85f98719ab4b,C,24,0,"{""practical_only decline"": 1, ""practical_only gain"": 23}",24,0,"{""practical_only decline"": 1, ""practical_only gain"": 23}",0
+geodiffusion2024,STU-90950f670d924fa5369d,C,110,0,"{""practical_only decline"": 83, ""practical_only gain"": 25, ""practical_only tie"": 2}",110,0,"{""practical_only decline"": 83, ""practical_only gain"": 25, ""practical_only tie"": 2}",0
+kar2019,STU-4d2d0c83d55348e0a26b,C,6,0,"{""practical_only gain"": 6}",6,0,"{""practical_only gain"": 6}",0
+li2024,STU-e0b15e97f227dd0c888d,C,15,0,"{""practical_only decline"": 2, ""practical_only gain"": 13}",15,0,"{""practical_only decline"": 2, ""practical_only gain"": 13}",0
+nowruzi2019,STU-7a0bbcda520729c5dd6d,C,216,108,"{""practical_only decline"": 3, ""practical_only gain"": 105, ""qualified decline"": 41, ""qualified gain"": 64, ""qualified tie"": 3}",216,108,"{""practical_only decline"": 3, ""practical_only gain"": 105, ""qualified decline"": 41, ""qualified gain"": 64, ""qualified tie"": 3}",0
+peng-active-synthesis-2021-2024,STU-da42d02be14c81a9c6ee,C,261,0,"{""practical_only decline"": 12, ""practical_only gain"": 249}",261,0,"{""practical_only decline"": 12, ""practical_only gain"": 249}",0
+quattrocchi2023ppe,STU-1be21a7d487a678f5a04,C,15,0,"{""practical_only decline"": 4, ""practical_only gain"": 11}",15,0,"{""practical_only decline"": 4, ""practical_only gain"": 11}",0
+shermeyer2021,STU-f8de917d4a1338ff61d1,C,0,0,{},0,0,{},0
+synsur2026,STU-1bfc86b6104931f75578,C,48,0,"{""practical_only decline"": 37, ""practical_only gain"": 11}",48,0,"{""practical_only decline"": 37, ""practical_only gain"": 11}",0
+tremblay2018,STU-5f36e5168db6358459d6,C,0,0,{},0,0,{},0
+xu2022,STU-c66a98899fb7ba0bc603,C,0,0,{},0,0,{},0
+Andreini2022TwoStageGAN,STU-a166ce6051f59580d367,original,0,0,{},0,0,{},0
+Aranya2026SRASeg,STU-d276e83f8e333e368118,original,6,0,"{""practical_only smaller"": 6}",6,0,"{""practical_only smaller"": 6}",0
+DET-FAB2021,STU-93e288fac574b328c156,original,0,0,{},0,0,{},0
+DET-GEO2017,STU-0c3ad2ff48cee32bc21d,original,4,0,"{""practical_only unassessed"": 4}",4,0,"{""practical_only unassessed"": 4}",0
+DET-HIN2019,STU-92e55a1738b13360cbb4,original,0,0,{},0,0,{},0
+DET-KEM2024,STU-4cc5cc6df6046d60b0bd,original,0,0,{},0,0,{},0
+DET-TANG2025,STU-33029b647ca4d28c9294,original,0,0,{},0,0,{},0
+Go2024Fundus,STU-cc957d76b18a60dfc93a,original,0,0,{},0,0,{},0
+Li2025Steel,STU-c017f0803008158ce1ed,original,0,0,{},0,0,{},0
+Menten2022OCTASim,STU-0811ada396956b2da29f,original,0,0,{},0,0,{},0
+Nazir2025DiffAug,STU-9d4743c166425709e5b6,original,0,0,{},0,0,{},0
+RPT-0340d6424564d84b7d66,STU-f381ea561760b8bfaf2b,original,0,0,{},0,0,{},0
+RPT-034a4c710d2985bcd239,STU-9a1409454ccb50cef927,original,0,0,{},0,0,{},0
+RPT-058187d05c4bf09bcd11,STU-fef3788dbf95b70335e2,original,0,0,{},0,0,{},0
+RPT-065ac8adef54b80c8b69,STU-d99424bd652d1fbe302f,original,0,0,{},0,0,{},0
+RPT-067b3460691e6710aa27,STU-e44dec4d8b354e2d05bf,original,0,0,{},0,0,{},0
+RPT-06b4496693c4e18afd9d,STU-cea81ce6ec190dc45e7b,original,0,0,{},0,0,{},0
+RPT-08ed126e8dd2ea31513c,STU-cd4a519d50ddd99342a8,original,0,0,{},0,0,{},0
+RPT-0907382c68acbee69a28,STU-50c47e16c4abdddcb2fe,original,0,0,{},0,0,{},0
+RPT-09fcfc1807016600ab45,STU-3424b8e8d4bc39d6166d,original,0,0,{},0,0,{},0
+RPT-0b4ce3f10a012a7feffa,STU-c52d3e0c3614ac825f22,original,0,0,{},0,0,{},0
+RPT-0ed35f78b652df6e8b30,STU-3bda13b1282fa1f166c6,original,0,0,{},0,0,{},0
+RPT-0eeb59be6721927bff9e,STU-ff1af6f539857b939282,original,0,0,{},0,0,{},0
+RPT-0f2127059df96be1fefd,STU-ad8d5b646bef451618f8,original,0,0,{},0,0,{},0
+RPT-11b3cad0b5be33736d7c,STU-a7fab347ab2cc491b6b7,original,0,0,{},0,0,{},0
+RPT-138e7c1d92607ae86953,STU-19a3dea559bd110a5268,original,0,0,{},0,0,{},0
+RPT-14578092262d5321f595,STU-d14b4d93cbf46a89638e,original,0,0,{},0,0,{},0
+RPT-168c6dabfac7bcc193c8,STU-940d68ecd7d1ce822ab3,original,0,0,{},0,0,{},0
+RPT-1d27542bfffa8df7060f,STU-48285c1271714759660b,original,0,0,{},0,0,{},0
+RPT-1e302513fda0da8f0576,STU-23b70447396335dc1ae7,original,0,0,{},0,0,{},0
+RPT-1e6723a6b619d38fa8fc,STU-38594584761043f078fb,original,0,0,{},0,0,{},0
+RPT-1ed9cd0293b6da5167c4,STU-6d0843ace4c17eec63f1,original,0,0,{},0,0,{},0
+RPT-1efe21bdd9f157298922,STU-d1be2fcb5503f4bd2332,original,0,0,{},0,0,{},0
+RPT-1f3b29ca42aa0e025da0,STU-81f7b6e8a40f604c0c68,original,0,0,{},0,0,{},0
+RPT-1f4ef5e05ec557779fbb,STU-aa075d6f42a81891bad3,original,0,0,{},0,0,{},0
+RPT-1fa5bbf754dd95b42e34,STU-0087b13d867d9e58e9f6,original,0,0,{},0,0,{},0
+RPT-21053065d9d1d758a46f,STU-13f645c0610ace3b4530,original,0,0,{},0,0,{},0
+RPT-23d504536879054d9e9e,STU-ae03ad6aa51d8796d139,original,0,0,{},0,0,{},0
+RPT-23d5af6f74e381419f98,STU-b1047f16cf2ec7e24b12,original,0,0,{},0,0,{},0
+RPT-2450b41f3b74504e2879,STU-1ca8a58f7c81e2d34b24,original,0,0,{},0,0,{},0
+RPT-2480ee26fe86f1ce64b9,STU-df8a677c3ccad25eedcc,original,15,0,"{""practical_only shortfall"": 11, ""practical_only smaller"": 4}",15,0,"{""practical_only shortfall"": 11, ""practical_only smaller"": 4}",0
+RPT-24ab404b9b236135ee10,STU-85374337f7a82bbbf5ba,original,0,0,{},0,0,{},0
+RPT-25556d894a074a767aed,STU-62f3eafd82166dcb066d,original,0,0,{},0,0,{},0
+RPT-2725352b54688ba4d012,STU-1aaf443fc26842cc0b28,original,0,0,{},0,0,{},0
+RPT-27371be5fee8d24e018e,STU-dfb7991dd74d876eda99,original,0,0,{},0,0,{},0
+RPT-2d9d1ee1b7716edc1206,STU-c9e6f85627d48b81d0ab,original,0,0,{},0,0,{},0
+RPT-305650fade25edd4fb0a,STU-a15db35a6266a29da154,original,0,0,{},0,0,{},0
+RPT-34c8cdbf6374a0ffbeb7,STU-f84f4224e5d56c76f261,original,0,0,{},0,0,{},0
+RPT-367f20921a424cde2b3d,STU-18bcc799f50e2bca64e4,original,0,0,{},0,0,{},0
+RPT-374b77734463a91b8efe,STU-ede74555020c403c3b0d,original,0,0,{},0,0,{},0
+RPT-37855b804b9bff3049f3,STU-2e0e38eb329e7d22dccc,original,0,0,{},0,0,{},0
+RPT-3812396f8261f39495d5,STU-6b35b60270139ef97c39,original,0,0,{},0,0,{},0
+RPT-382d8ac2c9f1085970ee,STU-dc29f5ee840bca1b10e3,original,0,0,{},0,0,{},0
+RPT-39bc69ea5577a8177582,STU-a8e1556d68498c980384,original,0,0,{},0,0,{},0
+RPT-3b2e0d09da8f6031b210,STU-5ba73ff86172217fcefd,original,3,2,"{""practical_only same"": 1, ""qualified same"": 2}",3,2,"{""practical_only same"": 1, ""qualified same"": 2}",0
+RPT-3b6f8403437afd50cc17,STU-72ab2b4956b300f6d817,original,0,0,{},0,0,{},0
+RPT-3c76962348a76f1ac260,STU-c29cd0c9385d69b2b17a,original,0,0,{},0,0,{},0
+RPT-3fddc52cdec149b01288,STU-2d2b121e4bf948a5bfda,original,0,0,{},0,0,{},0
+RPT-3feb02d25b4e991dd701,STU-2cd15703f3f91efe881d,original,0,0,{},0,0,{},0
+RPT-4565011ff4a3c88fb726,STU-b306c8d60d6fc827fae8,original,0,0,{},0,0,{},0
+RPT-475632c8a75e62888a28,STU-abf1f70d9d68c15596b4,original,0,0,{},0,0,{},0
+RPT-4832bc3716d7b283da17,STU-d16c5765113aaea26669,original,0,0,{},0,0,{},0
+RPT-4cc6f219b23001262750,STU-27258baca9b504f18276,original,0,0,{},0,0,{},0
+RPT-4e0dc35b4ad5daefa5ed,STU-a1637e0b48df1bfbd5cb,original,0,0,{},0,0,{},0
+RPT-53639b3a27ab991ad728,STU-22b347137da34945f1ef,original,0,0,{},0,0,{},0
+RPT-548bde7d6ddbc206b6b6,STU-cb3a01195356e5047948,original,0,0,{},0,0,{},0
+RPT-548d2abbdbd2a6f1018d,STU-bcc118cd5b4bbe22e25b,original,0,0,{},0,0,{},0
+RPT-5600055429943b697cff,STU-058f48b0e8095e5dbed0,original,0,0,{},0,0,{},0
+RPT-574ddaef9b3874697c93,STU-6fab8d164358d92d5d22,original,0,0,{},0,0,{},0
+RPT-57be21d877988872596d,STU-9b59bd433608fd14148a,original,0,0,{},0,0,{},0
+RPT-5805e5638c30b4d65643,STU-1355c7ef58d8bd72a847,original,0,0,{},0,0,{},0
+RPT-58f1ec3803cdf1bd595f,STU-a8168215acb273f2be93,original,0,0,{},0,0,{},0
+RPT-5dd21b5e1de636e50915,STU-b0f0e7340f2d86719db2,original,0,0,{},0,0,{},0
+RPT-61d1c67877e2ae98bbbb,STU-ac3834a0144a86081d88,original,0,0,{},0,0,{},0
+RPT-61edf802dea25228387a,STU-068443960bbbbb8ee289,original,0,0,{},0,0,{},0
+RPT-62f5d2014bbd1e3ebc7d,STU-955271b91e18cc81cf5d,original,0,0,{},0,0,{},0
+RPT-636b45624c0d915df6c9,STU-2df9e23e08f6e1c2de03,original,0,0,{},0,0,{},0
+RPT-66257fc7e933f22bd951,STU-ac8aafa33c0b87a1540e,original,0,0,{},0,0,{},0
+RPT-6886242c2549fffd394c,STU-35fbc189bcc7ff7234ae,original,0,0,{},0,0,{},0
+RPT-6a18bcf60dd890b5ed17,STU-efb1a6186ec08dfeb64e,original,0,0,{},0,0,{},0
+RPT-6b4abd97e334ca12871c,STU-864954d4a9061707b85b,original,0,0,{},0,0,{},0
+RPT-6b8713682bb6aacfd530,STU-f6751e175f31f754fae6,original,0,0,{},0,0,{},0
+RPT-6ba12fdb383fbdf91c95,STU-62367e11b70c0c4d62cb,original,0,0,{},0,0,{},0
+RPT-6c81f93ba73aab0dc9cf,STU-0ff83ef163ca6325e5fc,original,0,0,{},0,0,{},0
+RPT-6d1169c396a41acac098,STU-d9e0d6e78326b0da4714,original,0,0,{},0,0,{},0
+RPT-6ffce6e94d7d2380f4be,STU-4cb6fa66a946aa1a4897,original,0,0,{},0,0,{},0
+RPT-74a01bb783cff093cb7c,STU-31e6b5615daeddef4883,original,0,0,{},0,0,{},0
+RPT-74ebfe170bf299aef0e5,STU-e9a133ae3bf7ff28abac,original,0,0,{},0,0,{},0
+RPT-75a86c0c863357d93b77,STU-881358c44ab5ffecabdc,original,0,0,{},0,0,{},0
+RPT-779ce0b320d1b51e5850,STU-b3c7785e4d016cb08e40,original,0,0,{},0,0,{},0
+RPT-78b2d7ad0427b25bd421,STU-c67616e4a5fdb3d1eb51,original,0,0,{},0,0,{},0
+RPT-7b0beebde0410dbb7f9a,STU-91818d0021b13545bf64,original,0,0,{},0,0,{},0
+RPT-7b0eefa9e3dcf328a3af,STU-ca5bf7a637d97acdd0bf,original,0,0,{},0,0,{},0
+RPT-7b1b0ed3fe4e28f632a6,STU-09e99fa7a26d21dea212,original,0,0,{},0,0,{},0
+RPT-7c0d29a9f477017da9bc,STU-2739589336650dc598dc,original,0,0,{},0,0,{},0
+RPT-817a3f6ef3293b2fd8f5,STU-4a5ca6b03a737b609e59,original,0,0,{},0,0,{},0
+RPT-84a439a1daf0751cad52,STU-d94402afa4eb84a84fda,original,0,0,{},0,0,{},0
+RPT-8bbbf87d2b3b520be10b,STU-1fbc15fb45be3cf1d62a,original,0,0,{},0,0,{},0
+RPT-8bd1e5b8be3d68ef41c1,STU-c215f6c6afcf472ab0da,original,0,0,{},0,0,{},0
+RPT-8ca925f3c4d955053ec9,STU-db25a2743d1949e77141,original,3,1,"{""practical_only shortfall"": 1, ""practical_only unassessed"": 1, ""qualified unassessed"": 1}",3,1,"{""practical_only shortfall"": 1, ""practical_only unassessed"": 1, ""qualified unassessed"": 1}",0
+RPT-903eb752436c642bd6d6,STU-e20182efc4ed7afa9537,original,0,0,{},0,0,{},0
+RPT-90493012624ff0a0bdd6,STU-b5226dd659f4c2359336,original,0,0,{},0,0,{},0
+RPT-9443f2621618443e1b0c,STU-29735208e30f6b708610,original,0,0,{},0,0,{},0
+RPT-991fdc08a53b22d30f69,STU-1e951d1de962a556836a,original,0,0,{},0,0,{},0
+RPT-9a185dd61d3dcc1d624a,STU-7679b897da2d735cba9c,original,0,0,{},0,0,{},0
+RPT-9a45232a65d14ea2e540,STU-1d14c41da376054874ba,original,0,0,{},0,0,{},0
+RPT-9aaaf0ab9db79cc737e8,STU-15d0162b2219888f1708,original,0,0,{},0,0,{},0
+RPT-9fd10dd3938f5ee657be,STU-c3baeb6fc1ac2111802e,original,2,0,"{""practical_only shortfall"": 2}",2,0,"{""practical_only shortfall"": 2}",0
+RPT-S-00bff12a82454d9287e2,RPT-S-00bff12a82454d9287e2,original,0,0,{},0,0,{},0
+RPT-S-03b57df77bc691ce5322,RPT-S-03b57df77bc691ce5322,original,0,0,{},0,0,{},0
+RPT-S-06bdb2c89fac9b5dd72f,RPT-S-06bdb2c89fac9b5dd72f,original,0,0,{},0,0,{},0
+RPT-S-0849aaab1f90c7c5e3a7,RPT-S-0849aaab1f90c7c5e3a7,original,0,0,{},0,0,{},0
+RPT-S-0a349a6521acfab11b41,RPT-S-0a349a6521acfab11b41,original,0,0,{},0,0,{},0
+RPT-S-0a6b6c49d60e31cddd94,RPT-S-0a6b6c49d60e31cddd94,original,0,0,{},0,0,{},0
+RPT-S-0bbd282c2ac04559546a,RPT-S-0bbd282c2ac04559546a,original,0,0,{},0,0,{},0
+RPT-S-0dda1ce1018ae690a8ba,RPT-S-0dda1ce1018ae690a8ba,original,0,0,{},0,0,{},0
+RPT-S-0e5b508f99407c938444,RPT-S-0e5b508f99407c938444,original,0,0,{},0,0,{},0
+RPT-S-0e824d981f427bbdafe3,RPT-S-0e824d981f427bbdafe3,original,0,0,{},0,0,{},0
+RPT-S-10db266e373a3ac71e29,RPT-S-10db266e373a3ac71e29,original,0,0,{},0,0,{},0
+RPT-S-11d09ad572ed0842e004,RPT-S-11d09ad572ed0842e004,original,0,0,{},0,0,{},0
+RPT-S-134267e137ced775126a,RPT-S-134267e137ced775126a,original,1,0,"{""practical_only smaller"": 1}",1,0,"{""practical_only smaller"": 1}",0
+RPT-S-13a211c54f0fa76d9431,RPT-S-13a211c54f0fa76d9431,original,0,0,{},0,0,{},0
+RPT-S-142a653c9867d52d5d9f,RPT-S-142a653c9867d52d5d9f,original,0,0,{},0,0,{},0
+RPT-S-14c6b17ee0e0ebab4e7e,RPT-S-14c6b17ee0e0ebab4e7e,original,0,0,{},0,0,{},0
+RPT-S-14f7d740ac292a0c2715,RPT-S-14f7d740ac292a0c2715,original,0,0,{},0,0,{},0
+RPT-S-157139c8e5b8682ad82d,RPT-S-157139c8e5b8682ad82d,original,0,0,{},0,0,{},0
+RPT-S-15e3b3b05b4a59b5e072,RPT-S-15e3b3b05b4a59b5e072,original,0,0,{},0,0,{},0
+RPT-S-17e7aa968e9c7acee556,RPT-S-17e7aa968e9c7acee556,original,0,0,{},0,0,{},0
+RPT-S-1b0ed45a61860128507a,RPT-S-1b0ed45a61860128507a,original,0,0,{},0,0,{},0
+RPT-S-1c8a9a24711c0a5c984d,RPT-S-1c8a9a24711c0a5c984d,original,0,0,{},0,0,{},0
+RPT-S-1ed804afc096321f4736,RPT-S-1ed804afc096321f4736,original,0,0,{},0,0,{},0
+RPT-S-1f1693b67d59be421d7a,RPT-S-1f1693b67d59be421d7a,original,0,0,{},0,0,{},0
+RPT-S-20c04682496846951e31,RPT-S-20c04682496846951e31,original,0,0,{},0,0,{},0
+RPT-S-213aa3440ba4cb3085d9,RPT-S-213aa3440ba4cb3085d9,original,0,0,{},0,0,{},0
+RPT-S-25a6515102345d1dfc17,RPT-S-25a6515102345d1dfc17,original,0,0,{},0,0,{},0
+RPT-S-27246959a703bcc14c80,RPT-S-27246959a703bcc14c80,original,0,0,{},0,0,{},0
+RPT-S-2799834c536b863c5625,RPT-S-2799834c536b863c5625,original,0,0,{},0,0,{},0
+RPT-S-289d961fb4277ca7de65,RPT-S-289d961fb4277ca7de65,original,0,0,{},0,0,{},0
+RPT-S-28f7597b905dbb49ff13,RPT-S-28f7597b905dbb49ff13,original,1,0,"{""practical_only shortfall"": 1}",1,0,"{""practical_only shortfall"": 1}",0
+RPT-S-292936a037324a2a1691,RPT-S-292936a037324a2a1691,original,0,0,{},0,0,{},0
+RPT-S-2b0a9f7ea75c965039fb,RPT-S-2b0a9f7ea75c965039fb,original,0,0,{},0,0,{},0
+RPT-S-2b8ec1894516ab6668f2,RPT-S-2b8ec1894516ab6668f2,original,0,0,{},0,0,{},0
+RPT-S-3500d6f007b779ef5a89,RPT-S-3500d6f007b779ef5a89,original,3,0,"{""practical_only same"": 3}",3,0,"{""practical_only same"": 3}",0
+RPT-S-36552b5a0cd23cf802bf,RPT-S-36552b5a0cd23cf802bf,original,0,0,{},0,0,{},0
+RPT-S-37c082a1b7c423c4ece8,RPT-S-37c082a1b7c423c4ece8,original,0,0,{},0,0,{},0
+RPT-S-3a8e068d6738a8265834,RPT-S-3a8e068d6738a8265834,original,0,0,{},0,0,{},0
+RPT-S-3b37350ecf149252dc6b,RPT-S-3b37350ecf149252dc6b,original,0,0,{},0,0,{},0
+RPT-S-3d47db2cc587c76e755a,RPT-S-3d47db2cc587c76e755a,original,0,0,{},0,0,{},0
+RPT-S-434a4e6c83a01f772613,RPT-S-434a4e6c83a01f772613,original,0,0,{},0,0,{},0
+RPT-S-468d575acde0d6e819c1,RPT-S-468d575acde0d6e819c1,original,0,0,{},0,0,{},0
+RPT-S-4a39ab81230cefac01b0,RPT-S-4a39ab81230cefac01b0,original,0,0,{},0,0,{},0
+RPT-S-4bdb86c2f96d3604e860,RPT-S-4bdb86c2f96d3604e860,original,0,0,{},0,0,{},0
+RPT-S-4c5ce4877a52ca4c3704,RPT-S-4c5ce4877a52ca4c3704,original,0,0,{},0,0,{},0
+RPT-S-4d7b33903d251919f99a,RPT-S-4d7b33903d251919f99a,original,0,0,{},0,0,{},0
+RPT-S-4d8c481020c3acb190db,RPT-S-4d8c481020c3acb190db,original,0,0,{},0,0,{},0
+RPT-S-50aa7c27cbb06adaa65a,RPT-S-50aa7c27cbb06adaa65a,original,0,0,{},0,0,{},0
+RPT-S-51e1c554bfa04e08a2e3,RPT-S-51e1c554bfa04e08a2e3,original,0,0,{},0,0,{},0
+RPT-S-54e02e65a3ad18a72f4c,RPT-S-54e02e65a3ad18a72f4c,original,0,0,{},0,0,{},0
+RPT-S-5baf7d58132535c4b00e,RPT-S-5baf7d58132535c4b00e,original,0,0,{},0,0,{},0
+RPT-S-6612b3f4d6957d23b7c2,RPT-S-6612b3f4d6957d23b7c2,original,0,0,{},0,0,{},0
+RPT-S-6889959f6fc2b2a88457,RPT-S-6889959f6fc2b2a88457,original,0,0,{},0,0,{},0
+RPT-S-783e13962ee5964bca4a,RPT-S-783e13962ee5964bca4a,original,2,0,"{""practical_only unassessed"": 2}",2,0,"{""practical_only unassessed"": 2}",0
+RPT-S-78be76a553caeea964c4,RPT-S-78be76a553caeea964c4,original,2,0,"{""practical_only shortfall"": 1, ""practical_only smaller"": 1}",2,0,"{""practical_only shortfall"": 1, ""practical_only smaller"": 1}",0
+RPT-S-7b61f71e8a36332b4a1f,RPT-S-7b61f71e8a36332b4a1f,original,0,0,{},0,0,{},0
+RPT-S-850bc8a486ffe4b83dd3,RPT-S-850bc8a486ffe4b83dd3,original,0,0,{},0,0,{},0
+RPT-S-8a5578562889527846c3,RPT-S-8a5578562889527846c3,original,0,0,{},0,0,{},0
+RPT-S-8ac55abe2e69150aca24,RPT-S-8ac55abe2e69150aca24,original,0,0,{},0,0,{},0
+RPT-S-91585ad9837fe194bd7a,RPT-S-91585ad9837fe194bd7a,original,0,0,{},0,0,{},0
+RPT-S-948851b770fad922089e,RPT-S-948851b770fad922089e,original,0,0,{},0,0,{},0
+RPT-S-96fa2d05a4b866307fe8,RPT-S-96fa2d05a4b866307fe8,original,0,0,{},0,0,{},0
+RPT-S-98d3756a2be94c8cd079,RPT-S-98d3756a2be94c8cd079,original,0,0,{},0,0,{},0
+RPT-S-9b125b1ca7e3438ecfc7,RPT-S-9b125b1ca7e3438ecfc7,original,0,0,{},0,0,{},0
+RPT-S-9b7d650cf1a4d08bda2a,RPT-S-9b7d650cf1a4d08bda2a,original,0,0,{},0,0,{},0
+RPT-S-9e18d68843863d7d20f9,RPT-S-9e18d68843863d7d20f9,original,0,0,{},0,0,{},0
+RPT-S-a06d2a7b3708b72ff4cd,RPT-S-a06d2a7b3708b72ff4cd,original,0,0,{},0,0,{},0
+RPT-S-a0c25f7b96f62dd2cf0a,RPT-S-a0c25f7b96f62dd2cf0a,original,0,0,{},0,0,{},0
+RPT-S-a33f40d6de67c6a3b88a,RPT-S-a33f40d6de67c6a3b88a,original,0,0,{},0,0,{},0
+RPT-S-a5ca6156d4a42a75031d,RPT-S-a5ca6156d4a42a75031d,original,0,0,{},0,0,{},0
+RPT-S-a66bec77c208d0a25e31,RPT-S-a66bec77c208d0a25e31,original,0,0,{},0,0,{},0
+RPT-S-a89dd8a5e81b765d45f5,RPT-S-a89dd8a5e81b765d45f5,original,2,2,"{""qualified shortfall"": 2}",2,2,"{""qualified shortfall"": 2}",0
+RPT-S-a97680ee36de80ffa21e,RPT-S-a97680ee36de80ffa21e,original,0,0,{},0,0,{},0
+RPT-S-abb883c69586dea77406,RPT-S-abb883c69586dea77406,original,0,0,{},0,0,{},0
+RPT-S-ac32ed5c60f3d0df21fc,RPT-S-ac32ed5c60f3d0df21fc,original,0,0,{},0,0,{},0
+RPT-S-b8e1633259e7dd2d2db6,RPT-S-b8e1633259e7dd2d2db6,original,0,0,{},0,0,{},0
+RPT-S-c0067a85cb6c88dc615f,RPT-S-c0067a85cb6c88dc615f,original,3,0,"{""practical_only shortfall"": 3}",3,0,"{""practical_only shortfall"": 3}",0
+RPT-S-c19ebdaca826198bffee,RPT-S-c19ebdaca826198bffee,original,0,0,{},0,0,{},0
+RPT-S-c25a1f0ef80330d1414b,RPT-S-c25a1f0ef80330d1414b,original,0,0,{},0,0,{},0
+RPT-S-c4b529aaa385aeaf7d53,RPT-S-c4b529aaa385aeaf7d53,original,0,0,{},0,0,{},0
+RPT-S-c524bd96f63b39e1b80c,RPT-S-c524bd96f63b39e1b80c,original,0,0,{},0,0,{},0
+RPT-S-c660d783f7b1912491be,RPT-S-c660d783f7b1912491be,original,0,0,{},0,0,{},0
+RPT-S-c79cab0580d73a356ce0,RPT-S-c79cab0580d73a356ce0,original,2,0,"{""practical_only same"": 2}",2,0,"{""practical_only same"": 2}",0
+RPT-S-c9675aa7d60c090ca0ac,RPT-S-c9675aa7d60c090ca0ac,original,0,0,{},0,0,{},0
+RPT-S-c9ab23ce00772bea6649,RPT-S-c9ab23ce00772bea6649,original,0,0,{},0,0,{},0
+RPT-S-cb87bb3d4d33c7b0036d,RPT-S-cb87bb3d4d33c7b0036d,original,0,0,{},0,0,{},0
+RPT-S-cfba036a28af5a260c90,RPT-S-cfba036a28af5a260c90,original,0,0,{},0,0,{},0
+RPT-S-d24bbd5eac4432249324,RPT-S-d24bbd5eac4432249324,original,0,0,{},0,0,{},0
+RPT-S-d98e7677d2ad093f9605,RPT-S-d98e7677d2ad093f9605,original,0,0,{},0,0,{},0
+RPT-S-d9a29ba93927ac93e2e7,RPT-S-d9a29ba93927ac93e2e7,original,2,0,"{""practical_only unassessed"": 2}",2,0,"{""practical_only unassessed"": 2}",0
+RPT-S-dc3c888119c7cccf1a83,RPT-S-dc3c888119c7cccf1a83,original,0,0,{},0,0,{},0
+RPT-S-dea73af4743a49041204,RPT-S-dea73af4743a49041204,original,0,0,{},0,0,{},0
+RPT-S-df2117484c88d587cc62,RPT-S-df2117484c88d587cc62,original,0,0,{},0,0,{},0
+RPT-S-e0beded56dd94b7d9e41,RPT-S-e0beded56dd94b7d9e41,original,0,0,{},0,0,{},0
+RPT-S-e18780cf14ed6310e3f1,RPT-S-e18780cf14ed6310e3f1,original,9,9,"{""qualified same"": 7, ""qualified shortfall"": 2}",9,9,"{""qualified same"": 7, ""qualified shortfall"": 2}",0
+RPT-S-e194a55d4e420c304038,RPT-S-e194a55d4e420c304038,original,0,0,{},0,0,{},0
+RPT-S-e3b2222d6b0b95f8e4a3,RPT-S-e3b2222d6b0b95f8e4a3,original,0,0,{},0,0,{},0
+RPT-S-e74608c18b61eb8aa03f,RPT-S-e74608c18b61eb8aa03f,original,0,0,{},0,0,{},0
+RPT-S-e7f4e10db2b78ec4aca4,RPT-S-e7f4e10db2b78ec4aca4,original,0,0,{},0,0,{},0
+RPT-S-ea91a0917ebfe2705d10,RPT-S-ea91a0917ebfe2705d10,original,0,0,{},0,0,{},0
+RPT-S-ed3566ce57a7cfdf7ff7,RPT-S-ed3566ce57a7cfdf7ff7,original,6,6,"{""qualified same"": 2, ""qualified shortfall"": 2, ""qualified unassessed"": 2}",6,6,"{""qualified same"": 2, ""qualified shortfall"": 2, ""qualified unassessed"": 2}",0
+RPT-S-eefa4be0c4418cf725e7,RPT-S-eefa4be0c4418cf725e7,original,0,0,{},0,0,{},0
+RPT-S-f01b36563e21a4e58f0f,RPT-S-f01b36563e21a4e58f0f,original,7,0,"{""practical_only shortfall"": 7}",7,0,"{""practical_only shortfall"": 7}",0
+RPT-S-f2c9f387b8f14711ce8f,RPT-S-f2c9f387b8f14711ce8f,original,0,0,{},0,0,{},0
+RPT-S-fb5ed042316bbd655a44,RPT-S-fb5ed042316bbd655a44,original,0,0,{},0,0,{},0
+RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,original,18,9,"{""practical_only same"": 3, ""practical_only shortfall"": 4, ""practical_only smaller"": 2, ""qualified same"": 1, ""qualified shortfall"": 5, ""qualified smaller"": 3}",18,9,"{""practical_only same"": 3, ""practical_only shortfall"": 4, ""practical_only smaller"": 2, ""qualified same"": 1, ""qualified shortfall"": 5, ""qualified smaller"": 3}",0
+RPT-a00533cba66a5085db64,STU-be2af942d241dfad8319,original,0,0,{},0,0,{},0
+RPT-a27e232df019a268b85f,STU-81120cae95b50629ff78,original,0,0,{},0,0,{},0
+RPT-a4f6f371574647d4fe7e,STU-b6437de29274e23cc057,original,0,0,{},0,0,{},0
+RPT-a7d96a48cb7e63ee3021,STU-0bbea0e2c1674694d22c,original,0,0,{},0,0,{},0
+RPT-abe5866dd61022dd0880,STU-97e48ca672424152b3c3,original,0,0,{},0,0,{},0
+RPT-ac9f3195c8839c91fd04,STU-fe34b4b0623a824176d9,original,0,0,{},0,0,{},0
+RPT-ae8439c7fdf772e55519,STU-c4d86691f60b8bfca281,original,0,0,{},0,0,{},0
+RPT-b00c28c5677595da8ae5,STU-8208f8fe3b4187360be8,original,0,0,{},0,0,{},0
+RPT-b0aa14b602dd89c76b96,STU-ea5c8ede7cb94fe5f1b3,original,0,0,{},0,0,{},0
+RPT-b2daa0bcd262e3f4e585,STU-2955bae5e5483f5a87c9,original,0,0,{},0,0,{},0
+RPT-b3afc910c82db3b3596b,STU-8f507b2975ffffdc6b6a,original,0,0,{},0,0,{},0
+RPT-b85cc15917685ffdb4fc,STU-0c91d7490a976da76d73,original,0,0,{},0,0,{},0
+RPT-b86c39cf8b0573d0d336,STU-273d0e3c55c18114696c,original,0,0,{},0,0,{},0
+RPT-ba7742b5267ce2298128,STU-61f55e2be6e5cd49672b,original,0,0,{},0,0,{},0
+RPT-ba9a713e205b22b25b05,STU-ce3e9ace6ddfe7e774ae,original,0,0,{},0,0,{},0
+RPT-bae5525beddb445b5e38,STU-e9fe1d92ddf619f9d848,original,0,0,{},0,0,{},0
+RPT-bb659c62d5939d9c8766,STU-0a4d900be10dc49a5d07,original,0,0,{},0,0,{},0
+RPT-c07d4334b03c053d45b3,STU-851306f4292dee661d45,original,0,0,{},0,0,{},0
+RPT-c1f0cc77aadaaf0f538d,STU-0f3910a295e74d0a605d,original,0,0,{},0,0,{},0
+RPT-c3bc66ec520fce8b775b,STU-62ed4280d75d898ea56e,original,0,0,{},0,0,{},0
+RPT-c43768bdd5d8fd04bcd4,STU-63495b901d39272ed259,original,0,0,{},0,0,{},0
+RPT-c7d89643d02a2131a77d,STU-3fdf593f6a6c09938847,original,0,0,{},0,0,{},0
+RPT-c9c86730f6db7c23f529,STU-4dedf8d9300912ec4b57,original,0,0,{},0,0,{},0
+RPT-cb0dfbea173c3e844fe3,STU-43993c210172c6a0dad2,original,0,0,{},0,0,{},0
+RPT-cc3857cb6c44cd4979a6,STU-b82840cf5cffa34e03af,original,0,0,{},0,0,{},0
+RPT-ccd6f7611375a18fa078,STU-02802464292348ed8ec0,original,0,0,{},0,0,{},0
+RPT-d06e11dd9213632ad48f,STU-7e2a9245a0cb711f37a8,original,0,0,{},0,0,{},0
+RPT-d07629ffad9dbde187e3,STU-5610cde055ee2a0da99e,original,0,0,{},0,0,{},0
+RPT-d2b4da4d23f2962a9860,STU-19a3dea559bd110a5268,original,0,0,{},0,0,{},0
+RPT-d51bafdc0faac020962d,STU-a62f97dbe0b88ab83bda,original,0,0,{},0,0,{},0
+RPT-d6489fd4af9f38ecc853,STU-f1038cbd9fffb440faf8,original,45,0,"{""practical_only same"": 1, ""practical_only shortfall"": 44}",45,0,"{""practical_only same"": 1, ""practical_only shortfall"": 44}",0
+RPT-d69cedada491924b5ac7,STU-d20ccf39a4b394c8d431,original,0,0,{},0,0,{},0
+RPT-d8f6d0c4de6e48406cdf,STU-1a467b30b8b4752507bc,original,0,0,{},0,0,{},0
+RPT-d91a787fd51aa6992490,STU-b58922c1a966a646d49b,original,0,0,{},0,0,{},0
+RPT-db21c75b2623a71b75f7,STU-294ebe73336d95bae442,original,0,0,{},0,0,{},0
+RPT-dcb5459a60e2dd34dfd1,STU-eeae1acec6a9047b92e0,original,0,0,{},0,0,{},0
+RPT-e391c321bf1c65d821b1,STU-d732dc8ae2faf4c2aaab,original,0,0,{},0,0,{},0
+RPT-e6e0f9b901d6b31306a2,STU-2f0f8438910e97c8dcbf,original,0,0,{},0,0,{},0
+RPT-e9007ee76cb214fef5a2,STU-6f1c0b24b5011878980d,original,1,0,"{""practical_only shortfall"": 1}",1,0,"{""practical_only shortfall"": 1}",0
+RPT-f061347eb15faa9c2e26,STU-96e16896c4461d694315,original,0,0,{},0,0,{},0
+RPT-f0b94dbf21409f80f764,STU-567292fde6abfd63a07a,original,0,0,{},0,0,{},0
+RPT-f4687dc3bf65d135b232,STU-9c6f3fa69e440fdf58ad,original,4,0,"{""practical_only shortfall"": 2, ""practical_only smaller"": 2}",4,0,"{""practical_only shortfall"": 2, ""practical_only smaller"": 2}",0
+RPT-f6089dc479bf0ac278ca,STU-48151c86f2380cf7d181,original,3,0,"{""practical_only same"": 1, ""practical_only shortfall"": 1, ""practical_only smaller"": 1}",3,0,"{""practical_only same"": 1, ""practical_only shortfall"": 1, ""practical_only smaller"": 1}",0
+RPT-f62eedf0e51eaf9fa3fa,STU-68b45c50dd234a6d650f,original,0,0,{},0,0,{},0
+RPT-f83545d0632ac62759fa,STU-7dbb9b943be18cc934ca,original,0,0,{},0,0,{},0
+RPT-f91eac2b35b4b65d82d6,STU-3dd918233b32df3a7fc3,original,0,0,{},0,0,{},0
+RPT-fb7c8b4310220a6e7480,STU-8f05f76d885834952a56,original,0,0,{},0,0,{},0
+RPT-febc36d9d43d33a130bc,STU-26a51302f5bcebd7763f,original,0,0,{},0,0,{},0
+RPT-ff71c697aa4ef4c4a1fe,STU-9c6f3fa69e440fdf58ad,original,0,0,{},0,0,{},0
+SEG-COO2026,STU-93e679c2f70f5ed02ea4,original,0,0,{},0,0,{},0
+SEG-DATASETDM2023,STU-b96050893e394ccb13dc,original,1,0,"{""practical_only unassessed"": 1}",1,0,"{""practical_only unassessed"": 1}",0
+SEG-FLOTZINGER2025,STU-0acdf6ed89bc3ae14f00,original,0,0,{},0,0,{},0
+SEG-GEOSIM2021,STU-55cdd25a4fc8940f7323,original,0,0,{},0,0,{},0
+SEG-KEL2024,STU-2b9c93d419772b50c7c4,original,0,0,{},0,0,{},0
+SEG-NEF2018,STU-178d634313a19ff587a5,original,0,0,{},0,0,{},0
+SEG-NGU2023,STU-44a588fb1b3c4497203b,original,0,0,{},0,0,{},0
+SEG-RIC2016,STU-8f19db66ce6ee310960a,original,0,0,{},0,0,{},0
+SEG-ROE2026,STU-5dd472263beac3e02b79,original,0,0,{},0,0,{},0
+SEG-ROS2016,STU-08a2322a47fec80b1af2,original,0,0,{},0,0,{},0
+SEG-SHA2016,STU-8e4cc54f059b05c817d6,original,0,0,{},0,0,{},0
+SEG-VAR2017,STU-af0cca4b4b2dbd77d1c0,original,0,0,{},0,0,{},0
+SEG-WU2023,STU-c1ee6ccbaea154bb6e64,original,4,0,"{""practical_only smaller"": 2, ""practical_only unassessed"": 2}",4,0,"{""practical_only smaller"": 2, ""practical_only unassessed"": 2}",0
+SEG-YE2024,STU-6e44591b37decc5eb32b,original,0,0,{},0,0,{},0
+Zhang2025GenSeg,STU-328549802dcafbadb5b5,original,0,0,{},0,0,{},0
+dwibedi2017,STU-853f1065198fcbae77f2,original,1,0,"{""practical_only smaller"": 1}",1,0,"{""practical_only smaller"": 1}",0
+fang2024,STU-bf273625197e1986a916,original,7,7,"{""qualified shortfall"": 6, ""qualified unassessed"": 1}",7,7,"{""qualified shortfall"": 6, ""qualified unassessed"": 1}",0
+feng2024,STU-833f1ccb8d627576b911,original,0,0,{},0,0,{},0
+freemask2023,STU-4e208f2f85f98719ab4b,original,0,0,{},0,0,{},0
+geodiffusion2024,STU-90950f670d924fa5369d,original,0,0,{},0,0,{},0
+kar2019,STU-4d2d0c83d55348e0a26b,original,0,0,{},0,0,{},0
+li2024,STU-e0b15e97f227dd0c888d,original,0,0,{},0,0,{},0
+nowruzi2019,STU-7a0bbcda520729c5dd6d,original,36,18,"{""practical_only shortfall"": 16, ""practical_only smaller"": 2, ""qualified shortfall"": 15, ""qualified smaller"": 3}",36,18,"{""practical_only shortfall"": 16, ""practical_only smaller"": 2, ""qualified shortfall"": 15, ""qualified smaller"": 3}",0
+peng-active-synthesis-2021-2024,STU-da42d02be14c81a9c6ee,original,10,0,"{""practical_only same"": 4, ""practical_only shortfall"": 2, ""practical_only smaller"": 4}",10,0,"{""practical_only same"": 4, ""practical_only shortfall"": 2, ""practical_only smaller"": 4}",0
+quattrocchi2023ppe,STU-1be21a7d487a678f5a04,original,1,0,"{""practical_only shortfall"": 1}",1,0,"{""practical_only shortfall"": 1}",0
+shermeyer2021,STU-f8de917d4a1338ff61d1,original,2,0,"{""practical_only shortfall"": 2}",2,0,"{""practical_only shortfall"": 2}",0
+synsur2026,STU-1bfc86b6104931f75578,original,3,0,"{""practical_only shortfall"": 3}",3,0,"{""practical_only shortfall"": 3}",0
+tremblay2018,STU-5f36e5168db6358459d6,original,0,0,{},0,0,{},0
+xu2022,STU-c66a98899fb7ba0bc603,original,0,0,{},0,0,{},0
+Andreini2022TwoStageGAN,STU-a166ce6051f59580d367,combined,0,0,{},0,0,{},0
+Aranya2026SRASeg,STU-d276e83f8e333e368118,combined,6,0,"{""practical_only smaller"": 6}",6,0,"{""practical_only smaller"": 6}",0
+DET-FAB2021,STU-93e288fac574b328c156,combined,0,0,{},0,0,{},0
+DET-GEO2017,STU-0c3ad2ff48cee32bc21d,combined,4,0,"{""practical_only unassessed"": 4}",4,0,"{""practical_only unassessed"": 4}",0
+DET-HIN2019,STU-92e55a1738b13360cbb4,combined,0,0,{},0,0,{},0
+DET-KEM2024,STU-4cc5cc6df6046d60b0bd,combined,0,0,{},0,0,{},0
+DET-TANG2025,STU-33029b647ca4d28c9294,combined,0,0,{},0,0,{},0
+Go2024Fundus,STU-cc957d76b18a60dfc93a,combined,0,0,{},0,0,{},0
+Li2025Steel,STU-c017f0803008158ce1ed,combined,0,0,{},0,0,{},0
+Menten2022OCTASim,STU-0811ada396956b2da29f,combined,0,0,{},0,0,{},0
+Nazir2025DiffAug,STU-9d4743c166425709e5b6,combined,0,0,{},0,0,{},0
+RPT-0340d6424564d84b7d66,STU-f381ea561760b8bfaf2b,combined,0,0,{},0,0,{},0
+RPT-034a4c710d2985bcd239,STU-9a1409454ccb50cef927,combined,0,0,{},0,0,{},0
+RPT-058187d05c4bf09bcd11,STU-fef3788dbf95b70335e2,combined,0,0,{},0,0,{},0
+RPT-065ac8adef54b80c8b69,STU-d99424bd652d1fbe302f,combined,0,0,{},0,0,{},0
+RPT-067b3460691e6710aa27,STU-e44dec4d8b354e2d05bf,combined,0,0,{},0,0,{},0
+RPT-06b4496693c4e18afd9d,STU-cea81ce6ec190dc45e7b,combined,0,0,{},0,0,{},0
+RPT-08ed126e8dd2ea31513c,STU-cd4a519d50ddd99342a8,combined,0,0,{},0,0,{},0
+RPT-0907382c68acbee69a28,STU-50c47e16c4abdddcb2fe,combined,0,0,{},0,0,{},0
+RPT-09fcfc1807016600ab45,STU-3424b8e8d4bc39d6166d,combined,0,0,{},0,0,{},0
+RPT-0b4ce3f10a012a7feffa,STU-c52d3e0c3614ac825f22,combined,0,0,{},0,0,{},0
+RPT-0ed35f78b652df6e8b30,STU-3bda13b1282fa1f166c6,combined,0,0,{},0,0,{},0
+RPT-0eeb59be6721927bff9e,STU-ff1af6f539857b939282,combined,0,0,{},0,0,{},0
+RPT-0f2127059df96be1fefd,STU-ad8d5b646bef451618f8,combined,0,0,{},0,0,{},0
+RPT-11b3cad0b5be33736d7c,STU-a7fab347ab2cc491b6b7,combined,0,0,{},0,0,{},0
+RPT-138e7c1d92607ae86953,STU-19a3dea559bd110a5268,combined,0,0,{},0,0,{},0
+RPT-14578092262d5321f595,STU-d14b4d93cbf46a89638e,combined,0,0,{},0,0,{},0
+RPT-168c6dabfac7bcc193c8,STU-940d68ecd7d1ce822ab3,combined,0,0,{},0,0,{},0
+RPT-1d27542bfffa8df7060f,STU-48285c1271714759660b,combined,0,0,{},0,0,{},0
+RPT-1e302513fda0da8f0576,STU-23b70447396335dc1ae7,combined,0,0,{},0,0,{},0
+RPT-1e6723a6b619d38fa8fc,STU-38594584761043f078fb,combined,0,0,{},0,0,{},0
+RPT-1ed9cd0293b6da5167c4,STU-6d0843ace4c17eec63f1,combined,0,0,{},0,0,{},0
+RPT-1efe21bdd9f157298922,STU-d1be2fcb5503f4bd2332,combined,0,0,{},0,0,{},0
+RPT-1f3b29ca42aa0e025da0,STU-81f7b6e8a40f604c0c68,combined,0,0,{},0,0,{},0
+RPT-1f4ef5e05ec557779fbb,STU-aa075d6f42a81891bad3,combined,0,0,{},0,0,{},0
+RPT-1fa5bbf754dd95b42e34,STU-0087b13d867d9e58e9f6,combined,0,0,{},0,0,{},0
+RPT-21053065d9d1d758a46f,STU-13f645c0610ace3b4530,combined,0,0,{},0,0,{},0
+RPT-23d504536879054d9e9e,STU-ae03ad6aa51d8796d139,combined,0,0,{},0,0,{},0
+RPT-23d5af6f74e381419f98,STU-b1047f16cf2ec7e24b12,combined,0,0,{},0,0,{},0
+RPT-2450b41f3b74504e2879,STU-1ca8a58f7c81e2d34b24,combined,0,0,{},0,0,{},0
+RPT-2480ee26fe86f1ce64b9,STU-df8a677c3ccad25eedcc,combined,15,0,"{""practical_only shortfall"": 11, ""practical_only smaller"": 4}",15,0,"{""practical_only shortfall"": 11, ""practical_only smaller"": 4}",0
+RPT-24ab404b9b236135ee10,STU-85374337f7a82bbbf5ba,combined,0,0,{},0,0,{},0
+RPT-25556d894a074a767aed,STU-62f3eafd82166dcb066d,combined,0,0,{},0,0,{},0
+RPT-2725352b54688ba4d012,STU-1aaf443fc26842cc0b28,combined,0,0,{},0,0,{},0
+RPT-27371be5fee8d24e018e,STU-dfb7991dd74d876eda99,combined,0,0,{},0,0,{},0
+RPT-2d9d1ee1b7716edc1206,STU-c9e6f85627d48b81d0ab,combined,0,0,{},0,0,{},0
+RPT-305650fade25edd4fb0a,STU-a15db35a6266a29da154,combined,0,0,{},0,0,{},0
+RPT-34c8cdbf6374a0ffbeb7,STU-f84f4224e5d56c76f261,combined,0,0,{},0,0,{},0
+RPT-367f20921a424cde2b3d,STU-18bcc799f50e2bca64e4,combined,0,0,{},0,0,{},0
+RPT-374b77734463a91b8efe,STU-ede74555020c403c3b0d,combined,0,0,{},0,0,{},0
+RPT-37855b804b9bff3049f3,STU-2e0e38eb329e7d22dccc,combined,0,0,{},0,0,{},0
+RPT-3812396f8261f39495d5,STU-6b35b60270139ef97c39,combined,0,0,{},0,0,{},0
+RPT-382d8ac2c9f1085970ee,STU-dc29f5ee840bca1b10e3,combined,0,0,{},0,0,{},0
+RPT-39bc69ea5577a8177582,STU-a8e1556d68498c980384,combined,0,0,{},0,0,{},0
+RPT-3b2e0d09da8f6031b210,STU-5ba73ff86172217fcefd,combined,3,2,"{""practical_only same"": 1, ""qualified same"": 2}",3,2,"{""practical_only same"": 1, ""qualified same"": 2}",0
+RPT-3b6f8403437afd50cc17,STU-72ab2b4956b300f6d817,combined,0,0,{},0,0,{},0
+RPT-3c76962348a76f1ac260,STU-c29cd0c9385d69b2b17a,combined,0,0,{},0,0,{},0
+RPT-3fddc52cdec149b01288,STU-2d2b121e4bf948a5bfda,combined,0,0,{},0,0,{},0
+RPT-3feb02d25b4e991dd701,STU-2cd15703f3f91efe881d,combined,0,0,{},0,0,{},0
+RPT-4565011ff4a3c88fb726,STU-b306c8d60d6fc827fae8,combined,0,0,{},0,0,{},0
+RPT-475632c8a75e62888a28,STU-abf1f70d9d68c15596b4,combined,0,0,{},0,0,{},0
+RPT-4832bc3716d7b283da17,STU-d16c5765113aaea26669,combined,0,0,{},0,0,{},0
+RPT-4cc6f219b23001262750,STU-27258baca9b504f18276,combined,0,0,{},0,0,{},0
+RPT-4e0dc35b4ad5daefa5ed,STU-a1637e0b48df1bfbd5cb,combined,0,0,{},0,0,{},0
+RPT-53639b3a27ab991ad728,STU-22b347137da34945f1ef,combined,0,0,{},0,0,{},0
+RPT-548bde7d6ddbc206b6b6,STU-cb3a01195356e5047948,combined,0,0,{},0,0,{},0
+RPT-548d2abbdbd2a6f1018d,STU-bcc118cd5b4bbe22e25b,combined,0,0,{},0,0,{},0
+RPT-5600055429943b697cff,STU-058f48b0e8095e5dbed0,combined,0,0,{},0,0,{},0
+RPT-574ddaef9b3874697c93,STU-6fab8d164358d92d5d22,combined,0,0,{},0,0,{},0
+RPT-57be21d877988872596d,STU-9b59bd433608fd14148a,combined,0,0,{},0,0,{},0
+RPT-5805e5638c30b4d65643,STU-1355c7ef58d8bd72a847,combined,0,0,{},0,0,{},0
+RPT-58f1ec3803cdf1bd595f,STU-a8168215acb273f2be93,combined,0,0,{},0,0,{},0
+RPT-5dd21b5e1de636e50915,STU-b0f0e7340f2d86719db2,combined,0,0,{},0,0,{},0
+RPT-61d1c67877e2ae98bbbb,STU-ac3834a0144a86081d88,combined,0,0,{},0,0,{},0
+RPT-61edf802dea25228387a,STU-068443960bbbbb8ee289,combined,0,0,{},0,0,{},0
+RPT-62f5d2014bbd1e3ebc7d,STU-955271b91e18cc81cf5d,combined,0,0,{},0,0,{},0
+RPT-636b45624c0d915df6c9,STU-2df9e23e08f6e1c2de03,combined,0,0,{},0,0,{},0
+RPT-66257fc7e933f22bd951,STU-ac8aafa33c0b87a1540e,combined,0,0,{},0,0,{},0
+RPT-6886242c2549fffd394c,STU-35fbc189bcc7ff7234ae,combined,0,0,{},0,0,{},0
+RPT-6a18bcf60dd890b5ed17,STU-efb1a6186ec08dfeb64e,combined,0,0,{},0,0,{},0
+RPT-6b4abd97e334ca12871c,STU-864954d4a9061707b85b,combined,0,0,{},0,0,{},0
+RPT-6b8713682bb6aacfd530,STU-f6751e175f31f754fae6,combined,0,0,{},0,0,{},0
+RPT-6ba12fdb383fbdf91c95,STU-62367e11b70c0c4d62cb,combined,0,0,{},0,0,{},0
+RPT-6c81f93ba73aab0dc9cf,STU-0ff83ef163ca6325e5fc,combined,0,0,{},0,0,{},0
+RPT-6d1169c396a41acac098,STU-d9e0d6e78326b0da4714,combined,0,0,{},0,0,{},0
+RPT-6ffce6e94d7d2380f4be,STU-4cb6fa66a946aa1a4897,combined,0,0,{},0,0,{},0
+RPT-74a01bb783cff093cb7c,STU-31e6b5615daeddef4883,combined,0,0,{},0,0,{},0
+RPT-74ebfe170bf299aef0e5,STU-e9a133ae3bf7ff28abac,combined,0,0,{},0,0,{},0
+RPT-75a86c0c863357d93b77,STU-881358c44ab5ffecabdc,combined,0,0,{},0,0,{},0
+RPT-779ce0b320d1b51e5850,STU-b3c7785e4d016cb08e40,combined,0,0,{},0,0,{},0
+RPT-78b2d7ad0427b25bd421,STU-c67616e4a5fdb3d1eb51,combined,0,0,{},0,0,{},0
+RPT-7b0beebde0410dbb7f9a,STU-91818d0021b13545bf64,combined,0,0,{},0,0,{},0
+RPT-7b0eefa9e3dcf328a3af,STU-ca5bf7a637d97acdd0bf,combined,0,0,{},0,0,{},0
+RPT-7b1b0ed3fe4e28f632a6,STU-09e99fa7a26d21dea212,combined,0,0,{},0,0,{},0
+RPT-7c0d29a9f477017da9bc,STU-2739589336650dc598dc,combined,0,0,{},0,0,{},0
+RPT-817a3f6ef3293b2fd8f5,STU-4a5ca6b03a737b609e59,combined,0,0,{},0,0,{},0
+RPT-84a439a1daf0751cad52,STU-d94402afa4eb84a84fda,combined,0,0,{},0,0,{},0
+RPT-8bbbf87d2b3b520be10b,STU-1fbc15fb45be3cf1d62a,combined,0,0,{},0,0,{},0
+RPT-8bd1e5b8be3d68ef41c1,STU-c215f6c6afcf472ab0da,combined,0,0,{},0,0,{},0
+RPT-8ca925f3c4d955053ec9,STU-db25a2743d1949e77141,combined,3,1,"{""practical_only shortfall"": 1, ""practical_only unassessed"": 1, ""qualified unassessed"": 1}",3,1,"{""practical_only shortfall"": 1, ""practical_only unassessed"": 1, ""qualified unassessed"": 1}",0
+RPT-903eb752436c642bd6d6,STU-e20182efc4ed7afa9537,combined,0,0,{},0,0,{},0
+RPT-90493012624ff0a0bdd6,STU-b5226dd659f4c2359336,combined,0,0,{},0,0,{},0
+RPT-9443f2621618443e1b0c,STU-29735208e30f6b708610,combined,0,0,{},0,0,{},0
+RPT-991fdc08a53b22d30f69,STU-1e951d1de962a556836a,combined,0,0,{},0,0,{},0
+RPT-9a185dd61d3dcc1d624a,STU-7679b897da2d735cba9c,combined,0,0,{},0,0,{},0
+RPT-9a45232a65d14ea2e540,STU-1d14c41da376054874ba,combined,0,0,{},0,0,{},0
+RPT-9aaaf0ab9db79cc737e8,STU-15d0162b2219888f1708,combined,0,0,{},0,0,{},0
+RPT-9fd10dd3938f5ee657be,STU-c3baeb6fc1ac2111802e,combined,2,0,"{""practical_only shortfall"": 2}",2,0,"{""practical_only shortfall"": 2}",0
+RPT-S-00bff12a82454d9287e2,RPT-S-00bff12a82454d9287e2,combined,0,0,{},0,0,{},0
+RPT-S-03b57df77bc691ce5322,RPT-S-03b57df77bc691ce5322,combined,0,0,{},0,0,{},0
+RPT-S-06bdb2c89fac9b5dd72f,RPT-S-06bdb2c89fac9b5dd72f,combined,0,0,{},0,0,{},0
+RPT-S-0849aaab1f90c7c5e3a7,RPT-S-0849aaab1f90c7c5e3a7,combined,0,0,{},0,0,{},0
+RPT-S-0a349a6521acfab11b41,RPT-S-0a349a6521acfab11b41,combined,0,0,{},0,0,{},0
+RPT-S-0a6b6c49d60e31cddd94,RPT-S-0a6b6c49d60e31cddd94,combined,0,0,{},0,0,{},0
+RPT-S-0bbd282c2ac04559546a,RPT-S-0bbd282c2ac04559546a,combined,0,0,{},0,0,{},0
+RPT-S-0dda1ce1018ae690a8ba,RPT-S-0dda1ce1018ae690a8ba,combined,0,0,{},0,0,{},0
+RPT-S-0e5b508f99407c938444,RPT-S-0e5b508f99407c938444,combined,0,0,{},0,0,{},0
+RPT-S-0e824d981f427bbdafe3,RPT-S-0e824d981f427bbdafe3,combined,0,0,{},0,0,{},0
+RPT-S-10db266e373a3ac71e29,RPT-S-10db266e373a3ac71e29,combined,0,0,{},0,0,{},0
+RPT-S-11d09ad572ed0842e004,RPT-S-11d09ad572ed0842e004,combined,0,0,{},0,0,{},0
+RPT-S-134267e137ced775126a,RPT-S-134267e137ced775126a,combined,1,0,"{""practical_only smaller"": 1}",1,0,"{""practical_only smaller"": 1}",0
+RPT-S-13a211c54f0fa76d9431,RPT-S-13a211c54f0fa76d9431,combined,0,0,{},0,0,{},0
+RPT-S-142a653c9867d52d5d9f,RPT-S-142a653c9867d52d5d9f,combined,0,0,{},0,0,{},0
+RPT-S-14c6b17ee0e0ebab4e7e,RPT-S-14c6b17ee0e0ebab4e7e,combined,0,0,{},0,0,{},0
+RPT-S-14f7d740ac292a0c2715,RPT-S-14f7d740ac292a0c2715,combined,0,0,{},0,0,{},0
+RPT-S-157139c8e5b8682ad82d,RPT-S-157139c8e5b8682ad82d,combined,0,0,{},0,0,{},0
+RPT-S-15e3b3b05b4a59b5e072,RPT-S-15e3b3b05b4a59b5e072,combined,0,0,{},0,0,{},0
+RPT-S-17e7aa968e9c7acee556,RPT-S-17e7aa968e9c7acee556,combined,0,0,{},0,0,{},0
+RPT-S-1b0ed45a61860128507a,RPT-S-1b0ed45a61860128507a,combined,0,0,{},0,0,{},0
+RPT-S-1c8a9a24711c0a5c984d,RPT-S-1c8a9a24711c0a5c984d,combined,0,0,{},0,0,{},0
+RPT-S-1ed804afc096321f4736,RPT-S-1ed804afc096321f4736,combined,0,0,{},0,0,{},0
+RPT-S-1f1693b67d59be421d7a,RPT-S-1f1693b67d59be421d7a,combined,0,0,{},0,0,{},0
+RPT-S-20c04682496846951e31,RPT-S-20c04682496846951e31,combined,0,0,{},0,0,{},0
+RPT-S-213aa3440ba4cb3085d9,RPT-S-213aa3440ba4cb3085d9,combined,0,0,{},0,0,{},0
+RPT-S-25a6515102345d1dfc17,RPT-S-25a6515102345d1dfc17,combined,0,0,{},0,0,{},0
+RPT-S-27246959a703bcc14c80,RPT-S-27246959a703bcc14c80,combined,0,0,{},0,0,{},0
+RPT-S-2799834c536b863c5625,RPT-S-2799834c536b863c5625,combined,0,0,{},0,0,{},0
+RPT-S-289d961fb4277ca7de65,RPT-S-289d961fb4277ca7de65,combined,0,0,{},0,0,{},0
+RPT-S-28f7597b905dbb49ff13,RPT-S-28f7597b905dbb49ff13,combined,1,0,"{""practical_only shortfall"": 1}",1,0,"{""practical_only shortfall"": 1}",0
+RPT-S-292936a037324a2a1691,RPT-S-292936a037324a2a1691,combined,0,0,{},0,0,{},0
+RPT-S-2b0a9f7ea75c965039fb,RPT-S-2b0a9f7ea75c965039fb,combined,0,0,{},0,0,{},0
+RPT-S-2b8ec1894516ab6668f2,RPT-S-2b8ec1894516ab6668f2,combined,0,0,{},0,0,{},0
+RPT-S-3500d6f007b779ef5a89,RPT-S-3500d6f007b779ef5a89,combined,3,0,"{""practical_only same"": 3}",3,0,"{""practical_only same"": 3}",0
+RPT-S-36552b5a0cd23cf802bf,RPT-S-36552b5a0cd23cf802bf,combined,0,0,{},0,0,{},0
+RPT-S-37c082a1b7c423c4ece8,RPT-S-37c082a1b7c423c4ece8,combined,0,0,{},0,0,{},0
+RPT-S-3a8e068d6738a8265834,RPT-S-3a8e068d6738a8265834,combined,0,0,{},0,0,{},0
+RPT-S-3b37350ecf149252dc6b,RPT-S-3b37350ecf149252dc6b,combined,0,0,{},0,0,{},0
+RPT-S-3d47db2cc587c76e755a,RPT-S-3d47db2cc587c76e755a,combined,0,0,{},0,0,{},0
+RPT-S-434a4e6c83a01f772613,RPT-S-434a4e6c83a01f772613,combined,0,0,{},0,0,{},0
+RPT-S-468d575acde0d6e819c1,RPT-S-468d575acde0d6e819c1,combined,0,0,{},0,0,{},0
+RPT-S-4a39ab81230cefac01b0,RPT-S-4a39ab81230cefac01b0,combined,0,0,{},0,0,{},0
+RPT-S-4bdb86c2f96d3604e860,RPT-S-4bdb86c2f96d3604e860,combined,0,0,{},0,0,{},0
+RPT-S-4c5ce4877a52ca4c3704,RPT-S-4c5ce4877a52ca4c3704,combined,0,0,{},0,0,{},0
+RPT-S-4d7b33903d251919f99a,RPT-S-4d7b33903d251919f99a,combined,0,0,{},0,0,{},0
+RPT-S-4d8c481020c3acb190db,RPT-S-4d8c481020c3acb190db,combined,0,0,{},0,0,{},0
+RPT-S-50aa7c27cbb06adaa65a,RPT-S-50aa7c27cbb06adaa65a,combined,0,0,{},0,0,{},0
+RPT-S-51e1c554bfa04e08a2e3,RPT-S-51e1c554bfa04e08a2e3,combined,0,0,{},0,0,{},0
+RPT-S-54e02e65a3ad18a72f4c,RPT-S-54e02e65a3ad18a72f4c,combined,0,0,{},0,0,{},0
+RPT-S-5baf7d58132535c4b00e,RPT-S-5baf7d58132535c4b00e,combined,0,0,{},0,0,{},0
+RPT-S-6612b3f4d6957d23b7c2,RPT-S-6612b3f4d6957d23b7c2,combined,0,0,{},0,0,{},0
+RPT-S-6889959f6fc2b2a88457,RPT-S-6889959f6fc2b2a88457,combined,0,0,{},0,0,{},0
+RPT-S-783e13962ee5964bca4a,RPT-S-783e13962ee5964bca4a,combined,2,0,"{""practical_only unassessed"": 2}",2,0,"{""practical_only unassessed"": 2}",0
+RPT-S-78be76a553caeea964c4,RPT-S-78be76a553caeea964c4,combined,2,0,"{""practical_only shortfall"": 1, ""practical_only smaller"": 1}",2,0,"{""practical_only shortfall"": 1, ""practical_only smaller"": 1}",0
+RPT-S-7b61f71e8a36332b4a1f,RPT-S-7b61f71e8a36332b4a1f,combined,0,0,{},0,0,{},0
+RPT-S-850bc8a486ffe4b83dd3,RPT-S-850bc8a486ffe4b83dd3,combined,0,0,{},0,0,{},0
+RPT-S-8a5578562889527846c3,RPT-S-8a5578562889527846c3,combined,0,0,{},0,0,{},0
+RPT-S-8ac55abe2e69150aca24,RPT-S-8ac55abe2e69150aca24,combined,0,0,{},0,0,{},0
+RPT-S-91585ad9837fe194bd7a,RPT-S-91585ad9837fe194bd7a,combined,0,0,{},0,0,{},0
+RPT-S-948851b770fad922089e,RPT-S-948851b770fad922089e,combined,0,0,{},0,0,{},0
+RPT-S-96fa2d05a4b866307fe8,RPT-S-96fa2d05a4b866307fe8,combined,0,0,{},0,0,{},0
+RPT-S-98d3756a2be94c8cd079,RPT-S-98d3756a2be94c8cd079,combined,0,0,{},0,0,{},0
+RPT-S-9b125b1ca7e3438ecfc7,RPT-S-9b125b1ca7e3438ecfc7,combined,0,0,{},0,0,{},0
+RPT-S-9b7d650cf1a4d08bda2a,RPT-S-9b7d650cf1a4d08bda2a,combined,0,0,{},0,0,{},0
+RPT-S-9e18d68843863d7d20f9,RPT-S-9e18d68843863d7d20f9,combined,0,0,{},0,0,{},0
+RPT-S-a06d2a7b3708b72ff4cd,RPT-S-a06d2a7b3708b72ff4cd,combined,0,0,{},0,0,{},0
+RPT-S-a0c25f7b96f62dd2cf0a,RPT-S-a0c25f7b96f62dd2cf0a,combined,0,0,{},0,0,{},0
+RPT-S-a33f40d6de67c6a3b88a,RPT-S-a33f40d6de67c6a3b88a,combined,0,0,{},0,0,{},0
+RPT-S-a5ca6156d4a42a75031d,RPT-S-a5ca6156d4a42a75031d,combined,0,0,{},0,0,{},0
+RPT-S-a66bec77c208d0a25e31,RPT-S-a66bec77c208d0a25e31,combined,0,0,{},0,0,{},0
+RPT-S-a89dd8a5e81b765d45f5,RPT-S-a89dd8a5e81b765d45f5,combined,2,2,"{""qualified shortfall"": 2}",2,2,"{""qualified shortfall"": 2}",0
+RPT-S-a97680ee36de80ffa21e,RPT-S-a97680ee36de80ffa21e,combined,0,0,{},0,0,{},0
+RPT-S-abb883c69586dea77406,RPT-S-abb883c69586dea77406,combined,0,0,{},0,0,{},0
+RPT-S-ac32ed5c60f3d0df21fc,RPT-S-ac32ed5c60f3d0df21fc,combined,0,0,{},0,0,{},0
+RPT-S-b8e1633259e7dd2d2db6,RPT-S-b8e1633259e7dd2d2db6,combined,0,0,{},0,0,{},0
+RPT-S-c0067a85cb6c88dc615f,RPT-S-c0067a85cb6c88dc615f,combined,3,0,"{""practical_only shortfall"": 3}",3,0,"{""practical_only shortfall"": 3}",0
+RPT-S-c19ebdaca826198bffee,RPT-S-c19ebdaca826198bffee,combined,0,0,{},0,0,{},0
+RPT-S-c25a1f0ef80330d1414b,RPT-S-c25a1f0ef80330d1414b,combined,0,0,{},0,0,{},0
+RPT-S-c4b529aaa385aeaf7d53,RPT-S-c4b529aaa385aeaf7d53,combined,0,0,{},0,0,{},0
+RPT-S-c524bd96f63b39e1b80c,RPT-S-c524bd96f63b39e1b80c,combined,0,0,{},0,0,{},0
+RPT-S-c660d783f7b1912491be,RPT-S-c660d783f7b1912491be,combined,0,0,{},0,0,{},0
+RPT-S-c79cab0580d73a356ce0,RPT-S-c79cab0580d73a356ce0,combined,2,0,"{""practical_only same"": 2}",2,0,"{""practical_only same"": 2}",0
+RPT-S-c9675aa7d60c090ca0ac,RPT-S-c9675aa7d60c090ca0ac,combined,0,0,{},0,0,{},0
+RPT-S-c9ab23ce00772bea6649,RPT-S-c9ab23ce00772bea6649,combined,0,0,{},0,0,{},0
+RPT-S-cb87bb3d4d33c7b0036d,RPT-S-cb87bb3d4d33c7b0036d,combined,0,0,{},0,0,{},0
+RPT-S-cfba036a28af5a260c90,RPT-S-cfba036a28af5a260c90,combined,0,0,{},0,0,{},0
+RPT-S-d24bbd5eac4432249324,RPT-S-d24bbd5eac4432249324,combined,0,0,{},0,0,{},0
+RPT-S-d98e7677d2ad093f9605,RPT-S-d98e7677d2ad093f9605,combined,0,0,{},0,0,{},0
+RPT-S-d9a29ba93927ac93e2e7,RPT-S-d9a29ba93927ac93e2e7,combined,2,0,"{""practical_only unassessed"": 2}",2,0,"{""practical_only unassessed"": 2}",0
+RPT-S-dc3c888119c7cccf1a83,RPT-S-dc3c888119c7cccf1a83,combined,0,0,{},0,0,{},0
+RPT-S-dea73af4743a49041204,RPT-S-dea73af4743a49041204,combined,0,0,{},0,0,{},0
+RPT-S-df2117484c88d587cc62,RPT-S-df2117484c88d587cc62,combined,0,0,{},0,0,{},0
+RPT-S-e0beded56dd94b7d9e41,RPT-S-e0beded56dd94b7d9e41,combined,0,0,{},0,0,{},0
+RPT-S-e18780cf14ed6310e3f1,RPT-S-e18780cf14ed6310e3f1,combined,9,9,"{""qualified same"": 7, ""qualified shortfall"": 2}",9,9,"{""qualified same"": 7, ""qualified shortfall"": 2}",0
+RPT-S-e194a55d4e420c304038,RPT-S-e194a55d4e420c304038,combined,0,0,{},0,0,{},0
+RPT-S-e3b2222d6b0b95f8e4a3,RPT-S-e3b2222d6b0b95f8e4a3,combined,0,0,{},0,0,{},0
+RPT-S-e74608c18b61eb8aa03f,RPT-S-e74608c18b61eb8aa03f,combined,0,0,{},0,0,{},0
+RPT-S-e7f4e10db2b78ec4aca4,RPT-S-e7f4e10db2b78ec4aca4,combined,0,0,{},0,0,{},0
+RPT-S-ea91a0917ebfe2705d10,RPT-S-ea91a0917ebfe2705d10,combined,0,0,{},0,0,{},0
+RPT-S-ed3566ce57a7cfdf7ff7,RPT-S-ed3566ce57a7cfdf7ff7,combined,6,6,"{""qualified same"": 2, ""qualified shortfall"": 2, ""qualified unassessed"": 2}",6,6,"{""qualified same"": 2, ""qualified shortfall"": 2, ""qualified unassessed"": 2}",0
+RPT-S-eefa4be0c4418cf725e7,RPT-S-eefa4be0c4418cf725e7,combined,0,0,{},0,0,{},0
+RPT-S-f01b36563e21a4e58f0f,RPT-S-f01b36563e21a4e58f0f,combined,7,0,"{""practical_only shortfall"": 7}",7,0,"{""practical_only shortfall"": 7}",0
+RPT-S-f2c9f387b8f14711ce8f,RPT-S-f2c9f387b8f14711ce8f,combined,0,0,{},0,0,{},0
+RPT-S-fb5ed042316bbd655a44,RPT-S-fb5ed042316bbd655a44,combined,0,0,{},0,0,{},0
+RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,combined,18,9,"{""practical_only same"": 3, ""practical_only shortfall"": 4, ""practical_only smaller"": 2, ""qualified same"": 1, ""qualified shortfall"": 5, ""qualified smaller"": 3}",18,9,"{""practical_only same"": 3, ""practical_only shortfall"": 4, ""practical_only smaller"": 2, ""qualified same"": 1, ""qualified shortfall"": 5, ""qualified smaller"": 3}",0
+RPT-a00533cba66a5085db64,STU-be2af942d241dfad8319,combined,0,0,{},0,0,{},0
+RPT-a27e232df019a268b85f,STU-81120cae95b50629ff78,combined,0,0,{},0,0,{},0
+RPT-a4f6f371574647d4fe7e,STU-b6437de29274e23cc057,combined,0,0,{},0,0,{},0
+RPT-a7d96a48cb7e63ee3021,STU-0bbea0e2c1674694d22c,combined,0,0,{},0,0,{},0
+RPT-abe5866dd61022dd0880,STU-97e48ca672424152b3c3,combined,0,0,{},0,0,{},0
+RPT-ac9f3195c8839c91fd04,STU-fe34b4b0623a824176d9,combined,0,0,{},0,0,{},0
+RPT-ae8439c7fdf772e55519,STU-c4d86691f60b8bfca281,combined,0,0,{},0,0,{},0
+RPT-b00c28c5677595da8ae5,STU-8208f8fe3b4187360be8,combined,0,0,{},0,0,{},0
+RPT-b0aa14b602dd89c76b96,STU-ea5c8ede7cb94fe5f1b3,combined,0,0,{},0,0,{},0
+RPT-b2daa0bcd262e3f4e585,STU-2955bae5e5483f5a87c9,combined,0,0,{},0,0,{},0
+RPT-b3afc910c82db3b3596b,STU-8f507b2975ffffdc6b6a,combined,0,0,{},0,0,{},0
+RPT-b85cc15917685ffdb4fc,STU-0c91d7490a976da76d73,combined,0,0,{},0,0,{},0
+RPT-b86c39cf8b0573d0d336,STU-273d0e3c55c18114696c,combined,0,0,{},0,0,{},0
+RPT-ba7742b5267ce2298128,STU-61f55e2be6e5cd49672b,combined,0,0,{},0,0,{},0
+RPT-ba9a713e205b22b25b05,STU-ce3e9ace6ddfe7e774ae,combined,0,0,{},0,0,{},0
+RPT-bae5525beddb445b5e38,STU-e9fe1d92ddf619f9d848,combined,0,0,{},0,0,{},0
+RPT-bb659c62d5939d9c8766,STU-0a4d900be10dc49a5d07,combined,0,0,{},0,0,{},0
+RPT-c07d4334b03c053d45b3,STU-851306f4292dee661d45,combined,0,0,{},0,0,{},0
+RPT-c1f0cc77aadaaf0f538d,STU-0f3910a295e74d0a605d,combined,0,0,{},0,0,{},0
+RPT-c3bc66ec520fce8b775b,STU-62ed4280d75d898ea56e,combined,0,0,{},0,0,{},0
+RPT-c43768bdd5d8fd04bcd4,STU-63495b901d39272ed259,combined,0,0,{},0,0,{},0
+RPT-c7d89643d02a2131a77d,STU-3fdf593f6a6c09938847,combined,0,0,{},0,0,{},0
+RPT-c9c86730f6db7c23f529,STU-4dedf8d9300912ec4b57,combined,0,0,{},0,0,{},0
+RPT-cb0dfbea173c3e844fe3,STU-43993c210172c6a0dad2,combined,0,0,{},0,0,{},0
+RPT-cc3857cb6c44cd4979a6,STU-b82840cf5cffa34e03af,combined,0,0,{},0,0,{},0
+RPT-ccd6f7611375a18fa078,STU-02802464292348ed8ec0,combined,0,0,{},0,0,{},0
+RPT-d06e11dd9213632ad48f,STU-7e2a9245a0cb711f37a8,combined,0,0,{},0,0,{},0
+RPT-d07629ffad9dbde187e3,STU-5610cde055ee2a0da99e,combined,0,0,{},0,0,{},0
+RPT-d2b4da4d23f2962a9860,STU-19a3dea559bd110a5268,combined,0,0,{},0,0,{},0
+RPT-d51bafdc0faac020962d,STU-a62f97dbe0b88ab83bda,combined,0,0,{},0,0,{},0
+RPT-d6489fd4af9f38ecc853,STU-f1038cbd9fffb440faf8,combined,45,0,"{""practical_only same"": 1, ""practical_only shortfall"": 44}",45,0,"{""practical_only same"": 1, ""practical_only shortfall"": 44}",0
+RPT-d69cedada491924b5ac7,STU-d20ccf39a4b394c8d431,combined,0,0,{},0,0,{},0
+RPT-d8f6d0c4de6e48406cdf,STU-1a467b30b8b4752507bc,combined,0,0,{},0,0,{},0
+RPT-d91a787fd51aa6992490,STU-b58922c1a966a646d49b,combined,0,0,{},0,0,{},0
+RPT-db21c75b2623a71b75f7,STU-294ebe73336d95bae442,combined,0,0,{},0,0,{},0
+RPT-dcb5459a60e2dd34dfd1,STU-eeae1acec6a9047b92e0,combined,0,0,{},0,0,{},0
+RPT-e391c321bf1c65d821b1,STU-d732dc8ae2faf4c2aaab,combined,0,0,{},0,0,{},0
+RPT-e6e0f9b901d6b31306a2,STU-2f0f8438910e97c8dcbf,combined,0,0,{},0,0,{},0
+RPT-e9007ee76cb214fef5a2,STU-6f1c0b24b5011878980d,combined,1,0,"{""practical_only shortfall"": 1}",1,0,"{""practical_only shortfall"": 1}",0
+RPT-f061347eb15faa9c2e26,STU-96e16896c4461d694315,combined,0,0,{},0,0,{},0
+RPT-f0b94dbf21409f80f764,STU-567292fde6abfd63a07a,combined,0,0,{},0,0,{},0
+RPT-f4687dc3bf65d135b232,STU-9c6f3fa69e440fdf58ad,combined,4,0,"{""practical_only shortfall"": 2, ""practical_only smaller"": 2}",4,0,"{""practical_only shortfall"": 2, ""practical_only smaller"": 2}",0
+RPT-f6089dc479bf0ac278ca,STU-48151c86f2380cf7d181,combined,3,0,"{""practical_only same"": 1, ""practical_only shortfall"": 1, ""practical_only smaller"": 1}",3,0,"{""practical_only same"": 1, ""practical_only shortfall"": 1, ""practical_only smaller"": 1}",0
+RPT-f62eedf0e51eaf9fa3fa,STU-68b45c50dd234a6d650f,combined,0,0,{},0,0,{},0
+RPT-f83545d0632ac62759fa,STU-7dbb9b943be18cc934ca,combined,0,0,{},0,0,{},0
+RPT-f91eac2b35b4b65d82d6,STU-3dd918233b32df3a7fc3,combined,0,0,{},0,0,{},0
+RPT-fb7c8b4310220a6e7480,STU-8f05f76d885834952a56,combined,0,0,{},0,0,{},0
+RPT-febc36d9d43d33a130bc,STU-26a51302f5bcebd7763f,combined,0,0,{},0,0,{},0
+RPT-ff71c697aa4ef4c4a1fe,STU-9c6f3fa69e440fdf58ad,combined,0,0,{},0,0,{},0
+SEG-COO2026,STU-93e679c2f70f5ed02ea4,combined,0,0,{},0,0,{},0
+SEG-DATASETDM2023,STU-b96050893e394ccb13dc,combined,1,0,"{""practical_only unassessed"": 1}",1,0,"{""practical_only unassessed"": 1}",0
+SEG-FLOTZINGER2025,STU-0acdf6ed89bc3ae14f00,combined,0,0,{},0,0,{},0
+SEG-GEOSIM2021,STU-55cdd25a4fc8940f7323,combined,0,0,{},0,0,{},0
+SEG-KEL2024,STU-2b9c93d419772b50c7c4,combined,0,0,{},0,0,{},0
+SEG-NEF2018,STU-178d634313a19ff587a5,combined,0,0,{},0,0,{},0
+SEG-NGU2023,STU-44a588fb1b3c4497203b,combined,0,0,{},0,0,{},0
+SEG-RIC2016,STU-8f19db66ce6ee310960a,combined,0,0,{},0,0,{},0
+SEG-ROE2026,STU-5dd472263beac3e02b79,combined,0,0,{},0,0,{},0
+SEG-ROS2016,STU-08a2322a47fec80b1af2,combined,0,0,{},0,0,{},0
+SEG-SHA2016,STU-8e4cc54f059b05c817d6,combined,0,0,{},0,0,{},0
+SEG-VAR2017,STU-af0cca4b4b2dbd77d1c0,combined,0,0,{},0,0,{},0
+SEG-WU2023,STU-c1ee6ccbaea154bb6e64,combined,4,0,"{""practical_only smaller"": 2, ""practical_only unassessed"": 2}",4,0,"{""practical_only smaller"": 2, ""practical_only unassessed"": 2}",0
+SEG-YE2024,STU-6e44591b37decc5eb32b,combined,0,0,{},0,0,{},0
+Zhang2025GenSeg,STU-328549802dcafbadb5b5,combined,0,0,{},0,0,{},0
+dwibedi2017,STU-853f1065198fcbae77f2,combined,1,0,"{""practical_only smaller"": 1}",1,0,"{""practical_only smaller"": 1}",0
+fang2024,STU-bf273625197e1986a916,combined,7,7,"{""qualified shortfall"": 6, ""qualified unassessed"": 1}",7,7,"{""qualified shortfall"": 6, ""qualified unassessed"": 1}",0
+feng2024,STU-833f1ccb8d627576b911,combined,0,0,{},0,0,{},0
+freemask2023,STU-4e208f2f85f98719ab4b,combined,0,0,{},0,0,{},0
+geodiffusion2024,STU-90950f670d924fa5369d,combined,0,0,{},0,0,{},0
+kar2019,STU-4d2d0c83d55348e0a26b,combined,0,0,{},0,0,{},0
+li2024,STU-e0b15e97f227dd0c888d,combined,0,0,{},0,0,{},0
+nowruzi2019,STU-7a0bbcda520729c5dd6d,combined,18,9,"{""practical_only shortfall"": 9, ""qualified shortfall"": 9}",18,9,"{""practical_only shortfall"": 9, ""qualified shortfall"": 9}",0
+peng-active-synthesis-2021-2024,STU-da42d02be14c81a9c6ee,combined,10,0,"{""practical_only same"": 4, ""practical_only shortfall"": 2, ""practical_only smaller"": 4}",10,0,"{""practical_only same"": 4, ""practical_only shortfall"": 2, ""practical_only smaller"": 4}",0
+quattrocchi2023ppe,STU-1be21a7d487a678f5a04,combined,1,0,"{""practical_only shortfall"": 1}",1,0,"{""practical_only shortfall"": 1}",0
+shermeyer2021,STU-f8de917d4a1338ff61d1,combined,2,0,"{""practical_only shortfall"": 2}",2,0,"{""practical_only shortfall"": 2}",0
+synsur2026,STU-1bfc86b6104931f75578,combined,3,0,"{""practical_only shortfall"": 3}",3,0,"{""practical_only shortfall"": 3}",0
+tremblay2018,STU-5f36e5168db6358459d6,combined,0,0,{},0,0,{},0
+xu2022,STU-c66a98899fb7ba0bc603,combined,0,0,{},0,0,{},0

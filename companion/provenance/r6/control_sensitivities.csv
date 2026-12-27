@@ -1,0 +1,71 @@
+revision,design,condition,unit,signal,hits,n,reports,families,strict,access_unresolved,matched_unknown_use,absent_use,absent_reports,unresolved_use_hits
+R5,A,practical,observed series,smaller,357,945,58,57,0,349,214,52,5,320
+R5,A,comparable,observed series,smaller,64,243,15,15,0,151,82,12,2,64
+R5,A,omit_MPAD,observed series,smaller,59,238,14,14,0,146,82,12,2,59
+R5,A,omit_Gen_n_Val,observed series,smaller,64,243,15,15,0,151,82,12,2,64
+R5,A,omit_SkyScenes,observed series,smaller,20,167,14,14,0,151,6,12,2,20
+R5,A,omit_Nowruzi,observed series,smaller,55,207,14,14,0,115,82,12,2,55
+R5,A,omit_both_concentrated,observed series,smaller,11,131,13,13,0,115,6,12,2,11
+R5,A,matched_access_only,observed series,smaller,44,92,3,3,0,0,82,10,1,44
+R5,A,documented_absence_only,observed series,smaller,0,12,2,2,0,2,0,12,2,0
+R5,A,all_overlap_unresolved,observed series,smaller,64,243,15,15,0,233,0,12,2,64
+R5,B,practical,bracket,below,431,434,45,45,0,105,156,27,3,398
+R5,B,comparable,bracket,below,128,129,13,13,0,73,50,8,2,120
+R5,B,omit_MPAD,bracket,below,128,129,13,13,0,73,50,8,2,120
+R5,B,omit_Gen_n_Val,bracket,below,128,129,13,13,0,73,50,8,2,120
+R5,B,omit_SkyScenes,bracket,below,83,83,12,12,0,73,4,8,2,75
+R5,B,omit_Nowruzi,bracket,below,123,124,12,12,0,68,50,8,2,115
+R5,B,omit_both_concentrated,bracket,below,78,78,11,11,0,68,4,8,2,70
+R5,B,matched_access_only,bracket,below,55,56,3,3,0,0,50,6,1,49
+R5,B,documented_absence_only,bracket,below,8,8,2,2,0,2,0,8,2,0
+R5,B,all_overlap_unresolved,bracket,below,128,129,13,13,0,123,0,8,2,120
+R5,C,practical,pair,gain,5133,6689,106,105,0,1935,2128,385,5,4646
+R5,C,comparable,pair,gain,2217,3099,44,44,0,1527,1368,219,2,2051
+R5,C,omit_MPAD,pair,gain,2191,3073,43,43,0,1501,1368,219,2,2025
+R5,C,omit_Gen_n_Val,pair,gain,2217,3099,44,44,0,1527,1368,219,2,2051
+R5,C,omit_SkyScenes,pair,gain,1904,2719,43,43,0,1527,988,219,2,1738
+R5,C,omit_Nowruzi,pair,gain,2153,2991,43,43,0,1419,1368,219,2,1987
+R5,C,omit_both_concentrated,pair,gain,1840,2611,42,42,0,1419,988,219,2,1674
+R5,C,matched_access_only,pair,gain,1028,1572,15,15,0,0,1368,204,1,900
+R5,C,documented_absence_only,pair,gain,141,219,2,2,0,15,0,219,2,0
+R5,C,all_overlap_unresolved,pair,gain,2217,3099,44,44,0,2895,0,219,2,2051
+R5,C,omit_Deng,pair,gain,2203,3085,43,43,0,1513,1368,219,2,2037
+R5,C,omit_R5_ten,pair,gain,1685,2215,34,34,0,1294,717,219,2,1519
+R5,C,omit_R5_unresolved,pair,gain,1685,2215,34,34,0,1294,717,219,2,1519
+R5,C,omit_all_live_partial,pair,gain,1685,2215,34,34,0,1294,717,219,2,1519
+R5,C,omit_Antony_DS4,pair,gain,2205,3075,44,44,0,1527,1344,219,2,2039
+R6,A,practical,observed series,smaller,364,954,60,59,0,536,6,52,5,327
+R6,A,comparable,observed series,smaller,67,246,17,17,0,230,6,12,2,67
+R6,A,omit_MPAD,observed series,smaller,62,241,16,16,0,225,6,12,2,62
+R6,A,omit_Gen_n_Val,observed series,smaller,66,245,16,16,0,229,6,12,2,66
+R6,A,omit_SkyScenes,observed series,smaller,23,170,16,16,0,154,6,12,2,23
+R6,A,omit_Nowruzi,observed series,smaller,58,210,16,16,0,194,6,12,2,58
+R6,A,omit_both_concentrated,observed series,smaller,14,134,15,15,0,118,6,12,2,14
+R6,A,matched_access_only,observed series,smaller,0,16,2,2,0,0,6,10,1,0
+R6,A,documented_absence_only,observed series,smaller,0,12,2,2,0,2,0,12,2,0
+R6,A,all_overlap_unresolved,observed series,smaller,67,246,17,17,0,236,0,12,2,67
+R6,B,practical,bracket,below,434,437,46,46,0,248,4,27,3,401
+R6,B,comparable,bracket,below,128,129,13,13,0,119,4,8,2,120
+R6,B,omit_MPAD,bracket,below,128,129,13,13,0,119,4,8,2,120
+R6,B,omit_Gen_n_Val,bracket,below,128,129,13,13,0,119,4,8,2,120
+R6,B,omit_SkyScenes,bracket,below,83,83,12,12,0,73,4,8,2,75
+R6,B,omit_Nowruzi,bracket,below,123,124,12,12,0,114,4,8,2,115
+R6,B,omit_both_concentrated,bracket,below,78,78,11,11,0,68,4,8,2,70
+R6,B,matched_access_only,bracket,below,10,10,2,2,0,0,4,6,1,4
+R6,B,documented_absence_only,bracket,below,8,8,2,2,0,2,0,8,2,0
+R6,B,all_overlap_unresolved,bracket,below,128,129,13,13,0,123,0,8,2,120
+R6,C,practical,pair,gain,5726,7572,125,124,0,4125,650,385,5,5239
+R6,C,comparable,pair,gain,2555,3603,55,55,0,2815,584,219,2,2389
+R6,C,omit_MPAD,pair,gain,2529,3577,54,54,0,2789,584,219,2,2363
+R6,C,omit_Gen_n_Val,pair,gain,2517,3562,54,54,0,2774,584,219,2,2351
+R6,C,omit_SkyScenes,pair,gain,2242,3223,54,54,0,2435,584,219,2,2076
+R6,C,omit_Nowruzi,pair,gain,2491,3495,54,54,0,2707,584,219,2,2325
+R6,C,omit_both_concentrated,pair,gain,2178,3115,53,53,0,2327,584,219,2,2012
+R6,C,matched_access_only,pair,gain,484,788,7,7,0,0,584,204,1,356
+R6,C,documented_absence_only,pair,gain,141,219,2,2,0,15,0,219,2,0
+R6,C,all_overlap_unresolved,pair,gain,2555,3603,55,55,0,3399,0,219,2,2389
+R6,C,omit_Deng,pair,gain,2541,3589,54,54,0,2801,584,219,2,2375
+R6,C,omit_R5_ten,pair,gain,1918,2563,45,45,0,2264,95,219,2,1752
+R6,C,omit_R5_unresolved,pair,gain,2241,3054,48,48,0,2755,95,219,2,2075
+R6,C,omit_all_live_partial,pair,gain,1996,2685,38,38,0,2386,95,219,2,1830
+R6,C,omit_Antony_DS4,pair,gain,2512,3531,55,55,0,2743,584,219,2,2346

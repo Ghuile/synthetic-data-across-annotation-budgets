@@ -1,0 +1,36 @@
+key,study,source,train,test,model,regime,metric,unit,scope,budget,real,assisted,real_id,assisted_id,change,C
+L-NWPU-N-0,Liu,2006.05015v1 Table I,NWPU,NWPU,Faster R-CNN,Syn-to-real N then fine-tune,mAP,source percent,transductive,10,54.10,62.09,L-NWPU-N-0-10-real,L-NWPU-N-0-10-mixed,7.99,gain
+L-NWPU-N-0,Liu,2006.05015v1 Table I,NWPU,NWPU,Faster R-CNN,Syn-to-real N then fine-tune,mAP,source percent,transductive,20,56.09,64.31,L-NWPU-N-0-20-real,L-NWPU-N-0-20-mixed,8.22,gain
+L-NWPU-N-0,Liu,2006.05015v1 Table I,NWPU,NWPU,Faster R-CNN,Syn-to-real N then fine-tune,mAP,source percent,transductive,50,64.10,68.46,L-NWPU-N-0-50-real,L-NWPU-N-0-50-mixed,4.36,gain
+C-M-M-mIoU-Orig,CropCraft,2511.02417v3 Table 6,Montoldre,Montoldre,UPerNet/ConvNeXt-B,Orig,mIoU,real images,single_domain,20,80.41,80.89,C-M-M-mIoU-Orig-20-real,C-M-M-mIoU-Orig-20-mixed,0.48,gain
+C-M-M-mIoU-Orig,CropCraft,2511.02417v3 Table 6,Montoldre,Montoldre,UPerNet/ConvNeXt-B,Orig,mIoU,real images,single_domain,650,81.56,82.08,C-M-M-mIoU-Orig-650-real,C-M-M-mIoU-Orig-650-mixed,0.52,gain
+C-M-M-mIoU-Cal,CropCraft,2511.02417v3 Table 6,Montoldre,Montoldre,UPerNet/ConvNeXt-B,Cal,mIoU,real images,single_domain,20,80.22,80.85,C-M-M-mIoU-Cal-20-real,C-M-M-mIoU-Cal-20-mixed,0.63,gain
+C-M-M-mIoU-Cal,CropCraft,2511.02417v3 Table 6,Montoldre,Montoldre,UPerNet/ConvNeXt-B,Cal,mIoU,real images,single_domain,650,81.44,81.74,C-M-M-mIoU-Cal-650-real,C-M-M-mIoU-Cal-650-mixed,0.30,gain
+C-M-M-CropIoU-Cal,CropCraft,2511.02417v3 Table 4,Montoldre,Montoldre,UPerNet/ConvNeXt-B,Cal,CropIoU,real images,single_domain,20,82.2,84.1,C-M-M-CropIoU-Cal-20-real,C-M-M-CropIoU-Cal-20-mixed,1.9,gain
+C-M-M-CropIoU-Cal,CropCraft,2511.02417v3 Table 4,Montoldre,Montoldre,UPerNet/ConvNeXt-B,Cal,CropIoU,real images,single_domain,650,86.1,86.0,C-M-M-CropIoU-Cal-650-real,C-M-M-CropIoU-Cal-650-mixed,-0.1,decline
+C-M-M-WeedIoU-Cal,CropCraft,2511.02417v3 Table 4,Montoldre,Montoldre,UPerNet/ConvNeXt-B,Cal,WeedIoU,real images,single_domain,20,62.7,62.4,C-M-M-WeedIoU-Cal-20-real,C-M-M-WeedIoU-Cal-20-mixed,-0.3,decline
+C-M-M-WeedIoU-Cal,CropCraft,2511.02417v3 Table 4,Montoldre,Montoldre,UPerNet/ConvNeXt-B,Cal,WeedIoU,real images,single_domain,650,62.4,63.3,C-M-M-WeedIoU-Cal-650-real,C-M-M-WeedIoU-Cal-650-mixed,0.9,gain
+C-M-S-mIoU-Orig,CropCraft,2511.02417v3 Table 6,Montoldre,Steininger,UPerNet/ConvNeXt-B,Orig,mIoU,real images,single_domain,20,66.65,71.21,C-M-S-mIoU-Orig-20-real,C-M-S-mIoU-Orig-20-mixed,4.56,gain
+C-M-S-mIoU-Orig,CropCraft,2511.02417v3 Table 6,Montoldre,Steininger,UPerNet/ConvNeXt-B,Orig,mIoU,real images,single_domain,650,68.60,75.81,C-M-S-mIoU-Orig-650-real,C-M-S-mIoU-Orig-650-mixed,7.21,gain
+C-M-S-mIoU-Cal,CropCraft,2511.02417v3 Table 6,Montoldre,Steininger,UPerNet/ConvNeXt-B,Cal,mIoU,real images,single_domain,20,66.23,71.31,C-M-S-mIoU-Cal-20-real,C-M-S-mIoU-Cal-20-mixed,5.08,gain
+C-M-S-mIoU-Cal,CropCraft,2511.02417v3 Table 6,Montoldre,Steininger,UPerNet/ConvNeXt-B,Cal,mIoU,real images,single_domain,650,68.00,75.52,C-M-S-mIoU-Cal-650-real,C-M-S-mIoU-Cal-650-mixed,7.52,gain
+C-M-S-CropIoU-Cal,CropCraft,2511.02417v3 Table 4,Montoldre,Steininger,UPerNet/ConvNeXt-B,Cal,CropIoU,real images,single_domain,20,60.7,67.8,C-M-S-CropIoU-Cal-20-real,C-M-S-CropIoU-Cal-20-mixed,7.1,gain
+C-M-S-CropIoU-Cal,CropCraft,2511.02417v3 Table 4,Montoldre,Steininger,UPerNet/ConvNeXt-B,Cal,CropIoU,real images,single_domain,650,65.8,73.6,C-M-S-CropIoU-Cal-650-real,C-M-S-CropIoU-Cal-650-mixed,7.8,gain
+C-M-S-WeedIoU-Cal,CropCraft,2511.02417v3 Table 4,Montoldre,Steininger,UPerNet/ConvNeXt-B,Cal,WeedIoU,real images,single_domain,20,38.8,46.8,C-M-S-WeedIoU-Cal-20-real,C-M-S-WeedIoU-Cal-20-mixed,8.0,gain
+C-M-S-WeedIoU-Cal,CropCraft,2511.02417v3 Table 4,Montoldre,Steininger,UPerNet/ConvNeXt-B,Cal,WeedIoU,real images,single_domain,650,38.8,53.5,C-M-S-WeedIoU-Cal-650-real,C-M-S-WeedIoU-Cal-650-mixed,14.7,gain
+C-S-M-mIoU-Orig,CropCraft,2511.02417v3 Table 6,Steininger,Montoldre,UPerNet/ConvNeXt-B,Orig,mIoU,real images,single_domain,20,64.39,62.94,C-S-M-mIoU-Orig-20-real,C-S-M-mIoU-Orig-20-mixed,-1.45,decline
+C-S-M-mIoU-Orig,CropCraft,2511.02417v3 Table 6,Steininger,Montoldre,UPerNet/ConvNeXt-B,Orig,mIoU,real images,single_domain,1285,64.27,64.92,C-S-M-mIoU-Orig-1285-real,C-S-M-mIoU-Orig-1285-mixed,0.65,gain
+C-S-M-mIoU-Cal,CropCraft,2511.02417v3 Table 6,Steininger,Montoldre,UPerNet/ConvNeXt-B,Cal,mIoU,real images,single_domain,20,62.01,60.96,C-S-M-mIoU-Cal-20-real,C-S-M-mIoU-Cal-20-mixed,-1.05,decline
+C-S-M-mIoU-Cal,CropCraft,2511.02417v3 Table 6,Steininger,Montoldre,UPerNet/ConvNeXt-B,Cal,mIoU,real images,single_domain,1285,64.16,71.08,C-S-M-mIoU-Cal-1285-real,C-S-M-mIoU-Cal-1285-mixed,6.92,gain
+C-S-M-CropIoU-Cal,CropCraft,2511.02417v3 Table 4,Steininger,Montoldre,UPerNet/ConvNeXt-B,Cal,CropIoU,real images,single_domain,20,73.3,76.0,C-S-M-CropIoU-Cal-20-real,C-S-M-CropIoU-Cal-20-mixed,2.7,gain
+C-S-M-CropIoU-Cal,CropCraft,2511.02417v3 Table 4,Steininger,Montoldre,UPerNet/ConvNeXt-B,Cal,CropIoU,real images,single_domain,1285,79.1,82.3,C-S-M-CropIoU-Cal-1285-real,C-S-M-CropIoU-Cal-1285-mixed,3.2,gain
+C-S-M-WeedIoU-Cal,CropCraft,2511.02417v3 Table 4,Steininger,Montoldre,UPerNet/ConvNeXt-B,Cal,WeedIoU,real images,single_domain,20,21.3,23.6,C-S-M-WeedIoU-Cal-20-real,C-S-M-WeedIoU-Cal-20-mixed,2.3,gain
+C-S-M-WeedIoU-Cal,CropCraft,2511.02417v3 Table 4,Steininger,Montoldre,UPerNet/ConvNeXt-B,Cal,WeedIoU,real images,single_domain,1285,27.2,39.5,C-S-M-WeedIoU-Cal-1285-real,C-S-M-WeedIoU-Cal-1285-mixed,12.3,gain
+C-S-S-mIoU-Orig,CropCraft,2511.02417v3 Table 6,Steininger,Steininger,UPerNet/ConvNeXt-B,Orig,mIoU,real images,single_domain,20,73.42,77.00,C-S-S-mIoU-Orig-20-real,C-S-S-mIoU-Orig-20-mixed,3.58,gain
+C-S-S-mIoU-Orig,CropCraft,2511.02417v3 Table 6,Steininger,Steininger,UPerNet/ConvNeXt-B,Orig,mIoU,real images,single_domain,1285,84.46,66.90,C-S-S-mIoU-Orig-1285-real,C-S-S-mIoU-Orig-1285-mixed,-17.56,decline
+C-S-S-mIoU-Cal,CropCraft,2511.02417v3 Table 6,Steininger,Steininger,UPerNet/ConvNeXt-B,Cal,mIoU,real images,single_domain,20,74.60,76.82,C-S-S-mIoU-Cal-20-real,C-S-S-mIoU-Cal-20-mixed,2.22,gain
+C-S-S-mIoU-Cal,CropCraft,2511.02417v3 Table 6,Steininger,Steininger,UPerNet/ConvNeXt-B,Cal,mIoU,real images,single_domain,1285,83.89,83.93,C-S-S-mIoU-Cal-1285-real,C-S-S-mIoU-Cal-1285-mixed,0.04,gain
+C-S-S-CropIoU-Cal,CropCraft,2511.02417v3 Table 4,Steininger,Steininger,UPerNet/ConvNeXt-B,Cal,CropIoU,real images,single_domain,20,74.6,77.0,C-S-S-CropIoU-Cal-20-real,C-S-S-CropIoU-Cal-20-mixed,2.4,gain
+C-S-S-CropIoU-Cal,CropCraft,2511.02417v3 Table 4,Steininger,Steininger,UPerNet/ConvNeXt-B,Cal,CropIoU,real images,single_domain,1285,87.2,87.4,C-S-S-CropIoU-Cal-1285-real,C-S-S-CropIoU-Cal-1285-mixed,0.2,gain
+C-S-S-WeedIoU-Cal,CropCraft,2511.02417v3 Table 4,Steininger,Steininger,UPerNet/ConvNeXt-B,Cal,WeedIoU,real images,single_domain,20,49.7,53.9,C-S-S-WeedIoU-Cal-20-real,C-S-S-WeedIoU-Cal-20-mixed,4.2,gain
+C-S-S-WeedIoU-Cal,CropCraft,2511.02417v3 Table 4,Steininger,Steininger,UPerNet/ConvNeXt-B,Cal,WeedIoU,real images,single_domain,1285,65.0,64.9,C-S-S-WeedIoU-Cal-1285-real,C-S-S-WeedIoU-Cal-1285-mixed,-0.1,decline

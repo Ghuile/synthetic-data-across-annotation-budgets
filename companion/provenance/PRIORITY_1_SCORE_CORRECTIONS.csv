@@ -1,0 +1,9 @@
+arm_id,comparison_id,role,real_budget,prepared_score,verified_score,source_url,source_locator
+arm-db6a096d24da7dfc,nowruzi2019-bdd-synscapes-person-prec,control,2.5,0.228,0.158,https://arxiv.org/pdf/1907.07061v1#page=5,"Table 3, BDD real-only 2.5%, person precision"
+arm-b6165696e5d5e93f,nowruzi2019-bdd-synscapes-person-prec,assisted,2.5,0.189,0.318,https://arxiv.org/pdf/1907.07061v1#page=6,"Table 4(C), 7D plus BDD, person precision"
+arm-9f1b9806d76215b9,nowruzi2019-bdd-synscapes-person-prec,assisted,5,0.265,0.330,https://arxiv.org/pdf/1907.07061v1#page=6,"Table 4(B), 7D plus BDD, person precision"
+arm-eee9c499304d12b6,nowruzi2019-bdd-synscapes-person-prec,assisted,10,0.28,0.299,https://arxiv.org/pdf/1907.07061v1#page=6,"Table 4(A), 7D plus BDD, person precision"
+arm-1f06422822dbc7c7,nowruzi2019-bdd-p4b-car-prec,control,2.5,0.376,0.515,https://arxiv.org/pdf/1907.07061v1#page=5,"Table 3, BDD real-only 2.5%, car precision"
+arm-7d4ccf67b3bc90ca,nowruzi2019-bdd-p4b-car-prec,assisted,2.5,0.573,0.533,https://arxiv.org/pdf/1907.07061v1#page=6,"Table 4(C), P4B plus BDD, car precision"
+arm-96a025459f3e20ca,nowruzi2019-bdd-p4b-car-prec,assisted,5,0.607,0.566,https://arxiv.org/pdf/1907.07061v1#page=6,"Table 4(B), P4B plus BDD, car precision"
+arm-033f47603302de65,nowruzi2019-bdd-p4b-car-prec,assisted,10,0.615,0.612,https://arxiv.org/pdf/1907.07061v1#page=6,"Table 4(A), P4B plus BDD, car precision"

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="290" viewBox="0 0 1000 290" role="img" aria-labelledby="title desc" font-family="Arial,Helvetica,sans-serif"><title id="title">How many series reached the target earlier?</title><desc id="desc">In 112 series with gains at every tested budget, 43 hit the original target earlier, 16 did so using only the two endpoint budgets, and 58 did so when the full grid was kept and the target relaxed by one point per 100.</desc>
+<rect width="1000" height="290" rx="18" fill="#f6f5ef"/>
+<text x="38" y="50" font-size="32" font-weight="700" text-anchor="start" fill="#102f40" >Earlier passes among 112 improving series</text>
+<text x="38" y="104" font-size="24" font-weight="500" text-anchor="start" fill="#102f40" >All tested budgets</text>
+<rect x="375" y="82" width="504" height="24" fill="#dbe3e0" rx="4"/>
+<rect x="375" y="82" width="193.5" height="24" fill="#007167" rx="4"/>
+<text x="951" y="105" font-size="30" font-weight="700" text-anchor="end" fill="#102f40" >43</text>
+<text x="38" y="162" font-size="24" font-weight="500" text-anchor="start" fill="#102f40" >Only the two endpoints</text>
+<rect x="375" y="140" width="504" height="24" fill="#dbe3e0" rx="4"/>
+<rect x="375" y="140" width="72.0" height="24" fill="#33586c" rx="4"/>
+<text x="951" y="163" font-size="30" font-weight="700" text-anchor="end" fill="#102f40" >16</text>
+<text x="38" y="220" font-size="24" font-weight="500" text-anchor="start" fill="#102f40" >All budgets, easier target</text>
+<rect x="375" y="198" width="504" height="24" fill="#dbe3e0" rx="4"/>
+<rect x="375" y="198" width="261.0" height="24" fill="#b75234" rx="4"/>
+<text x="951" y="221" font-size="30" font-weight="700" text-anchor="end" fill="#102f40" >58</text>
+<text x="38" y="264" font-size="21" font-weight="400" text-anchor="start" fill="#405d68" >Each track spans all 112 series. The easier target is one point lower per 100.</text>
+</svg>

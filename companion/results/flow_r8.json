@@ -1,0 +1,65 @@
+{
+  "bridge": {
+    "initial": 1260,
+    "initial_ids": 1058,
+    "new_C": 51,
+    "new_candidates": 3,
+    "new_comparable_C": 27,
+    "new_contributors": 5,
+    "new_reports": 8,
+    "prior_candidates": 1074,
+    "reopened": 9,
+    "repeats": 202,
+    "retro": 15,
+    "retro_added": 13,
+    "sought": 514,
+    "update_added": 3,
+    "update_hits": 4
+  },
+  "detection_update": {
+    "added": 1,
+    "captured": 2,
+    "linked": 1,
+    "reclassified": 1
+  },
+  "families": 298,
+  "final_publication_cutoff": "2026-12-09",
+  "full_text_assessed": 509,
+  "full_text_primary_exclusion_crosswalk": {
+    "no common held-out real outcome": 11,
+    "no eligible comparator": 41,
+    "no eligible synthetic training intervention": 56,
+    "no primary experimental report": 5,
+    "task, modality or endpoint out of scope": 91
+  },
+  "human_independent_double_screening_recorded": false,
+  "original_candidates": 1071,
+  "original_date": "2026-12-09",
+  "original_discovery_records": 1260,
+  "original_screening": {
+    "duplicate_version": 106,
+    "full_text_excluded": 199,
+    "included": 297,
+    "report_not_retrieved": 6,
+    "title_abstract_excluded": 463
+  },
+  "preparation": {
+    "already_extracted": 40,
+    "descriptive_only": 22,
+    "duplicate_version": 5,
+    "extracted": 238
+  },
+  "reports": 300,
+  "screen_date": "2026-12-27",
+  "unlinked_exact_title_retrievals": 15,
+  "update_date": "2026-12-12",
+  "updated_candidates": 1077,
+  "updated_discovery_records": 1264,
+  "updated_screening": {
+    "duplicate_version": 106,
+    "full_text_excluded": 204,
+    "included": 305,
+    "report_not_retrieved": 5,
+    "title_abstract_excluded": 457
+  }
+}

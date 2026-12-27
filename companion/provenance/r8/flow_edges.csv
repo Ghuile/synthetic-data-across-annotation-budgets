@@ -1,0 +1,1290 @@
+stage,source_id,query_id,route,source_date,selection_report_id,discovery_return,adds_id,effect,record_type
+original,REC-6fe72bae95ce1ac42511,R-CVF-DET1,ranked main search,2026-12-09,RPT-c3d7a007fade366e7e1b,1,1,first ID in ledger order,original record
+original,REC-345d4d3f9394e9e419ad,R-CVF-DET1,ranked main search,2026-12-09,RPT-fb7c8b4310220a6e7480,1,1,first ID in ledger order,original record
+original,REC-284fc29853fc1e50278d,R-CVF-DET1,ranked main search,2026-12-09,RPT-b5779aee1355e8119387,1,1,first ID in ledger order,original record
+original,REC-2f83bdacca1694725986,R-CVF-DET1,ranked main search,2026-12-09,RPT-66257fc7e933f22bd951,1,1,first ID in ledger order,original record
+original,REC-b27f45dbb51e2b9e8a1f,R-CVF-DET1,ranked main search,2026-12-09,RPT-66257fc7e933f22bd951,1,0,additional link,original record
+original,REC-b3006655e14986a89f0e,R-CVF-DET1,ranked main search,2026-12-09,RPT-6ffce6e94d7d2380f4be,1,1,first ID in ledger order,original record
+original,REC-baaf9ed789ba85737af6,R-CVF-DET1,ranked main search,2026-12-09,RPT-db41d55c8d37fbf17110,1,1,first ID in ledger order,original record
+original,REC-c146c63964634934e2a4,R-CVF-DET1,ranked main search,2026-12-09,RPT-4e0dc35b4ad5daefa5ed,1,1,first ID in ledger order,original record
+original,REC-713220527bc5ba8dad4a,R-CVF-DET1,ranked main search,2026-12-09,RPT-66257fc7e933f22bd951,1,0,additional link,original record
+original,REC-2c77704537c21a0ec583,R-FULL-DET1,ranked main search,2026-12-09,RPT-9def61e1796804dcfa6e,1,1,first ID in ledger order,original record
+original,REC-efb5958bbf48f1ed30d7,R-FULL-DET1,ranked main search,2026-12-09,RPT-1f3b29ca42aa0e025da0,1,1,first ID in ledger order,original record
+original,REC-cec33c682c5eb217a19b,R-FULL-DET1,ranked main search,2026-12-09,RPT-966312e7e676c5f93c9d,1,1,first ID in ledger order,original record
+original,REC-4ac2a5b4ad9de3a7cf31,R-FULL-DET1,ranked main search,2026-12-09,RPT-694f9e219b0caa1ea05b,1,1,first ID in ledger order,original record
+original,REC-4001bbf7c8ec38e754c1,R-FULL-DET1,ranked main search,2026-12-09,RPT-3fddc52cdec149b01288,1,1,first ID in ledger order,original record
+original,REC-cee2f478692297851092,R-FULL-DET1,ranked main search,2026-12-09,RPT-e593c0152e1eb3512a44,1,1,first ID in ledger order,original record
+original,REC-14e362ce7854acd0fceb,R-FULL-DET1,ranked main search,2026-12-09,RPT-694f9e219b0caa1ea05b,1,0,additional link,original record
+original,REC-3ace5699365eab515614,R-FULL-DET1,ranked main search,2026-12-09,RPT-39bc69ea5577a8177582,1,1,first ID in ledger order,original record
+original,REC-bc9a7c686fd077bbef04,R-FULL-DET1,ranked main search,2026-12-09,RPT-52e9723855754a4f2887,1,1,first ID in ledger order,original record
+original,REC-3261392a7a02b4397085,R-FULL-DET1,ranked main search,2026-12-09,RPT-70825f1a0183b35f98dc,1,1,first ID in ledger order,original record
+original,REC-41f4a88a5aa84ab60757,R-FULL-DET1,ranked main search,2026-12-09,RPT-1f3b29ca42aa0e025da0,1,0,additional link,original record
+original,REC-271eb9fa5f3a20ef5669,R-FULL-DET1,ranked main search,2026-12-09,RPT-0907382c68acbee69a28,1,1,first ID in ledger order,original record
+original,REC-a47fba39b6514e22586e,R-FULL-DET1,ranked main search,2026-12-09,RPT-8324fb5437e3aa94aff2,1,1,first ID in ledger order,original record
+original,REC-b86c8bc59a4c8afaa018,R-FULL-DET1,ranked main search,2026-12-09,RPT-889bceefb3805ead512f,1,1,first ID in ledger order,original record
+original,REC-40b90d703349a8dd0940,R-FULL-DET1,ranked main search,2026-12-09,RPT-9201668d2c57a63f2a5f,1,1,first ID in ledger order,original record
+original,REC-9425f1b17fbbfe5a5e25,R-FULL-DET2,ranked main search,2026-12-09,RPT-f2dd6d6e1be16a5316de,1,1,first ID in ledger order,original record
+original,REC-6aff115bfa6503756631,R-FULL-DET2,ranked main search,2026-12-09,RPT-90493012624ff0a0bdd6,1,1,first ID in ledger order,original record
+original,REC-6ed4c25480a0bce0f973,R-FULL-DET2,ranked main search,2026-12-09,RPT-1d27542bfffa8df7060f,1,1,first ID in ledger order,original record
+original,REC-c81e5af05ce8319a61f1,R-FULL-DET2,ranked main search,2026-12-09,RPT-0ed35f78b652df6e8b30,1,1,first ID in ledger order,original record
+original,REC-e991dddd980cc1f9365f,R-FULL-DET2,ranked main search,2026-12-09,RPT-bb659c62d5939d9c8766,1,1,first ID in ledger order,original record
+original,REC-43f7d458d838b9eac22f,R-FULL-DET2,ranked main search,2026-12-09,RPT-3b6f8403437afd50cc17,1,1,first ID in ledger order,original record
+original,REC-89299351f939578e2e34,R-FULL-DET2,ranked main search,2026-12-09,RPT-b3afc910c82db3b3596b,1,1,first ID in ledger order,original record
+original,REC-94d979b61a7a2f37fbe9,R-FULL-DET2,ranked main search,2026-12-09,RPT-6226c1fda96ff1a2cdbd,1,1,first ID in ledger order,original record
+original,REC-995c9aa2ad7b9c2dc9ff,R-FULL-DET2,ranked main search,2026-12-09,RPT-9a45232a65d14ea2e540,1,1,first ID in ledger order,original record
+original,REC-2a3e092b9d7040feb1b5,R-FULL-DET2,ranked main search,2026-12-09,RPT-06b4496693c4e18afd9d,1,1,first ID in ledger order,original record
+original,REC-b0a72604e29189fb193a,R-FULL-DET2,ranked main search,2026-12-09,RPT-a00533cba66a5085db64,1,1,first ID in ledger order,original record
+original,REC-378b3f63d57a2011bacc,R-FULL-DET2,ranked main search,2026-12-09,RPT-7c0d29a9f477017da9bc,1,1,first ID in ledger order,original record
+original,REC-dbd2bd1bb157ce48b631,R-FULL-DET2,ranked main search,2026-12-09,RPT-d8f6d0c4de6e48406cdf,1,1,first ID in ledger order,original record
+original,REC-119a25f2a9d0f0042454,R-FULL-DET2,ranked main search,2026-12-09,RPT-9a45232a65d14ea2e540,1,0,additional link,original record
+original,REC-2cf401dbe3a3f266dbe2,R-FULL-DET2,ranked main search,2026-12-09,RPT-66649c5b9e55a0313971,1,1,first ID in ledger order,original record
+original,REC-84490cbc330b9ec33f09,R-FULL-SEG1,ranked main search,2026-12-09,RPT-e593c0152e1eb3512a44,1,0,additional link,original record
+original,REC-1746271828f279917500,R-FULL-SEG1,ranked main search,2026-12-09,RPT-08ed126e8dd2ea31513c,1,1,first ID in ledger order,original record
+original,REC-2e4f9003b3aaff01c996,R-FULL-SEG1,ranked main search,2026-12-09,RPT-067b3460691e6710aa27,1,1,first ID in ledger order,original record
+original,REC-324803f6ee456ecdd4a9,R-FULL-SEG1,ranked main search,2026-12-09,RPT-e593c0152e1eb3512a44,1,0,additional link,original record
+original,REC-f12cfcdf986c7df945ca,R-FULL-SEG1,ranked main search,2026-12-09,RPT-3470a34b27f5b856bcbf,1,1,first ID in ledger order,original record
+original,REC-f4f82f262b826281731b,R-FULL-SEG1,ranked main search,2026-12-09,RPT-90ccb6cb7c7ec5ab6796,1,1,first ID in ledger order,original record
+original,REC-18de4eacf01a4b13cd10,R-FULL-SEG1,ranked main search,2026-12-09,RPT-178f190f9733723827da,1,1,first ID in ledger order,original record
+original,REC-3c887c1f950c88311658,R-FULL-SEG1,ranked main search,2026-12-09,RPT-6014913aa8dfef47530c,1,1,first ID in ledger order,original record
+original,REC-64145924ef0e1de1ab46,R-FULL-SEG1,ranked main search,2026-12-09,RPT-76a8d5bc20773a653402,1,1,first ID in ledger order,original record
+original,REC-114da495538aa534d67b,R-FULL-SEG1,ranked main search,2026-12-09,RPT-9450978f4134611e6eac,1,1,first ID in ledger order,original record
+original,REC-e212b6e3bf7aa47cbdba,R-FULL-SEG1,ranked main search,2026-12-09,RPT-b264214150b1a8a9a660,1,1,first ID in ledger order,original record
+original,REC-3ce6ced5a1fc8ed4a1ef,R-FULL-SEG1,ranked main search,2026-12-09,RPT-fc819fe36b21ddab97e0,1,1,first ID in ledger order,original record
+original,REC-6af4e17456d9714b7f51,R-FULL-SEG1,ranked main search,2026-12-09,RPT-78b2d7ad0427b25bd421,1,1,first ID in ledger order,original record
+original,REC-7c724e9e6b55bfc1a7ca,R-FULL-SEG1,ranked main search,2026-12-09,RPT-f2dd6d6e1be16a5316de,1,0,additional link,original record
+original,REC-4f6aa13ceb6d6d5dd662,R-FULL-SEG1,ranked main search,2026-12-09,RPT-0f2d478f70fba1de38dc,1,1,first ID in ledger order,original record
+original,REC-556b583d2fd37f62a470,R-FULL-SEG2,ranked main search,2026-12-09,RPT-d6489fd4af9f38ecc853,1,1,first ID in ledger order,original record
+original,REC-92a95f633032791ef89b,R-FULL-SEG2,ranked main search,2026-12-09,RPT-c43768bdd5d8fd04bcd4,1,1,first ID in ledger order,original record
+original,REC-36a262fd8b92bb7a6f20,R-FULL-SEG2,ranked main search,2026-12-09,RPT-329d51706d45d7553d5a,1,1,first ID in ledger order,original record
+original,REC-4755b88757540e094b3e,R-FULL-SEG2,ranked main search,2026-12-09,RPT-d6489fd4af9f38ecc853,1,0,additional link,original record
+original,REC-911e0d7007d5e99ba4b8,R-FULL-SEG2,ranked main search,2026-12-09,RPT-6b8713682bb6aacfd530,1,1,first ID in ledger order,original record
+original,REC-161988ebd2e04f756c8d,R-FULL-SEG2,ranked main search,2026-12-09,RPT-e391c321bf1c65d821b1,1,1,first ID in ledger order,original record
+original,REC-730001ac5dfad662fe02,R-FULL-SEG2,ranked main search,2026-12-09,RPT-d06e11dd9213632ad48f,1,1,first ID in ledger order,original record
+original,REC-65b4919784b1e213245f,R-FULL-SEG2,ranked main search,2026-12-09,RPT-329d51706d45d7553d5a,1,0,additional link,original record
+original,REC-922d882df0718315a317,R-FULL-SEG2,ranked main search,2026-12-09,RPT-62f5d2014bbd1e3ebc7d,1,1,first ID in ledger order,original record
+original,REC-ac4821bb3f037ebc41ba,R-FULL-SEG2,ranked main search,2026-12-09,RPT-811fabe4657345061d40,1,1,first ID in ledger order,original record
+original,REC-2e069c01c983486f9e44,R-FULL-SEG2,ranked main search,2026-12-09,RPT-768afb0eb214cbb675af,1,1,first ID in ledger order,original record
+original,REC-901852dc19eff2937835,R-FULL-SEG2,ranked main search,2026-12-09,RPT-cf424d8cd4aeb0b1fbed,1,1,first ID in ledger order,original record
+original,REC-352104f7e4a8c5168d3e,R-FULL-SEG2,ranked main search,2026-12-09,RPT-b1eede0b72e7a3f16a93,1,1,first ID in ledger order,original record
+original,REC-77263efd58c7b0e2e153,R-FULL-SEG2,ranked main search,2026-12-09,RPT-b86c39cf8b0573d0d336,1,1,first ID in ledger order,original record
+original,REC-48498d2086fc40fa1f60,R-FULL-SEG2,ranked main search,2026-12-09,RPT-d6489fd4af9f38ecc853,1,0,additional link,original record
+original,REC-cc7f5eeff54a243735e6,CT-B-RI,citation backward,2026-12-09,RPT-1f357cd95f9aed2c9b9c,1,1,first ID in ledger order,original record
+original,REC-f3d4ff57ae34e361f2e2,CT-B-RI,citation backward,2026-12-09,RPT-fb8c224d81c73938068e,1,1,first ID in ledger order,original record
+original,REC-4d91438d388079ee22fa,CT-B-RI,citation backward,2026-12-09,RPT-b5142a65afad4504cc8b,1,1,first ID in ledger order,original record
+original,REC-75a1ede7acc3996af988,CT-B-RI,citation backward,2026-12-09,RPT-89625287ef6441f87ed9,1,1,first ID in ledger order,original record
+original,REC-c9d8782c8215c5147883,CT-B-RI,citation backward,2026-12-09,RPT-aece8592a61807b9ad2d,1,1,first ID in ledger order,original record
+original,REC-d5c941128a7ea0522333,CT-B-RI,citation backward,2026-12-09,RPT-d22e06f1a37d78a6469a,1,1,first ID in ledger order,original record
+original,REC-897d6e630fd09ea55f58,CT-B-RI,citation backward,2026-12-09,RPT-63aff4731cced76429cd,1,1,first ID in ledger order,original record
+original,REC-eaba6f69d9baa81b5efa,CT-B-RI,citation backward,2026-12-09,RPT-42f811e32ccb96985172,1,1,first ID in ledger order,original record
+original,REC-81728ca79cdac29ee91c,CT-B-RI,citation backward,2026-12-09,RPT-c43c6ea467bc838ab816,1,1,first ID in ledger order,original record
+original,REC-e47f9b7b485919b63ed6,CT-B-RI,citation backward,2026-12-09,RPT-f2171b95a034ef77c08b,1,1,first ID in ledger order,original record
+original,REC-cb5177508366823d0155,CT-B-RI,citation backward,2026-12-09,RPT-59d254d978d637edac1b,1,1,first ID in ledger order,original record
+original,REC-36e7c9dfea9e26cce1c0,CT-B-RI,citation backward,2026-12-09,RPT-b64340c697992a0b4c2f,1,1,first ID in ledger order,original record
+original,REC-5059b595b2e08a514743,CT-B-RI,citation backward,2026-12-09,RPT-e37aa05ef2f2893e4213,1,1,first ID in ledger order,original record
+original,REC-ddfa22633ec392fc5f14,CT-B-RI,citation backward,2026-12-09,RPT-89954faf6aaecc781338,1,1,first ID in ledger order,original record
+original,REC-29540fb70662746b3321,CT-B-RI,citation backward,2026-12-09,RPT-c9c86730f6db7c23f529,1,1,first ID in ledger order,original record
+original,REC-efc6721fa8d8c0b42fd3,CT-B-RI,citation backward,2026-12-09,RPT-e780a5a52ee8d106b0a4,1,1,first ID in ledger order,original record
+original,REC-fd428e7c78e23cb6371c,CT-B-RI,citation backward,2026-12-09,RPT-35c4d16ff37cb6be987d,1,1,first ID in ledger order,original record
+original,REC-f4795a585e16dc297baa,CT-B-RI,citation backward,2026-12-09,RPT-30db0a40d4c67c2c0634,1,1,first ID in ledger order,original record
+original,REC-56617282fd2f0e1a1cb9,CT-B-RI,citation backward,2026-12-09,RPT-0425268482680c89276a,1,1,first ID in ledger order,original record
+original,REC-dba1c8fac3b2ad652675,CT-B-RI,citation backward,2026-12-09,RPT-7330f0da4c870a63b016,1,1,first ID in ledger order,original record
+original,REC-1cf78d3ffb7d2fde7ce9,CT-B-RI,citation backward,2026-12-09,RPT-869f573fce8515761427,1,1,first ID in ledger order,original record
+original,REC-74d2f7aa5c64cc14c0bd,CT-B-RI,citation backward,2026-12-09,RPT-a48415bcc1267931e677,1,1,first ID in ledger order,original record
+original,REC-42668e38239e713594b4,CT-B-RI,citation backward,2026-12-09,RPT-fcb0f06c1c6bed8fda92,1,1,first ID in ledger order,original record
+original,REC-87efadb75f2c83c15f94,CT-B-RI,citation backward,2026-12-09,RPT-36717a4981ea2b3936b3,1,1,first ID in ledger order,original record
+original,REC-291c18c450bd167d2802,CT-B-RI,citation backward,2026-12-09,RPT-b6f1fdb79bd08a07a2ef,1,1,first ID in ledger order,original record
+original,REC-e80756a455eec9f7d717,CT-B-RI,citation backward,2026-12-09,RPT-e1a6b300df2686b0ba86,1,1,first ID in ledger order,original record
+original,REC-7513d51db68c3be19607,CT-B-RI,citation backward,2026-12-09,RPT-8a1b598f745e1043fdef,1,1,first ID in ledger order,original record
+original,REC-39318e50cf04b25f1955,CT-B-RI,citation backward,2026-12-09,RPT-8c377e5c91d94af1b4d3,1,1,first ID in ledger order,original record
+original,REC-6fd3820f0c9183660f8e,CT-B-RI,citation backward,2026-12-09,RPT-898e7728f190260e8ae8,1,1,first ID in ledger order,original record
+original,REC-2e57108cbfbc37999421,CT-B-RI,citation backward,2026-12-09,RPT-0eeb59be6721927bff9e,1,1,first ID in ledger order,original record
+original,REC-8cd59182228ea2ad2e93,CT-B-RI,citation backward,2026-12-09,RPT-30b94ad149e04c2b56af,1,1,first ID in ledger order,original record
+original,REC-888271ec464d9a9f13b0,CT-B-RI,citation backward,2026-12-09,RPT-33cb77f8563c537871bb,1,1,first ID in ledger order,original record
+original,REC-3d60243276d7d5470682,CT-B-RI,citation backward,2026-12-09,RPT-db9ba2ee0812c02280ac,1,1,first ID in ledger order,original record
+original,REC-1733cb0450515c7ef314,CT-B-RI,citation backward,2026-12-09,RPT-580c3adb61ff88397d3a,1,1,first ID in ledger order,original record
+original,REC-5efd702232405112dc23,CT-B-RI,citation backward,2026-12-09,RPT-dd4293bf8bb1ff9b5ca9,1,1,first ID in ledger order,original record
+original,REC-0222eb53853936b53f40,CT-B-RI,citation backward,2026-12-09,RPT-2de5bef1fc0eb4d245fb,1,1,first ID in ledger order,original record
+original,REC-966bafbc86a18d042874,CT-B-RI,citation backward,2026-12-09,RPT-00d3afbb25552200b6d7,1,1,first ID in ledger order,original record
+original,REC-dc2d2ee96a987470857c,CT-B-RI,citation backward,2026-12-09,RPT-afa575fb703db5d38f2f,1,1,first ID in ledger order,original record
+original,REC-644eb57783b457fe112d,CT-B-RI,citation backward,2026-12-09,RPT-aa0a8142a6247cc12e65,1,1,first ID in ledger order,original record
+original,REC-6dadbff12ed77b411d9b,CT-B-RI,citation backward,2026-12-09,RPT-d8049efcf9cae52bd479,1,1,first ID in ledger order,original record
+original,REC-565d32bf67b5119e4389,CT-B-RI,citation backward,2026-12-09,RPT-0b5a9468fdb3c0cb4e88,1,1,first ID in ledger order,original record
+original,REC-b20a72d4463e2a49bda5,CT-B-RI,citation backward,2026-12-09,RPT-178c475174e1ddc213a4,1,1,first ID in ledger order,original record
+original,REC-86789ae9a3351cd2d043,CT-B-RI,citation backward,2026-12-09,RPT-d2b194f1372a32857cb7,1,1,first ID in ledger order,original record
+original,REC-ff34e410721b1c4c4557,CT-B-RI,citation backward,2026-12-09,RPT-ed55100f03f42d3d57cf,1,1,first ID in ledger order,original record
+original,REC-928d0c0ef47939ba649e,CT-B-RI,citation backward,2026-12-09,RPT-728a4a525c22aecfa414,1,1,first ID in ledger order,original record
+original,REC-2ca5a046568136192b72,CT-B-RI,citation backward,2026-12-09,RPT-3b0fe3fee4f6f709bf34,1,1,first ID in ledger order,original record
+original,REC-eb664447691be9ba8b73,CT-B-RI,citation backward,2026-12-09,RPT-7cec8c908f1ed7510b44,1,1,first ID in ledger order,original record
+original,REC-8419f92cdb41eaea9da5,CT-B-RI,citation backward,2026-12-09,RPT-3f1ff42bcbf86e72e31c,1,1,first ID in ledger order,original record
+original,REC-adc90cda57199f9a4322,CT-B-RI,citation backward,2026-12-09,RPT-2a6cefb0c07901b5c880,1,1,first ID in ledger order,original record
+original,REC-3e7cf972f74980e91a55,CT-B-RI,citation backward,2026-12-09,RPT-c4aacd855419ba0f7677,1,1,first ID in ledger order,original record
+original,REC-84ed65f13e0e1aca9a24,CT-B-RI,citation backward,2026-12-09,RPT-d19342d58353e8f71192,1,1,first ID in ledger order,original record
+original,REC-680fd38a48fdb03611ae,CT-B-RI,citation backward,2026-12-09,RPT-26cc0ec0c7009c9754b6,1,1,first ID in ledger order,original record
+original,REC-ed78b947acee6723cad1,CT-B-RI,citation backward,2026-12-09,RPT-e9007ee76cb214fef5a2,1,1,first ID in ledger order,original record
+original,REC-3bcd999d01dbb6ae5a3c,CT-B-RI,citation backward,2026-12-09,RPT-86607edd4d65296a34a9,1,1,first ID in ledger order,original record
+original,REC-9102b6a14f156c47f525,CT-B-GEN,citation backward,2026-12-09,RPT-067908f72a7179e16bff,1,1,first ID in ledger order,original record
+original,REC-2f087cc68a2e2f33b228,CT-B-GEN,citation backward,2026-12-09,RPT-f93f6e38e7ee7e57884a,1,1,first ID in ledger order,original record
+original,REC-a117b122e00a99925e4a,CT-B-GEN,citation backward,2026-12-09,RPT-fa9deb7d4c56a754d531,1,1,first ID in ledger order,original record
+original,REC-b2c49b0dfdb1b9b4b897,CT-B-GEN,citation backward,2026-12-09,RPT-514618d22bd101076f1d,1,1,first ID in ledger order,original record
+original,REC-fb3b4f3528d7546ccd15,CT-B-GEN,citation backward,2026-12-09,RPT-defe96e3bcb16acee250,1,1,first ID in ledger order,original record
+original,REC-9b4296b1a654e86a0e01,CT-B-GEN,citation backward,2026-12-09,RPT-5576723dccc7bb585e44,1,1,first ID in ledger order,original record
+original,REC-563b442878890a8c027b,CT-B-GEN,citation backward,2026-12-09,RPT-682b196914b5fec9ec12,1,1,first ID in ledger order,original record
+original,REC-c8f0c6b506b00b4f5ffa,CT-B-GEN,citation backward,2026-12-09,RPT-9698c5e2909351ce6dff,1,1,first ID in ledger order,original record
+original,REC-c483f9949e9295b0af4f,CT-B-GEN,citation backward,2026-12-09,RPT-6f9219cd48112bfc1f4f,1,1,first ID in ledger order,original record
+original,REC-31f1e31f3c67ab626984,CT-B-GEN,citation backward,2026-12-09,RPT-fd4af7b037194addbd91,1,1,first ID in ledger order,original record
+original,REC-476169552f3f678b924f,CT-B-GEN,citation backward,2026-12-09,RPT-9af1c8aab2866459bb02,1,1,first ID in ledger order,original record
+original,REC-cdc003bd808440d7ac1f,CT-B-GEN,citation backward,2026-12-09,RPT-75dd90e8c3a4feb973ef,1,1,first ID in ledger order,original record
+original,REC-27ba9ba9a808615ced0d,CT-B-GEN,citation backward,2026-12-09,RPT-f0b94dbf21409f80f764,1,1,first ID in ledger order,original record
+original,REC-4f632d81312939e4b7c4,CT-B-GEN,citation backward,2026-12-09,RPT-d69cedada491924b5ac7,1,1,first ID in ledger order,original record
+original,REC-9e8486e6ef6bf9f892f9,CT-B-GEN,citation backward,2026-12-09,RPT-d429748e6fcb666067f8,1,1,first ID in ledger order,original record
+original,REC-8187747f0e3672586e5f,CT-B-GEN,citation backward,2026-12-09,RPT-db81d039cf61a110522e,1,1,first ID in ledger order,original record
+original,REC-f4b964b2b739f24d066a,CT-B-GEN,citation backward,2026-12-09,RPT-983aad887db2a06bfd6b,1,1,first ID in ledger order,original record
+original,REC-21b4c9f9cd8a173358f3,CT-B-GEN,citation backward,2026-12-09,RPT-d2d95269f16dbe7e96e8,1,1,first ID in ledger order,original record
+original,REC-4f0bb3132947fa3f909e,CT-B-GEN,citation backward,2026-12-09,RPT-3db9ea01392f5cd58c74,1,1,first ID in ledger order,original record
+original,REC-17cb392777401e59baff,CT-B-GEN,citation backward,2026-12-09,RPT-a4f6f371574647d4fe7e,1,1,first ID in ledger order,original record
+original,REC-0c277473adb79bcb1e55,CT-B-GEN,citation backward,2026-12-09,RPT-b74d23d52309d1eda206,1,1,first ID in ledger order,original record
+original,REC-7377e297a76296b6913f,CT-B-GEN,citation backward,2026-12-09,RPT-4212d4694ad9453cb32e,1,1,first ID in ledger order,original record
+original,REC-46716bda05f19b471e6a,CT-B-GEN,citation backward,2026-12-09,RPT-71fb2bdadba3fdf13501,1,1,first ID in ledger order,original record
+original,REC-d25d3163f6469cbd0fde,CT-B-GEN,citation backward,2026-12-09,RPT-e51db72d7cc9da34274b,1,1,first ID in ledger order,original record
+original,REC-f62fa6d97460b75e3c9d,CT-B-GEN,citation backward,2026-12-09,RPT-d0123ad4ec3ef301081c,1,1,first ID in ledger order,original record
+original,REC-3c5f5d48e1f7721bfa5c,CT-B-GEN,citation backward,2026-12-09,RPT-dd2ddf5462e7d071a893,1,1,first ID in ledger order,original record
+original,REC-2d317e674fe9d0fc2eb7,CT-B-GEN,citation backward,2026-12-09,RPT-6e76e6e38fb8430c8a05,1,1,first ID in ledger order,original record
+original,REC-70fe45ccee3a877edeb1,CT-B-GEN,citation backward,2026-12-09,RPT-347615abe471f18061ab,1,1,first ID in ledger order,original record
+original,REC-e4d8587c81ded83b0f82,CT-B-GEN,citation backward,2026-12-09,RPT-fc2fb5c1d6e8a8b131ac,1,1,first ID in ledger order,original record
+original,REC-713465b989eea002a327,CT-B-GEN,citation backward,2026-12-09,RPT-45a3bd455ae0291d4b30,1,1,first ID in ledger order,original record
+original,REC-20a618f69602454d3253,CT-B-GEN,citation backward,2026-12-09,RPT-44b696eff36803b6467d,1,1,first ID in ledger order,original record
+original,REC-520198c9ebf329550c4b,CT-B-GEN,citation backward,2026-12-09,RPT-122c848a218a13f94558,1,1,first ID in ledger order,original record
+original,REC-34e910ed7e81074a9632,CT-B-GEN,citation backward,2026-12-09,RPT-752f58c9d7bd9540d42a,1,1,first ID in ledger order,original record
+original,REC-d7cefbf994a20e88bf0a,CT-B-GEN,citation backward,2026-12-09,RPT-7bc023a364ba942becd2,1,1,first ID in ledger order,original record
+original,REC-2b35ad76c616525161a6,CT-B-GEN,citation backward,2026-12-09,RPT-727e6938b08410b6f5b3,1,1,first ID in ledger order,original record
+original,REC-1248a9d39ef018f79d9c,CT-B-GEN,citation backward,2026-12-09,RPT-8c53204189a08abc784e,1,1,first ID in ledger order,original record
+original,REC-22b12d5d3d8a78c4b1e7,CT-B-GEN,citation backward,2026-12-09,RPT-12ce2865fdf4072b6272,1,1,first ID in ledger order,original record
+original,REC-02be05f103519daf81c1,CT-B-GEN,citation backward,2026-12-09,RPT-6071b5869f095f7d10ca,1,1,first ID in ledger order,original record
+original,REC-ff9644e3cb627b9f66cb,CT-B-GEN,citation backward,2026-12-09,RPT-0012ee08cfc6ccb9b36f,1,1,first ID in ledger order,original record
+original,REC-fdf9cbcbb728521071a5,CT-B-GEN,citation backward,2026-12-09,RPT-3c38165b5f47d793ebe5,1,1,first ID in ledger order,original record
+original,REC-4626a6faa37759301294,CT-B-GEN,citation backward,2026-12-09,RPT-29a8dbc5cb7039202d30,1,1,first ID in ledger order,original record
+original,REC-88b4da175f9903e3786d,CT-B-GEN,citation backward,2026-12-09,RPT-b8184064cd6efe394ed7,1,1,first ID in ledger order,original record
+original,REC-073743e70cc0ad6f3a1c,CT-B-GEN,citation backward,2026-12-09,RPT-5b77e5d1cd474f827c56,1,1,first ID in ledger order,original record
+original,REC-9548233f82d190c3ed81,CT-B-GEN,citation backward,2026-12-09,RPT-1c4e8d5c57ea9b8cf923,1,1,first ID in ledger order,original record
+original,REC-c3fae52aeb38e5f34713,CT-B-GEN,citation backward,2026-12-09,RPT-66fa27392fbbea174baf,1,1,first ID in ledger order,original record
+original,REC-665b482582a99c69392b,CT-B-GEN,citation backward,2026-12-09,RPT-fe699c700941134258d1,1,1,first ID in ledger order,original record
+original,REC-f5e20bcfb03287eb4830,CT-B-GEN,citation backward,2026-12-09,RPT-d409f48951b5e4655dc6,1,1,first ID in ledger order,original record
+original,REC-ff79454331ab8ab1ac3f,CT-B-GEN,citation backward,2026-12-09,RPT-45e95c2105cf0a9f3e44,1,1,first ID in ledger order,original record
+original,REC-5d27c0070f72dc33624e,CT-B-GEN,citation backward,2026-12-09,RPT-9853cce6af31bf20b609,1,1,first ID in ledger order,original record
+original,REC-fb580998ab718e1cbf51,CT-B-GEN,citation backward,2026-12-09,RPT-5496f1a7c5946532c9c5,1,1,first ID in ledger order,original record
+original,REC-e9c45f8d9e973cb341d7,CT-B-GEN,citation backward,2026-12-09,RPT-f46ebad6ef525b5e88c5,1,1,first ID in ledger order,original record
+original,REC-0db4dbf91edcc94f74da,CT-B-GEN,citation backward,2026-12-09,RPT-8065fa06bd188e53b683,1,1,first ID in ledger order,original record
+original,REC-5eab197b2d69d6116b4f,CT-B-GEN,citation backward,2026-12-09,RPT-17b0a46ea0d197eb6353,1,1,first ID in ledger order,original record
+original,REC-27c43eb70a963754dbf6,CT-B-GEN,citation backward,2026-12-09,RPT-12e3a5bde3a407ab727d,1,1,first ID in ledger order,original record
+original,REC-670844c98354a341e902,CT-B-GEN,citation backward,2026-12-09,RPT-34730758683b5923536e,1,1,first ID in ledger order,original record
+original,REC-267f8ee1b708e00ad756,CT-B-GEN,citation backward,2026-12-09,RPT-b5eca02b7649aec69dd3,1,1,first ID in ledger order,original record
+original,REC-7d3a36f6f510378cba75,CT-B-GEN,citation backward,2026-12-09,RPT-b2408c4bb2efac1c8b87,1,1,first ID in ledger order,original record
+original,REC-1681bc78dbec85b6957d,CT-B-GEN,citation backward,2026-12-09,RPT-7688b83527369802fc6c,1,1,first ID in ledger order,original record
+original,REC-5fdffee3a9cecbf855dd,CT-B-GEN,citation backward,2026-12-09,RPT-cbdb590c2e8fc23abe3e,1,1,first ID in ledger order,original record
+original,REC-c662dfe175f4da53f631,CT-B-GEN,citation backward,2026-12-09,RPT-0fc00a068a46fb7369ab,1,1,first ID in ledger order,original record
+original,REC-298ad8752e8cd464d2bf,CT-B-GEN,citation backward,2026-12-09,RPT-e4a394a37413138dd4cb,1,1,first ID in ledger order,original record
+original,REC-2ecb419244f821e1dbf5,CT-B-GEN,citation backward,2026-12-09,RPT-53d2c9b6c23723e77a23,1,1,first ID in ledger order,original record
+original,REC-0f6bb02d8420206f566c,CT-B-GEN,citation backward,2026-12-09,RPT-69637f350341e8ee66a7,1,1,first ID in ledger order,original record
+original,REC-dd585cfb21c7e31fae3b,CT-B-GEN,citation backward,2026-12-09,RPT-b98d649f38c0e815ccd9,1,1,first ID in ledger order,original record
+original,REC-5421708734908f27b380,CT-B-GEN,citation backward,2026-12-09,RPT-1fe33de5fa895a9248ef,1,1,first ID in ledger order,original record
+original,REC-676503628a61a245a001,CT-B-GEN,citation backward,2026-12-09,RPT-43a83cfd75b9210e39cb,1,1,first ID in ledger order,original record
+original,REC-47482ab1bdf629d7abf8,CT-B-GEN,citation backward,2026-12-09,RPT-d8c189d3a8802516a25e,1,1,first ID in ledger order,original record
+original,REC-bc49fc629a0d96f01250,CT-B-GEN,citation backward,2026-12-09,RPT-ecd203ae817a91f43a40,1,1,first ID in ledger order,original record
+original,REC-8fcd45a03263717d6b3f,CT-B-GEN,citation backward,2026-12-09,RPT-1a3ee2bee83ba6261cc0,1,1,first ID in ledger order,original record
+original,REC-56973621ad441afcc1bb,CT-B-GEN,citation backward,2026-12-09,RPT-5269e65a52b08fe26776,1,1,first ID in ledger order,original record
+original,REC-d3def61a98f513c527a3,CT-B-GEN,citation backward,2026-12-09,RPT-273f9885fca5846aa656,1,1,first ID in ledger order,original record
+original,REC-596188674a1758876686,CT-B-GEN,citation backward,2026-12-09,RPT-cd2918163fc58b52bcfe,1,1,first ID in ledger order,original record
+original,REC-0563aebed3f6da1550d7,CT-B-DW,citation backward,2026-12-09,RPT-16f57834430e10216495,1,1,first ID in ledger order,original record
+original,REC-05a42f4d04f0cf54e4b4,CT-B-DW,citation backward,2026-12-09,RPT-9672a078ba7288eba232,1,1,first ID in ledger order,original record
+original,REC-19f70e1ff77d8579f56c,CT-B-DW,citation backward,2026-12-09,RPT-95772d6b0f4dc9abde31,1,1,first ID in ledger order,original record
+original,REC-bbda4c975d016548e543,CT-B-DW,citation backward,2026-12-09,RPT-4fb45154d4014af13758,1,1,first ID in ledger order,original record
+original,REC-c66dfd6832ebd21325e3,CT-B-DW,citation backward,2026-12-09,RPT-99ae58b062610ca2211a,1,1,first ID in ledger order,original record
+original,REC-d207e8efd7cf828d8bb8,CT-B-DW,citation backward,2026-12-09,RPT-85d59e351f113a47169c,1,1,first ID in ledger order,original record
+original,REC-c278a30cb3c1be3ddb84,CT-B-DW,citation backward,2026-12-09,RPT-7c4e958eb78d4301fc4e,1,1,first ID in ledger order,original record
+original,REC-302b8f87cbf2b1c558f5,CT-B-DW,citation backward,2026-12-09,RPT-b4e09c2393994878fb73,1,1,first ID in ledger order,original record
+original,REC-a9439ad927ab9c528370,CT-B-DW,citation backward,2026-12-09,RPT-a93bf5b11895d2e5a9fb,1,1,first ID in ledger order,original record
+original,REC-f9910277c7bcde6279bd,CT-B-DW,citation backward,2026-12-09,RPT-f4baf604e1042d6e3cde,1,1,first ID in ledger order,original record
+original,REC-92c6cd3a5be7d239a85e,CT-B-DW,citation backward,2026-12-09,RPT-a516774c9d754ad1fa56,1,1,first ID in ledger order,original record
+original,REC-7af31e9264c2d5e8b607,CT-B-DW,citation backward,2026-12-09,RPT-76a8d5bc20773a653402,1,0,additional link,original record
+original,REC-e113d085ccea3a0cf3e2,CT-B-DW,citation backward,2026-12-09,RPT-f061347eb15faa9c2e26,1,1,first ID in ledger order,original record
+original,REC-48cb56c53d79e140d01b,CT-B-DW,citation backward,2026-12-09,RPT-d1cfe97b3361147c243a,1,1,first ID in ledger order,original record
+original,REC-4190b6c2c363c5c5b3fb,CT-B-DW,citation backward,2026-12-09,RPT-68dc459df5c6532c3d1e,1,1,first ID in ledger order,original record
+original,REC-8a8de6a51857a0c23b14,CT-B-DW,citation backward,2026-12-09,RPT-d228fc282cdc449cc2d4,1,1,first ID in ledger order,original record
+original,REC-612e7763b9e8a8dc9487,CT-B-DW,citation backward,2026-12-09,RPT-9520d0538776cd6067bc,1,1,first ID in ledger order,original record
+original,REC-2c950489dd891c7d2bf0,CT-B-DW,citation backward,2026-12-09,RPT-bcd1a437c03a68368322,1,1,first ID in ledger order,original record
+original,REC-0cd821e1a7fb26264fd9,CT-B-DW,citation backward,2026-12-09,RPT-6e49e8c0f58710cca255,1,1,first ID in ledger order,original record
+original,REC-fa56d68c434f59b8178b,CT-B-DW,citation backward,2026-12-09,RPT-249481e5e6eda7c83869,1,1,first ID in ledger order,original record
+original,REC-f4ffd7977e7698e659a8,CT-B-DW,citation backward,2026-12-09,RPT-37a107121128e1ee4873,1,1,first ID in ledger order,original record
+original,REC-cc2a778ac97bc39e7964,CT-B-DW,citation backward,2026-12-09,RPT-8e60c8d120fb3541c8e8,1,1,first ID in ledger order,original record
+original,REC-a0ea141720728a4103ed,CT-B-DW,citation backward,2026-12-09,RPT-d58f482971806353622e,1,1,first ID in ledger order,original record
+original,REC-3f48a7034fa993259efa,CT-B-DW,citation backward,2026-12-09,RPT-73a3aadae2a37ddd8016,1,1,first ID in ledger order,original record
+original,REC-9d81e8351625a4a08d30,CT-B-DW,citation backward,2026-12-09,RPT-21f83d2f365668fde39d,1,1,first ID in ledger order,original record
+original,REC-f188d846d84200273a3d,CT-B-DW,citation backward,2026-12-09,RPT-7fe63725d191e4d4f933,1,1,first ID in ledger order,original record
+original,REC-6adf46714951b168ec20,CT-B-DW,citation backward,2026-12-09,RPT-95522f1a1e9e4ad6b171,1,1,first ID in ledger order,original record
+original,REC-6115c75fe8f8e83671b6,CT-B-DW,citation backward,2026-12-09,RPT-f4cc48f9c53c2c08fd82,1,1,first ID in ledger order,original record
+original,REC-dd5665f07fd7a1e80e8c,CT-B-DW,citation backward,2026-12-09,RPT-a89628024afdb2f1da00,1,1,first ID in ledger order,original record
+original,REC-1afd8a214c572c3683ea,CT-B-DW,citation backward,2026-12-09,RPT-97f142651e73e33b631a,1,1,first ID in ledger order,original record
+original,REC-3d289666ba27852940f6,CT-B-DW,citation backward,2026-12-09,RPT-8a9e610e8eee6ca58e1e,1,1,first ID in ledger order,original record
+original,REC-34adfcdef30bfee65b6c,CT-B-DW,citation backward,2026-12-09,RPT-b1e8e5b9e2963ddb49ad,1,1,first ID in ledger order,original record
+original,REC-698f9a6769b7260c28ed,CT-B-DW,citation backward,2026-12-09,RPT-c7d89643d02a2131a77d,1,1,first ID in ledger order,original record
+original,REC-c0939f747edc7c6c20a1,CT-B-DW,citation backward,2026-12-09,RPT-1a84523f5c5760355de3,1,1,first ID in ledger order,original record
+original,REC-c15c1b3a16f1362d3a58,CT-B-DW,citation backward,2026-12-09,RPT-35c29e1eafb50cfab63b,1,1,first ID in ledger order,original record
+original,REC-31e3e9f6c4cc27147778,CT-B-DW,citation backward,2026-12-09,RPT-5f0f1075a4de7ce3046c,1,1,first ID in ledger order,original record
+original,REC-e5167f490cfbb6d5bba3,CT-B-DW,citation backward,2026-12-09,RPT-c9c098030f8f0b998e61,1,1,first ID in ledger order,original record
+original,REC-35b5067ab8c9b99158ee,CT-B-DW,citation backward,2026-12-09,RPT-6be7c44183c58f6ae771,1,1,first ID in ledger order,original record
+original,REC-d6b2107b81d7da3b8b78,CT-B-DW,citation backward,2026-12-09,RPT-3d4aed79722bae767a75,1,1,first ID in ledger order,original record
+original,REC-d9bad931c7c7c61ea64f,CT-B-DW,citation backward,2026-12-09,RPT-b58eed8256cafe547f5d,1,1,first ID in ledger order,original record
+original,REC-86784e537abe4e354f3e,CT-B-DW,citation backward,2026-12-09,RPT-e6ef37b29e35c3f4838d,1,1,first ID in ledger order,original record
+original,REC-4142aa1f05c845877368,CT-B-DW,citation backward,2026-12-09,RPT-9f16d9e1e1d9f5650f76,1,1,first ID in ledger order,original record
+original,REC-b61f35d17245be034093,CT-B-DW,citation backward,2026-12-09,RPT-0658de5044f81087857e,1,1,first ID in ledger order,original record
+original,REC-6941f7b115478f38d747,CT-B-DW,citation backward,2026-12-09,RPT-cb4537a4d670ccc39ff9,1,1,first ID in ledger order,original record
+original,REC-d01119908f826d5e8caf,CT-B-DW,citation backward,2026-12-09,RPT-50cb291566dd42760be5,1,1,first ID in ledger order,original record
+original,REC-7736561aadd70c18dfd4,CT-B-DW,citation backward,2026-12-09,RPT-76f7de8051155e3e970d,1,1,first ID in ledger order,original record
+original,REC-8f388a1e155228309329,CT-B-DW,citation backward,2026-12-09,RPT-2444f618275a2906dc4d,1,1,first ID in ledger order,original record
+original,REC-fc91354004464d1791ce,CT-B-DW,citation backward,2026-12-09,RPT-52529472ae5ac7acd439,1,1,first ID in ledger order,original record
+original,REC-28737fe7a0741eea5d43,CT-B-DW,citation backward,2026-12-09,RPT-eb3bdb6929943e11b042,1,1,first ID in ledger order,original record
+original,REC-81fbc2066a93bb19ed9c,CT-B-DW,citation backward,2026-12-09,RPT-86cdfc2efb491df7cbd0,1,1,first ID in ledger order,original record
+original,REC-596403d0872b20a6b2fc,CT-B-DW,citation backward,2026-12-09,RPT-d79c8e348944d69f7ee6,1,1,first ID in ledger order,original record
+original,REC-fac7792f456acfc63030,CT-B-DW,citation backward,2026-12-09,RPT-037a65fdb972008eb6b0,1,1,first ID in ledger order,original record
+original,REC-f9692469f6b9efad65f7,CT-B-DW,citation backward,2026-12-09,RPT-17f2854d6c42cce7b9a6,1,1,first ID in ledger order,original record
+original,REC-b51ad845f30ca715c1b6,CT-B-DW,citation backward,2026-12-09,RPT-cfa8c3c949e273e02ab8,1,1,first ID in ledger order,original record
+original,REC-60aedcb5cc91c45e6998,CT-B-DW,citation backward,2026-12-09,RPT-dd40569531e6c192cb4b,1,1,first ID in ledger order,original record
+original,REC-40f7f23b8a204e4d2db4,CT-F-DW-CITED,citation forward,2026-12-09,RPT-0f2127059df96be1fefd,1,1,first ID in ledger order,original record
+original,REC-a94c8d1cc946799a1319,CT-F-DW-CITED,citation forward,2026-12-09,RPT-5228aa180f5750fd881e,1,1,first ID in ledger order,original record
+original,REC-6f6fad3d789e73809670,CT-F-DW-CITED,citation forward,2026-12-09,RPT-4bbeacda56053ae84fb8,1,1,first ID in ledger order,original record
+original,REC-6be48c3b21b04fdb75c5,CT-F-DW-CITED,citation forward,2026-12-09,RPT-6d7f2b9a634ccea4ddf1,1,1,first ID in ledger order,original record
+original,REC-a4bca19baa48c6252919,CT-F-DW-CITED,citation forward,2026-12-09,RPT-2a2444ccc8b56951402e,1,1,first ID in ledger order,original record
+original,REC-fa2419ef66a576f8cf70,CT-F-DW-CITED,citation forward,2026-12-09,RPT-11b3cad0b5be33736d7c,1,1,first ID in ledger order,original record
+original,REC-6a8c56cce926adc26493,CT-F-DW-CITED,citation forward,2026-12-09,RPT-3bf206841c8d163d43a7,1,1,first ID in ledger order,original record
+original,REC-ac3f3bd2388cc441b208,CT-F-DW-CITED,citation forward,2026-12-09,RPT-094928fb526615006925,1,1,first ID in ledger order,original record
+original,REC-3825b0d89bc55c81843e,CT-F-DW-CITED,citation forward,2026-12-09,RPT-32a60fb915551530fb19,1,1,first ID in ledger order,original record
+original,REC-2517a151f97d758972fc,CT-F-DW-CITED,citation forward,2026-12-09,RPT-b71cc4aa82f749c104bf,1,1,first ID in ledger order,original record
+original,REC-88394fb95b0c8379abea,CT-F-DW-CITED,citation forward,2026-12-09,RPT-f83545d0632ac62759fa,1,1,first ID in ledger order,original record
+original,REC-6a6620fa727ee58fde4f,CT-F-DW-CITED,citation forward,2026-12-09,RPT-621c773ddf3282af9b65,1,1,first ID in ledger order,original record
+original,REC-c46ba99ce8781a14bbe2,CT-F-DW-CITED,citation forward,2026-12-09,RPT-5a04fb3ffff9e63e8fd4,1,1,first ID in ledger order,original record
+original,REC-b18a3ebd80ee70de4911,CT-F-DW-CITED,citation forward,2026-12-09,RPT-8bd1e5b8be3d68ef41c1,1,1,first ID in ledger order,original record
+original,REC-54e987c32ae3982564f9,CT-F-DW-CITED,citation forward,2026-12-09,RPT-391757f51e9aacd2b7ed,1,1,first ID in ledger order,original record
+original,REC-14075891523fb02ea1f8,CT-F-DW-CITED,citation forward,2026-12-09,RPT-61d1c67877e2ae98bbbb,1,1,first ID in ledger order,original record
+original,REC-05754dd9fbc89f1a91b8,CT-F-DW-CITED,citation forward,2026-12-09,RPT-578070e7afc748cb8a22,1,1,first ID in ledger order,original record
+original,REC-e55292b6f543c35a71df,CT-F-DW-CITED,citation forward,2026-12-09,RPT-a4921288cba23e82f1e4,1,1,first ID in ledger order,original record
+original,REC-1e25315846d415785eff,CT-F-DW-CITED,citation forward,2026-12-09,RPT-374b77734463a91b8efe,1,1,first ID in ledger order,original record
+original,REC-32a4bbbb76577e3aab63,CT-F-DW-CITED,citation forward,2026-12-09,RPT-71b0767a519257300bf7,1,1,first ID in ledger order,original record
+original,REC-3aa3a894c30e26298dec,CT-F-DW-CITED,citation forward,2026-12-09,RPT-5adb8eb90a53d317644e,1,1,first ID in ledger order,original record
+original,REC-a29b5e3873bd0b445027,CT-F-DW-CITED,citation forward,2026-12-09,RPT-e9a571e3b4e046dc57f6,1,1,first ID in ledger order,original record
+original,REC-f44352e1a373fdf9c28e,CT-F-DW-CITED,citation forward,2026-12-09,RPT-a73d1a4dd5d247838bb9,1,1,first ID in ledger order,original record
+original,REC-ba90b51db256d3d00c5a,CT-F-DW-CITED,citation forward,2026-12-09,RPT-ec20875f719d5d9242e9,1,1,first ID in ledger order,original record
+original,REC-f76862a702ee49322ee1,CT-F-DW-CITED,citation forward,2026-12-09,RPT-6c4736bac73593fdac11,1,1,first ID in ledger order,original record
+original,REC-7cb912fb34660d5b30e2,CT-F-DW-CITED,citation forward,2026-12-09,RPT-fe643cb77622c70681b3,1,1,first ID in ledger order,original record
+original,REC-dfbd90d932d60fdae353,CT-F-DW-CITED,citation forward,2026-12-09,RPT-9d4ef46752631e023039,1,1,first ID in ledger order,original record
+original,REC-57c37e1f1c497e972dde,CT-F-DW-CITED,citation forward,2026-12-09,RPT-22027fa4ef14c6fd7740,1,1,first ID in ledger order,original record
+original,REC-4055d4fe94575a19b14a,CT-F-DW-CITED,citation forward,2026-12-09,RPT-43a28efeea6d5a21c64b,1,1,first ID in ledger order,original record
+original,REC-d1f5bc7a8a8185c5c533,CT-F-DW-CITED,citation forward,2026-12-09,RPT-c2ee5d8b86f30e12a93a,1,1,first ID in ledger order,original record
+original,REC-04801513b533267cf824,CT-F-DW-CITED,citation forward,2026-12-09,RPT-7f006cca3850cd11f639,1,1,first ID in ledger order,original record
+original,REC-60d717640295de41d1f1,CT-F-DW-CITED,citation forward,2026-12-09,RPT-7a4191c4dd225d18227f,1,1,first ID in ledger order,original record
+original,REC-d93b10c54e23cc555447,CT-F-DW-CITED,citation forward,2026-12-09,RPT-6a18bcf60dd890b5ed17,1,1,first ID in ledger order,original record
+original,REC-3854ad11a3a8653456bb,CT-F-DW-CITED,citation forward,2026-12-09,RPT-d51bafdc0faac020962d,1,1,first ID in ledger order,original record
+original,REC-61ecd4aaa04bfe491efe,CT-F-DW-CITED,citation forward,2026-12-09,RPT-25eaf6901262c93e7fd5,1,1,first ID in ledger order,original record
+original,REC-520b5f2ed05451bc67b8,CT-F-DW-CITED,citation forward,2026-12-09,RPT-8cd38d0674c81e137dbd,1,1,first ID in ledger order,original record
+original,REC-a6aee9c967545e1f7908,CT-F-DW-CITED,citation forward,2026-12-09,RPT-95d5bd657e75ba3a7989,1,1,first ID in ledger order,original record
+original,REC-d624cbf69590505153b7,CT-F-DW-CITED,citation forward,2026-12-09,RPT-79114c57e1da404ca1e0,1,1,first ID in ledger order,original record
+original,REC-6f1ace0dfd8192ce0cb9,CT-F-DW-CITED,citation forward,2026-12-09,RPT-85b1abe8d98c4581e13c,1,1,first ID in ledger order,original record
+original,REC-0e7340cbdf6b07d3c0a6,CT-F-DW-CITED,citation forward,2026-12-09,RPT-ba97a084bf7c3d883061,1,1,first ID in ledger order,original record
+original,REC-21f2e0fd73eb5bb4e1cd,CT-F-DW-CITED,citation forward,2026-12-09,RPT-8b5306874e036a1bc904,1,1,first ID in ledger order,original record
+original,REC-b01253e1778b2fb590fe,CT-F-DW-CITED,citation forward,2026-12-09,RPT-c3f6dad2f47cda10009f,1,1,first ID in ledger order,original record
+original,REC-6ee9a6220e6885217c20,CT-F-DW-CITED,citation forward,2026-12-09,RPT-ff71c697aa4ef4c4a1fe,1,1,first ID in ledger order,original record
+original,REC-1e5b03155f4a5f04c012,CT-F-DW-CITED,citation forward,2026-12-09,RPT-182e4fd25964c48406bc,1,1,first ID in ledger order,original record
+original,REC-2db7171d3cecc38dff70,CT-F-DW-CITED,citation forward,2026-12-09,RPT-6886242c2549fffd394c,1,1,first ID in ledger order,original record
+original,REC-a0616fc9ec53564f1473,CT-F-DW-CITED,citation forward,2026-12-09,RPT-b2fc423c885950ef1fbb,1,1,first ID in ledger order,original record
+original,REC-9093c974acd1d3b2c325,CT-F-DW-CITED,citation forward,2026-12-09,RPT-4c82ace598033f0b0715,1,1,first ID in ledger order,original record
+original,REC-355dc3980ad44413cbdb,CT-F-DW-CITED,citation forward,2026-12-09,RPT-b0e87965ac7abbb399a4,1,1,first ID in ledger order,original record
+original,REC-932dc5722244791c0e04,CT-F-DW-CITED,citation forward,2026-12-09,RPT-d5c3dc4c919624b7e751,1,1,first ID in ledger order,original record
+original,REC-f04c692dd64e4663374c,CT-F-DW-CITED,citation forward,2026-12-09,RPT-dd0e43722f6da6721312,1,1,first ID in ledger order,original record
+original,REC-8d0571485df936f10c60,CT-F-DW-CITED,citation forward,2026-12-09,RPT-ae8439c7fdf772e55519,1,1,first ID in ledger order,original record
+original,REC-6ad85d84920d2abe6bf5,CT-F-DW-CITED,citation forward,2026-12-09,RPT-a514754d171a5e31246a,1,1,first ID in ledger order,original record
+original,REC-74ec07329b4a7a8daf89,CT-F-DW-CITED,citation forward,2026-12-09,RPT-548bde7d6ddbc206b6b6,1,1,first ID in ledger order,original record
+original,REC-5f78f431012ba4996814,CT-F-DW-CITED,citation forward,2026-12-09,RPT-5be69ab93758658aab8a,1,1,first ID in ledger order,original record
+original,REC-ef7470209b346e1cb17f,CT-F-DW-CITED,citation forward,2026-12-09,RPT-dd55a452269b8d36aa24,1,1,first ID in ledger order,original record
+original,REC-4b9a5427786d27de2ca4,CT-F-DW-CITED,citation forward,2026-12-09,RPT-938555fb5ea365acd40b,1,1,first ID in ledger order,original record
+original,REC-7ebe0f0d61278f702e13,CT-F-DW-CITED,citation forward,2026-12-09,RPT-0de1427947889c8bab41,1,1,first ID in ledger order,original record
+original,REC-0ed5ca2bf9e1edcb5956,CT-F-DW-CITED,citation forward,2026-12-09,RPT-b3fed0790081bc30dbe1,1,1,first ID in ledger order,original record
+original,REC-f8e6d1557af88c00ab57,CT-F-DW-CITED,citation forward,2026-12-09,RPT-85a86ea65257c427072f,1,1,first ID in ledger order,original record
+original,REC-67976b1db1e3dba234d1,CT-F-DW-CITED,citation forward,2026-12-09,RPT-d08491da31a2ff7c03c8,1,1,first ID in ledger order,original record
+original,REC-868cdb1d528453764dfe,CT-F-DW-CITED,citation forward,2026-12-09,RPT-c0a75dbb7d2752112c82,1,1,first ID in ledger order,original record
+original,REC-0a8132e66e481cae6320,CT-F-DW-CITED,citation forward,2026-12-09,RPT-5805e5638c30b4d65643,1,1,first ID in ledger order,original record
+original,REC-1d599e3347c28367b75c,CT-F-DW-CITED,citation forward,2026-12-09,RPT-35f3c14e59558124de6d,1,1,first ID in ledger order,original record
+original,REC-a55cee023d63cf9663d6,CT-F-DW-CITED,citation forward,2026-12-09,RPT-93b03a99a4d4f87606eb,1,1,first ID in ledger order,original record
+original,REC-fe3c629fcaa907e25c29,CT-F-DW-CITED,citation forward,2026-12-09,RPT-d710e0de3b6df2458e88,1,1,first ID in ledger order,original record
+original,REC-fcc1fd7f886e155315c3,CT-F-DW-CITED,citation forward,2026-12-09,RPT-f4687dc3bf65d135b232,1,1,first ID in ledger order,original record
+original,REC-41d84cff21e718597079,CT-F-DW-CITED,citation forward,2026-12-09,RPT-f096d6dd9900e8a691d5,1,1,first ID in ledger order,original record
+original,REC-47c41f0bc5bbd7a93b75,CT-F-DW-CITED,citation forward,2026-12-09,RPT-ccd6f7611375a18fa078,1,1,first ID in ledger order,original record
+original,REC-964a8058ef6e4f785413,CT-F-DW-CITED,citation forward,2026-12-09,RPT-591c4e28b59859a79036,1,1,first ID in ledger order,original record
+original,REC-e4545076f79685c2b420,CT-F-DW-CITED,citation forward,2026-12-09,RPT-65413e84fa11a0ac14e1,1,1,first ID in ledger order,original record
+original,REC-6cfeeb9417fd5e77e8cd,CT-F-DW-CITED,citation forward,2026-12-09,RPT-f6089dc479bf0ac278ca,1,1,first ID in ledger order,original record
+original,REC-e10150f0763cfdb78102,CT-F-DW-CITED,citation forward,2026-12-09,RPT-1fa5bbf754dd95b42e34,1,1,first ID in ledger order,original record
+original,REC-64598e226b85579afc34,CT-F-DW-CITED,citation forward,2026-12-09,RPT-636b45624c0d915df6c9,1,1,first ID in ledger order,original record
+original,REC-858545bf258479444ac6,CT-F-DW-CITED,citation forward,2026-12-09,RPT-c0862bbe77894f6087c8,1,1,first ID in ledger order,original record
+original,REC-40649f618932eb4e1874,CT-F-DW-CITED,citation forward,2026-12-09,RPT-b631264511f8e69813dd,1,1,first ID in ledger order,original record
+original,REC-aef81dd1ccdbb4666025,CT-F-DW-CITED,citation forward,2026-12-09,RPT-3d88707a585c6c803ecb,1,1,first ID in ledger order,original record
+original,REC-f45424db1bc0993f0960,CT-F-DW-CITED,citation forward,2026-12-09,RPT-82cb6743ab091104fe36,1,1,first ID in ledger order,original record
+original,REC-caf524970b28ef119560,CT-F-DW-CITED,citation forward,2026-12-09,RPT-c43768bdd5d8fd04bcd4,1,0,additional link,original record
+original,REC-4a08409325ee7c1f924f,CT-F-DW-CITED,citation forward,2026-12-09,RPT-47432d0cb630ae05635e,1,1,first ID in ledger order,original record
+original,REC-a933b585ba354cd68d06,CT-F-DW-CITED,citation forward,2026-12-09,RPT-0699af4c44124b5513ec,1,1,first ID in ledger order,original record
+original,REC-9d1c54e1cbe465eedcdb,CT-F-DW-CITED,citation forward,2026-12-09,RPT-d684c377a571154dbec3,1,1,first ID in ledger order,original record
+original,REC-c4346effc1dc658e520d,CT-F-DW-CITED,citation forward,2026-12-09,RPT-ba7742b5267ce2298128,1,1,first ID in ledger order,original record
+original,REC-dc0eb1973dac0f4ff3ea,CT-F-DW-CITED,citation forward,2026-12-09,RPT-08327d112d2fa56f196c,1,1,first ID in ledger order,original record
+original,REC-5f2433daf91b3206a681,CT-F-DW-CITED,citation forward,2026-12-09,RPT-c96fde84df88267fff8b,1,1,first ID in ledger order,original record
+original,REC-553825081acf49910a13,CT-F-DW-CITED,citation forward,2026-12-09,RPT-7e13c1c68ea92019a99f,1,1,first ID in ledger order,original record
+original,REC-7f75334b0a525044ecee,CT-F-DW-CITED,citation forward,2026-12-09,RPT-2551b69bce8e38d24975,1,1,first ID in ledger order,original record
+original,REC-cc688291ca335e5e1def,CT-F-DW-CITED,citation forward,2026-12-09,RPT-2d9d1ee1b7716edc1206,1,1,first ID in ledger order,original record
+original,REC-4cf3bfda10868363367c,CT-F-DW-CITED,citation forward,2026-12-09,RPT-450e1168596eec299d0b,1,1,first ID in ledger order,original record
+original,REC-7d55cb3916a4b81fb53c,CT-F-DW-CITED,citation forward,2026-12-09,RPT-8e158ec636ae0cb7aaa5,1,1,first ID in ledger order,original record
+original,REC-24e8055905b015e864fd,CT-F-DW-CITED,citation forward,2026-12-09,RPT-46fbf9b419197a4cf0cd,1,1,first ID in ledger order,original record
+original,REC-6b6639547f2651ed784d,CT-F-DW-CITED,citation forward,2026-12-09,RPT-c886fd4dce6e206985a5,1,1,first ID in ledger order,original record
+original,REC-64b4abc530e9954db9f3,CT-F-DW-CITED,citation forward,2026-12-09,RPT-3991ff881b6f0a29a092,1,1,first ID in ledger order,original record
+original,REC-f095274ce801b54797e6,CT-F-DW-CITED,citation forward,2026-12-09,RPT-dcb5459a60e2dd34dfd1,1,1,first ID in ledger order,original record
+original,REC-745395bad4d1a69f1f56,CT-F-DW-CITED,citation forward,2026-12-09,RPT-0f72c5a81499031bbd20,1,1,first ID in ledger order,original record
+original,REC-63051426a1a3d0d5fba0,CT-F-DW-CITED,citation forward,2026-12-09,RPT-14578092262d5321f595,1,1,first ID in ledger order,original record
+original,REC-a9e6bd46600b5fe02193,CT-F-DW-CITED,citation forward,2026-12-09,RPT-39bc69ea5577a8177582,1,0,additional link,original record
+original,REC-925eec8be9cbdf3d16a6,CT-F-DW-CITED,citation forward,2026-12-09,RPT-a27e232df019a268b85f,1,1,first ID in ledger order,original record
+original,REC-3ff6a2d388cd98b45ead,CT-F-DW-CITED,citation forward,2026-12-09,RPT-a5db4c2ac71a65ed5cde,1,1,first ID in ledger order,original record
+original,REC-054f10c94ca768045127,CT-F-DW-CITED,citation forward,2026-12-09,RPT-6c81f93ba73aab0dc9cf,1,1,first ID in ledger order,original record
+original,REC-1f15c8676292468da380,CT-F-DW-CITED,citation forward,2026-12-09,RPT-7b1b0ed3fe4e28f632a6,1,1,first ID in ledger order,original record
+original,REC-60d503474bb4be94ee75,CT-F-RI-CITED,citation forward,2026-12-09,RPT-2a34b1eeca95e9df7ffb,1,1,first ID in ledger order,original record
+original,REC-8bbf1a0928958651b8ae,CT-F-RI-CITED,citation forward,2026-12-09,RPT-fa8d772918c0165558eb,1,1,first ID in ledger order,original record
+original,REC-8aed20e30bf47edfd89d,CT-F-RI-CITED,citation forward,2026-12-09,RPT-424358c3b44c415b608a,1,1,first ID in ledger order,original record
+original,REC-9c8a20522f9e54e63d41,CT-F-RI-CITED,citation forward,2026-12-09,RPT-8370f29904d2c6305f28,1,1,first ID in ledger order,original record
+original,REC-1e0eaf76fdef32616444,CT-F-RI-CITED,citation forward,2026-12-09,RPT-f9f7ffc8468433cb5e0f,1,1,first ID in ledger order,original record
+original,REC-a48357f5d69a96781f88,CT-F-RI-CITED,citation forward,2026-12-09,RPT-f9c771ea6a067b325899,1,1,first ID in ledger order,original record
+original,REC-27f11b1076b4a52ac7e2,CT-F-RI-CITED,citation forward,2026-12-09,RPT-93129668fabc49d5792c,1,1,first ID in ledger order,original record
+original,REC-091ef83d5ae44965b053,CT-F-RI-CITED,citation forward,2026-12-09,RPT-fb8f8e42da7ccd1e387e,1,1,first ID in ledger order,original record
+original,REC-ab9be75f8a3b8b544687,CT-F-RI-CITED,citation forward,2026-12-09,RPT-b0d2351a160cdb86acb4,1,1,first ID in ledger order,original record
+original,REC-1e895081819033521d32,CT-F-RI-CITED,citation forward,2026-12-09,RPT-9f6d21a021a173eb1994,1,1,first ID in ledger order,original record
+original,REC-9a7245d455d35ef4558c,CT-F-RI-CITED,citation forward,2026-12-09,RPT-11a8c13bdc3eaf0e565e,1,1,first ID in ledger order,original record
+original,REC-b011f4b272b7d81c54ab,CT-F-RI-CITED,citation forward,2026-12-09,RPT-27371be5fee8d24e018e,1,1,first ID in ledger order,original record
+original,REC-0eab28d6058c724e123e,CT-F-RI-CITED,citation forward,2026-12-09,RPT-7b0beebde0410dbb7f9a,1,1,first ID in ledger order,original record
+original,REC-11fb5721a09eecedc7da,CT-F-RI-CITED,citation forward,2026-12-09,RPT-1e6723a6b619d38fa8fc,1,1,first ID in ledger order,original record
+original,REC-8cb7dba51cd36b79000b,CT-F-RI-CITED,citation forward,2026-12-09,RPT-0c7a8c0d99b56ccde8a7,1,1,first ID in ledger order,original record
+original,REC-805aa9e3e5bd7651ee5e,CT-F-RI-CITED,citation forward,2026-12-09,RPT-23d5af6f74e381419f98,1,1,first ID in ledger order,original record
+original,REC-9e52c785a969f5ed767f,CT-F-RI-CITED,citation forward,2026-12-09,RPT-74ebfe170bf299aef0e5,1,1,first ID in ledger order,original record
+original,REC-62613c19ebe10f71911f,CT-F-RI-CITED,citation forward,2026-12-09,RPT-ac4b53fcf1f04a4046e4,1,1,first ID in ledger order,original record
+original,REC-5f2dd01937745d18cb3e,CT-F-RI-CITED,citation forward,2026-12-09,RPT-ab3701c76ee1a1f8ae28,1,1,first ID in ledger order,original record
+original,REC-8d94e56aaab8fe47042c,CT-F-RI-CITED,citation forward,2026-12-09,RPT-ff8ebb5ce791060524a7,1,1,first ID in ledger order,original record
+original,REC-09de91b750be24c387db,CT-F-RI-CITED,citation forward,2026-12-09,RPT-72cbd6fd31aa8b60c08e,1,1,first ID in ledger order,original record
+original,REC-50363194b164bc256a6a,CT-F-RI-CITED,citation forward,2026-12-09,RPT-db21c75b2623a71b75f7,1,1,first ID in ledger order,original record
+original,REC-a5dcd80f050ce01d6042,CT-F-RI-CITED,citation forward,2026-12-09,RPT-92a160ea66134c3e297d,1,1,first ID in ledger order,original record
+original,REC-836c9bca45cbe4146ba0,CT-F-RI-CITED,citation forward,2026-12-09,RPT-d00b3e0e93ec0fbbdac5,1,1,first ID in ledger order,original record
+original,REC-59d510af64a106cfb02c,CT-F-RI-CITED,citation forward,2026-12-09,RPT-f77c8b206c7ceff8d86d,1,1,first ID in ledger order,original record
+original,REC-db7286c412fc56094f20,CT-F-RI-CITED,citation forward,2026-12-09,RPT-25556d894a074a767aed,1,1,first ID in ledger order,original record
+original,REC-b4e3d72b6b6e3cf6e311,CT-F-RI-CITED,citation forward,2026-12-09,RPT-d9fe1dcba53b21e2a5ee,1,1,first ID in ledger order,original record
+original,REC-da003f73e856288af1cf,CT-F-RI-CITED,citation forward,2026-12-09,RPT-aa214cbcc75880c186a9,1,1,first ID in ledger order,original record
+original,REC-92dc799aa5cf763d6ca9,CT-F-RI-CITED,citation forward,2026-12-09,RPT-e87dd69a7d500bd1a865,1,1,first ID in ledger order,original record
+original,REC-145ca718144407e8c56d,CT-F-RI-CITED,citation forward,2026-12-09,RPT-5f9f112d731951ffd0af,1,1,first ID in ledger order,original record
+original,REC-75a12e0915caa7d11db0,CT-F-RI-CITED,citation forward,2026-12-09,RPT-380bb2cf6f60fa748b5c,1,1,first ID in ledger order,original record
+original,REC-61162d8a34c6c239deab,CT-F-RI-CITED,citation forward,2026-12-09,RPT-96441c79cd62df0bc910,1,1,first ID in ledger order,original record
+original,REC-d1aee70dd175e0500687,CT-F-RI-CITED,citation forward,2026-12-09,RPT-2393c341f91465747437,1,1,first ID in ledger order,original record
+original,REC-8d6336526642cdbf7e02,CT-F-RI-CITED,citation forward,2026-12-09,RPT-5d2f3e739d7d18bb8836,1,1,first ID in ledger order,original record
+original,REC-7dbb3ade36ff559804ba,CT-F-RI-CITED,citation forward,2026-12-09,RPT-29609cb82f35350953ac,1,1,first ID in ledger order,original record
+original,REC-d3b3a51d567751bfa4e7,CT-F-RI-CITED,citation forward,2026-12-09,RPT-168c6dabfac7bcc193c8,1,1,first ID in ledger order,original record
+original,REC-23e418b27160d37647a5,CT-F-RI-CITED,citation forward,2026-12-09,RPT-732179003f0046b81392,1,1,first ID in ledger order,original record
+original,REC-f3c5b60065567aedb71b,CT-F-RI-CITED,citation forward,2026-12-09,RPT-91aed7a9ae0a9055849f,1,1,first ID in ledger order,original record
+original,REC-e50eaad0e41af81df1f2,CT-F-RI-CITED,citation forward,2026-12-09,RPT-b53cb1591cd8f784429f,1,1,first ID in ledger order,original record
+original,REC-4d0684d664d43102e59c,CT-F-RI-CITED,citation forward,2026-12-09,RPT-c5a26f23bf0506e74fcb,1,1,first ID in ledger order,original record
+original,REC-a2f252e4ef5445b52352,CT-F-RI-CITED,citation forward,2026-12-09,RPT-54c0df2bae6e7dd0f3b4,1,1,first ID in ledger order,original record
+original,REC-9bbcad9794f3bdda7353,CT-F-RI-CITED,citation forward,2026-12-09,RPT-83919874f75b537f73f0,1,1,first ID in ledger order,original record
+original,REC-82e4a1c93afb34cea6e9,CT-F-RI-CITED,citation forward,2026-12-09,RPT-fd6ba33ee838c0ddbbdb,1,1,first ID in ledger order,original record
+original,REC-f6f4a49d00e5b12705f5,CT-F-RI-CITED,citation forward,2026-12-09,RPT-e01a33118b4b45447f2a,1,1,first ID in ledger order,original record
+original,REC-02e43d536a9106f58155,CT-F-RI-CITED,citation forward,2026-12-09,RPT-548d2abbdbd2a6f1018d,1,1,first ID in ledger order,original record
+original,REC-7c1ba40e8fa5fdf65d26,CT-F-RI-CITED,citation forward,2026-12-09,RPT-788eafc3c93f74714767,1,1,first ID in ledger order,original record
+original,REC-34cd123d58d48b47f9d3,CT-F-RI-CITED,citation forward,2026-12-09,RPT-67eff704fb54eb1adb96,1,1,first ID in ledger order,original record
+original,REC-893510dccfe9ad5aced6,CT-F-RI-CITED,citation forward,2026-12-09,RPT-14796eb3df3568dde442,1,1,first ID in ledger order,original record
+original,REC-018d616c02edb7cd9e6a,CT-F-RI-CITED,citation forward,2026-12-09,RPT-1809b5609820c6d0cffe,1,1,first ID in ledger order,original record
+original,REC-ca8da4ceb570f89ccc8e,CT-F-RI-CITED,citation forward,2026-12-09,RPT-1e302513fda0da8f0576,1,1,first ID in ledger order,original record
+original,REC-84743336b55325386bba,CT-F-RI-CITED,citation forward,2026-12-09,RPT-058187d05c4bf09bcd11,1,1,first ID in ledger order,original record
+original,REC-11c478e764f4f2354372,CT-F-RI-CITED,citation forward,2026-12-09,RPT-a4d9866362143706eb3f,1,1,first ID in ledger order,original record
+original,REC-08b2c42d2eddf2ac0078,CT-F-RI-CITED,citation forward,2026-12-09,RPT-febc36d9d43d33a130bc,1,1,first ID in ledger order,original record
+original,REC-fc06810102acd99a8f3c,CT-F-RI-CITED,citation forward,2026-12-09,RPT-d07629ffad9dbde187e3,1,1,first ID in ledger order,original record
+original,REC-a5e093de17ba0bbee9e4,CT-F-RI-CITED,citation forward,2026-12-09,RPT-c21473325e15ff43542e,1,1,first ID in ledger order,original record
+original,REC-1e77e54675efa5149aa8,CT-F-RI-CITED,citation forward,2026-12-09,RPT-46918eb2876c291a9e80,1,1,first ID in ledger order,original record
+original,REC-d56a96ed4b56995dc6cc,CT-F-RI-CITED,citation forward,2026-12-09,RPT-02c0e352b5bca8518534,1,1,first ID in ledger order,original record
+original,REC-511326a3da1a3437e905,CT-F-RI-CITED,citation forward,2026-12-09,RPT-09668c72005450f872a0,1,1,first ID in ledger order,original record
+original,REC-e682a7eb45ffba6ed8c8,CT-F-RI-CITED,citation forward,2026-12-09,RPT-7b624cfa9d7925eabc15,1,1,first ID in ledger order,original record
+original,REC-f313a8a4a6b56904af94,CT-F-RI-CITED,citation forward,2026-12-09,RPT-094928fb526615006925,1,0,additional link,original record
+original,REC-ffa11aa2a09dd96a2220,CT-F-RI-CITED,citation forward,2026-12-09,RPT-a5b80d36cda01141e732,1,1,first ID in ledger order,original record
+original,REC-61607e95b9145c617dd0,CT-F-RI-CITED,citation forward,2026-12-09,RPT-27fb00b3708b7895d318,1,1,first ID in ledger order,original record
+original,REC-cf8b0cbaecf1fac9e5f0,CT-F-RI-CITED,citation forward,2026-12-09,RPT-1624a82db7286bc973fc,1,1,first ID in ledger order,original record
+original,REC-8a3f656cba7631f0b784,CT-F-RI-CITED,citation forward,2026-12-09,RPT-1c1dbd0b505b49f2be86,1,1,first ID in ledger order,original record
+original,REC-6687b5eaf5db7ebc174f,CT-F-RI-CITED,citation forward,2026-12-09,RPT-0d6263eca474fbaa9f95,1,1,first ID in ledger order,original record
+original,REC-81169ef845ba1f0924b1,CT-F-RI-CITED,citation forward,2026-12-09,RPT-388aaead150693b5cca6,1,1,first ID in ledger order,original record
+original,REC-8376e0577a3b7205b7ea,CT-F-RI-CITED,citation forward,2026-12-09,RPT-89c339a3f999c0124a88,1,1,first ID in ledger order,original record
+original,REC-a031fb513c13fb248d70,CT-F-RI-CITED,citation forward,2026-12-09,RPT-f47f73ca66c14cfafb93,1,1,first ID in ledger order,original record
+original,REC-caabac369e4e03ec7ecf,CT-F-RI-CITED,citation forward,2026-12-09,RPT-8bb9824283dbc2638725,1,1,first ID in ledger order,original record
+original,REC-464c818a4d46c9039e8a,CT-F-RI-CITED,citation forward,2026-12-09,RPT-a402997102689e0a4d78,1,1,first ID in ledger order,original record
+original,REC-1554cdff8fa633a6cab2,CT-F-RI-CITED,citation forward,2026-12-09,RPT-01e5873aecdde63ed58e,1,1,first ID in ledger order,original record
+original,REC-e1ac2132bbc8eaaee0a0,CT-F-RI-CITED,citation forward,2026-12-09,RPT-44d14994ed7f86fd79c0,1,1,first ID in ledger order,original record
+original,REC-ecd9eb201bac4eee5467,CT-F-RI-CITED,citation forward,2026-12-09,RPT-651462082cff2757f3f8,1,1,first ID in ledger order,original record
+original,REC-f8f632788ee7feee8329,CT-F-RI-CITED,citation forward,2026-12-09,RPT-7900b4a50603fc3870f0,1,1,first ID in ledger order,original record
+original,REC-89a15529fe3212bc01d8,CT-F-RI-CITED,citation forward,2026-12-09,RPT-61eac5a7001901ba4e74,1,1,first ID in ledger order,original record
+original,REC-a176166e3a02a99b11b8,CT-F-RI-CITED,citation forward,2026-12-09,RPT-1df4589717f5ac48a1cb,1,1,first ID in ledger order,original record
+original,REC-900c31950622db29b400,CT-F-RI-CITED,citation forward,2026-12-09,RPT-7835504c900c8f34b7b2,1,1,first ID in ledger order,original record
+original,REC-125c4693da17ba7d26b4,CT-F-RI-CITED,citation forward,2026-12-09,RPT-3a209fcc788320e802bd,1,1,first ID in ledger order,original record
+original,REC-72ad4e8536e343f99d18,CT-F-RI-CITED,citation forward,2026-12-09,RPT-21053065d9d1d758a46f,1,1,first ID in ledger order,original record
+original,REC-cb60200ad342e47777e4,CT-F-RI-CITED,citation forward,2026-12-09,RPT-e979bbc870c13ba9d51c,1,1,first ID in ledger order,original record
+original,REC-a6ffc56615d0a1022c15,CT-F-RI-CITED,citation forward,2026-12-09,RPT-210a2d95600d3dada984,1,1,first ID in ledger order,original record
+original,REC-7cce0ea8f64c29761567,CT-F-RI-CITED,citation forward,2026-12-09,RPT-2000a09753971398cfab,1,1,first ID in ledger order,original record
+original,REC-bed96db9584bcc108f1b,CT-F-RI-CITED,citation forward,2026-12-09,RPT-1f3ddb06aacbdd9b78cb,1,1,first ID in ledger order,original record
+original,REC-dee3c644d5381b12c8b8,CT-F-RI-CITED,citation forward,2026-12-09,RPT-b00c28c5677595da8ae5,1,1,first ID in ledger order,original record
+original,REC-5e93c4a0f01fc1f7839b,CT-F-RI-CITED,citation forward,2026-12-09,RPT-86cf83287f1ebadfd803,1,1,first ID in ledger order,original record
+original,REC-37be2e69d226cc4ff993,CT-F-RI-CITED,citation forward,2026-12-09,RPT-8bd1e5b8be3d68ef41c1,1,0,additional link,original record
+original,REC-ba25316fb6b0f9432a19,CT-F-RI-CITED,citation forward,2026-12-09,RPT-6b47f30246d421b4b921,1,1,first ID in ledger order,original record
+original,REC-a91492ea8f738347d7f6,CT-F-RI-CITED,citation forward,2026-12-09,RPT-11425648e0a525e7314f,1,1,first ID in ledger order,original record
+original,REC-2ab224aab644bb562359,CT-F-RI-CITED,citation forward,2026-12-09,RPT-86213310992685acc135,1,1,first ID in ledger order,original record
+original,REC-ee9f99f2b36501e6d98b,CT-F-RI-CITED,citation forward,2026-12-09,RPT-ce77a7a3fbdb6e41c68a,1,1,first ID in ledger order,original record
+original,REC-12194ca6384abd0be39d,CT-F-RI-CITED,citation forward,2026-12-09,RPT-b6460a69b0750a6af5ec,1,1,first ID in ledger order,original record
+original,REC-49a69da52ddd21671181,CT-F-RI-CITED,citation forward,2026-12-09,RPT-cd17430d65e9e57661fa,1,1,first ID in ledger order,original record
+original,REC-e87e5c49317f423731a2,CT-F-RI-CITED,citation forward,2026-12-09,RPT-7b0eefa9e3dcf328a3af,1,1,first ID in ledger order,original record
+original,REC-df9aa592351ad7e038ab,CT-F-RI-CITED,citation forward,2026-12-09,RPT-a8351f6aae93d34e0336,1,1,first ID in ledger order,original record
+original,REC-b8a8611cf5eaadd16003,CT-F-RI-CITED,citation forward,2026-12-09,RPT-4a897756c2513868b023,1,1,first ID in ledger order,original record
+original,REC-7542dbe124c06d9400de,CT-F-RI-CITED,citation forward,2026-12-09,RPT-53e2e14220c9cdb38a81,1,1,first ID in ledger order,original record
+original,REC-d6af866bdfc7026879b0,CT-F-RI-CITED,citation forward,2026-12-09,RPT-aea35b3b8077be94478d,1,1,first ID in ledger order,original record
+original,REC-667aea9ff577722d8736,CT-F-RI-CITED,citation forward,2026-12-09,RPT-4f0c5ebf48cefd85862a,1,1,first ID in ledger order,original record
+original,REC-065bb913696bc6225666,CT-F-RI-CITED,citation forward,2026-12-09,RPT-24ab404b9b236135ee10,1,1,first ID in ledger order,original record
+original,REC-03af1b94a44c1007b169,CT-F-RI-CITED,citation forward,2026-12-09,RPT-f62eedf0e51eaf9fa3fa,1,1,first ID in ledger order,original record
+original,REC-1c3f78ffd9441cbeebf5,CT-F-RI-NEW,citation forward,2026-12-09,RPT-7f020cacd80e61d1c166,1,1,first ID in ledger order,original record
+original,REC-50b56e92c47ebc4b19a1,CT-F-RI-NEW,citation forward,2026-12-09,RPT-1349eb066d8bea01f579,1,1,first ID in ledger order,original record
+original,REC-74836a85bb0cc8304827,CT-F-RI-NEW,citation forward,2026-12-09,RPT-e242d57f833752a47980,1,1,first ID in ledger order,original record
+original,REC-92ef9478553a00aac74e,CT-F-RI-NEW,citation forward,2026-12-09,RPT-4278b3a2d8abf733abc0,1,1,first ID in ledger order,original record
+original,REC-f43943aabd18eee189fe,CT-F-RI-NEW,citation forward,2026-12-09,RPT-fa1cbc073f45a9c86d23,1,1,first ID in ledger order,original record
+original,REC-e602bfc5d6489bc9cc35,CT-F-RI-NEW,citation forward,2026-12-09,RPT-16ca0356d6f9b8429f83,1,1,first ID in ledger order,original record
+original,REC-cafd4160f03e198dcfb4,CT-F-RI-NEW,citation forward,2026-12-09,RPT-f36cc5b58e15454563ea,1,1,first ID in ledger order,original record
+original,REC-0f499bd0653ad693c44e,CT-F-RI-NEW,citation forward,2026-12-09,RPT-78bbfd055a204364c1f2,1,1,first ID in ledger order,original record
+original,REC-7cf07b053644178017ad,CT-F-RI-NEW,citation forward,2026-12-09,RPT-bd337da165ace9539f42,1,1,first ID in ledger order,original record
+original,REC-29549f36d2d754394677,CT-F-RI-NEW,citation forward,2026-12-09,RPT-be1693cc7122b061d6db,1,1,first ID in ledger order,original record
+original,REC-78c3910751b508d8f5b0,CT-F-RI-NEW,citation forward,2026-12-09,RPT-5c060555566999495943,1,1,first ID in ledger order,original record
+original,REC-f6b0c9554da8cf006049,CT-F-RI-NEW,citation forward,2026-12-09,RPT-265d0700831256da3eef,1,1,first ID in ledger order,original record
+original,REC-7f47b50aa1905779ada3,CT-F-RI-NEW,citation forward,2026-12-09,RPT-a557d296b698b0940b61,1,1,first ID in ledger order,original record
+original,REC-1e13d8ca5f414a56e9aa,CT-F-RI-NEW,citation forward,2026-12-09,RPT-6c422869b616970f792f,1,1,first ID in ledger order,original record
+original,REC-1f98384828173ea6b20c,CT-F-RI-NEW,citation forward,2026-12-09,RPT-a7d96a48cb7e63ee3021,1,1,first ID in ledger order,original record
+original,REC-b1c8e2c697a1f4fed2ac,CT-F-RI-NEW,citation forward,2026-12-09,RPT-5dd21b5e1de636e50915,1,1,first ID in ledger order,original record
+original,REC-a466e2133211c27e68bc,CT-F-RI-NEW,citation forward,2026-12-09,RPT-207a2245f1ca9ba7e501,1,1,first ID in ledger order,original record
+original,REC-dddb5f11f45f22e7dfe8,CT-F-RI-NEW,citation forward,2026-12-09,RPT-b3974064120d5521f44c,1,1,first ID in ledger order,original record
+original,REC-3a2acd446f63ac151218,CT-F-RI-NEW,citation forward,2026-12-09,RPT-35a47685a659df2187ba,1,1,first ID in ledger order,original record
+original,REC-37f89aaf2d8899651274,CT-F-RI-NEW,citation forward,2026-12-09,RPT-57be21d877988872596d,1,1,first ID in ledger order,original record
+original,REC-32fb5f5a9388b4250d24,CT-F-RI-NEW,citation forward,2026-12-09,RPT-0e81839049b3d87f7953,1,1,first ID in ledger order,original record
+original,REC-883e86000541acaa02eb,CT-F-RI-NEW,citation forward,2026-12-09,RPT-4cc6f219b23001262750,1,1,first ID in ledger order,original record
+original,REC-dc6ecb5fd4991fb50138,CT-F-RI-NEW,citation forward,2026-12-09,RPT-90a6d3bacc5bf5e309f1,1,1,first ID in ledger order,original record
+original,REC-98af8774e13e47ed9592,CT-F-RI-NEW,citation forward,2026-12-09,RPT-3ef9d7ac7c152d2aece7,1,1,first ID in ledger order,original record
+original,REC-4258989f9f0e52d0d893,CT-F-RI-NEW,citation forward,2026-12-09,RPT-83c721b7110fc860a9e7,1,1,first ID in ledger order,original record
+original,REC-58649e1b5231812660fd,CT-F-RI-NEW,citation forward,2026-12-09,RPT-61dce1cdf0f53a5a3f92,1,1,first ID in ledger order,original record
+original,REC-745db840d72dcc1d14cf,CT-F-RI-NEW,citation forward,2026-12-09,RPT-bfb5cc0885173437bb35,1,1,first ID in ledger order,original record
+original,REC-0e9ebe86c90511d0b0a9,CT-F-RI-NEW,citation forward,2026-12-09,RPT-8c8b0792df9c89314a15,1,1,first ID in ledger order,original record
+original,REC-ad17315ad40c14f4f4c6,CT-F-RI-NEW,citation forward,2026-12-09,RPT-edd15b1565ddea96513f,1,1,first ID in ledger order,original record
+original,REC-2e89fecd1ca41f0e73f2,CT-F-RI-NEW,citation forward,2026-12-09,RPT-b801be28061cfcdfd249,1,1,first ID in ledger order,original record
+original,REC-893437caa0224036747e,CT-F-RI-NEW,citation forward,2026-12-09,RPT-84a439a1daf0751cad52,1,1,first ID in ledger order,original record
+original,REC-0e3817c5d4b783980993,CT-F-RI-NEW,citation forward,2026-12-09,RPT-9cac22414807f63b3e7c,1,1,first ID in ledger order,original record
+original,REC-9df496ea189b02f6c04a,CT-F-RI-NEW,citation forward,2026-12-09,RPT-2da123e29e6a26fb4c3f,1,1,first ID in ledger order,original record
+original,REC-fa401a92572f8fcbe571,CT-F-RI-NEW,citation forward,2026-12-09,RPT-59e862577bd0270ba227,1,1,first ID in ledger order,original record
+original,REC-24a75e4afa0f3f06def7,CT-F-RI-NEW,citation forward,2026-12-09,RPT-d1560d60a4c83fa719eb,1,1,first ID in ledger order,original record
+original,REC-ce0fdf956cdfee9f29c8,CT-F-RI-NEW,citation forward,2026-12-09,RPT-35f93c40290a5dcc3ba4,1,1,first ID in ledger order,original record
+original,REC-00135035e34c550063e7,CT-F-RI-NEW,citation forward,2026-12-09,RPT-c93712c833fb4ef703cb,1,1,first ID in ledger order,original record
+original,REC-049879e1dcaa0bc9b606,CT-F-RI-NEW,citation forward,2026-12-09,RPT-779ce0b320d1b51e5850,1,1,first ID in ledger order,original record
+original,REC-f299e23243fcb6ffae5a,CT-F-RI-NEW,citation forward,2026-12-09,RPT-3feb02d25b4e991dd701,1,1,first ID in ledger order,original record
+original,REC-36863d21c03167420f84,CT-F-RI-NEW,citation forward,2026-12-09,RPT-1efe21bdd9f157298922,1,1,first ID in ledger order,original record
+original,REC-6779558648b616f01543,CT-F-RI-NEW,citation forward,2026-12-09,RPT-b3c0adf3b0027156de62,1,1,first ID in ledger order,original record
+original,REC-e685cda92119f4c0a24c,CT-F-RI-NEW,citation forward,2026-12-09,RPT-7f4842e9d8899a0bce74,1,1,first ID in ledger order,original record
+original,REC-efd3998cbebfa5c4db42,CT-F-RI-NEW,citation forward,2026-12-09,RPT-8f5a16b9eee0d943d387,1,1,first ID in ledger order,original record
+original,REC-35253d466d4d582a923c,CT-F-RI-NEW,citation forward,2026-12-09,RPT-d6172a7550d4fbfc99d1,1,1,first ID in ledger order,original record
+original,REC-ff50c5e2f938c1f201c5,CT-F-RI-NEW,citation forward,2026-12-09,RPT-c1da6bf4cb5ef602b3e8,1,1,first ID in ledger order,original record
+original,REC-35e642471bafc8152976,CT-F-RI-NEW,citation forward,2026-12-09,RPT-c3f58c3a29e91e5c84ca,1,1,first ID in ledger order,original record
+original,REC-bec442b671554fe7308f,CT-F-RI-NEW,citation forward,2026-12-09,RPT-b40311457a1bbc3a3b75,1,1,first ID in ledger order,original record
+original,REC-8128235fd3e29fcfef87,CT-F-RI-NEW,citation forward,2026-12-09,RPT-68c80d7ac74072b7cf41,1,1,first ID in ledger order,original record
+original,REC-ee827deb52c3940e8815,CT-F-RI-NEW,citation forward,2026-12-09,RPT-7268f11272131a200945,1,1,first ID in ledger order,original record
+original,REC-67841e8803e144bd8a49,CT-F-RI-NEW,citation forward,2026-12-09,RPT-10caf499ca70b532bd35,1,1,first ID in ledger order,original record
+original,REC-33cc962dbbf5091621e6,CT-F-RI-NEW,citation forward,2026-12-09,RPT-e475080b4b15f80d3c16,1,1,first ID in ledger order,original record
+original,REC-3fd6f288db2ceea01d9e,CT-F-RI-NEW,citation forward,2026-12-09,RPT-a35d4ab57a0a22bfd9d6,1,1,first ID in ledger order,original record
+original,REC-7aec3109d701543fd207,CT-F-RI-NEW,citation forward,2026-12-09,RPT-2bf760b657f6a534fbaa,1,1,first ID in ledger order,original record
+original,REC-0fcf8ba672eeeb7bc9a6,CT-F-RI-NEW,citation forward,2026-12-09,RPT-4d48eb25f7ff99ab5ee6,1,1,first ID in ledger order,original record
+original,REC-83a8212e31df0795b239,CT-F-RI-NEW,citation forward,2026-12-09,RPT-6e8f568b107bdcc9e54d,1,1,first ID in ledger order,original record
+original,REC-1cae4b4e6196c5810964,CT-F-RI-NEW,citation forward,2026-12-09,RPT-ec227c4ef69cbefe795c,1,1,first ID in ledger order,original record
+original,REC-dcd4bb9046baf6cd37ff,CT-F-RI-NEW,citation forward,2026-12-09,RPT-48f10501ee2c79b00044,1,1,first ID in ledger order,original record
+original,REC-5be655c1d3b8aa7a1293,CT-F-RI-NEW,citation forward,2026-12-09,RPT-e846dcc0d90c4ddee26a,1,1,first ID in ledger order,original record
+original,REC-edaa365bdcd47800a2d9,CT-F-RI-NEW,citation forward,2026-12-09,RPT-82b71cd52a1b0b4b365d,1,1,first ID in ledger order,original record
+original,REC-552be8021b0a854c02ff,CT-F-RI-NEW,citation forward,2026-12-09,RPT-dc52af4e87ea134613b6,1,1,first ID in ledger order,original record
+original,REC-2c22e9097b011f993b46,CT-F-RI-NEW,citation forward,2026-12-09,RPT-367f20921a424cde2b3d,1,1,first ID in ledger order,original record
+original,REC-e5dde042a613b0b3ec13,CT-F-RI-NEW,citation forward,2026-12-09,RPT-19cf23f10b3e229cf5ab,1,1,first ID in ledger order,original record
+original,REC-fc0222994bf47655259c,CT-F-RI-NEW,citation forward,2026-12-09,RPT-b5f05e886d39373ac57d,1,1,first ID in ledger order,original record
+original,REC-4e2a14622e216a7ac89a,CT-F-RI-NEW,citation forward,2026-12-09,RPT-5347a5fd97bd2e8eb955,1,1,first ID in ledger order,original record
+original,REC-45d04cfdf1dc45e9bb66,CT-F-RI-NEW,citation forward,2026-12-09,RPT-a4033b26f61289159ad2,1,1,first ID in ledger order,original record
+original,REC-daae73c4b21f2d1407e8,CT-F-RI-NEW,citation forward,2026-12-09,RPT-b644feec3097670dcb24,1,1,first ID in ledger order,original record
+original,REC-0ff286e2485994e46905,CT-F-RI-NEW,citation forward,2026-12-09,RPT-6b4abd97e334ca12871c,1,1,first ID in ledger order,original record
+original,REC-6fa18c429f2ece989e42,CT-F-RI-NEW,citation forward,2026-12-09,RPT-cc3857cb6c44cd4979a6,1,1,first ID in ledger order,original record
+original,REC-cc5452d52cd33666a023,CT-F-RI-NEW,citation forward,2026-12-09,RPT-5256199a148158d825f6,1,1,first ID in ledger order,original record
+original,REC-fe3d43ec5a017525ebc8,CT-F-RI-NEW,citation forward,2026-12-09,RPT-b0aa14b602dd89c76b96,1,1,first ID in ledger order,original record
+original,REC-6d6f106269c5869d1932,CT-F-RI-NEW,citation forward,2026-12-09,RPT-bc3e454c6f4e74d74bc0,1,1,first ID in ledger order,original record
+original,REC-7abbc4f049ff45a27da1,CT-F-RI-NEW,citation forward,2026-12-09,RPT-248cc90023670fb00e60,1,1,first ID in ledger order,original record
+original,REC-71792f5d5df7480671a5,CT-F-RI-NEW,citation forward,2026-12-09,RPT-b5b6610f47e6903252ce,1,1,first ID in ledger order,original record
+original,REC-0d0b06f48f57f9daf6b0,CT-F-RI-NEW,citation forward,2026-12-09,RPT-4860cfbf0aac37d2446b,1,1,first ID in ledger order,original record
+original,REC-fb6fba81c387f685ee42,CT-F-RI-NEW,citation forward,2026-12-09,RPT-0a0ecdbff2e025fb3ba0,1,1,first ID in ledger order,original record
+original,REC-c81a502c6bb52ec7d992,CT-F-RI-NEW,citation forward,2026-12-09,RPT-651b2230f251885f90c4,1,1,first ID in ledger order,original record
+original,REC-9c162e56a871bca65642,CT-F-RI-NEW,citation forward,2026-12-09,RPT-7db5b73a04ef87e541f9,1,1,first ID in ledger order,original record
+original,REC-9b038311fb90111baa33,CT-F-RI-NEW,citation forward,2026-12-09,RPT-85cb4ea7002265184a12,1,1,first ID in ledger order,original record
+original,REC-9c139bdb7365bea4552e,CT-F-RI-NEW,citation forward,2026-12-09,RPT-9edc93aa15f82edc5e14,1,1,first ID in ledger order,original record
+original,REC-8f8aabeea8fec535b7e9,CT-F-RI-NEW,citation forward,2026-12-09,RPT-7f4aac7ee6c74ebbccfb,1,1,first ID in ledger order,original record
+original,REC-9f977ff133df3931183b,CT-F-RI-NEW,citation forward,2026-12-09,RPT-11d2203d9fec5359cf4d,1,1,first ID in ledger order,original record
+original,REC-f568a689451d0d7048b4,CT-F-RI-NEW,citation forward,2026-12-09,RPT-718aabe87e9adbadbd49,1,1,first ID in ledger order,original record
+original,REC-25778d10b7609bcdd116,CT-F-RI-NEW,citation forward,2026-12-09,RPT-71963288de2d58fc75ac,1,1,first ID in ledger order,original record
+original,REC-5561439eb6b104a714ad,CT-F-RI-NEW,citation forward,2026-12-09,RPT-d18f31aa5b5e6a31719c,1,1,first ID in ledger order,original record
+original,REC-2f4c1008367aae1920e2,CT-F-RI-NEW,citation forward,2026-12-09,RPT-34c8cdbf6374a0ffbeb7,1,1,first ID in ledger order,original record
+original,REC-17cf950128a39c727703,CT-F-RI-NEW,citation forward,2026-12-09,RPT-ba9a713e205b22b25b05,1,1,first ID in ledger order,original record
+original,REC-8e63e6dc6127b2fc1b6a,CT-F-RI-NEW,citation forward,2026-12-09,RPT-281590656ead4cc71584,1,1,first ID in ledger order,original record
+original,REC-8b802fb8acfbb0acc827,CT-F-RI-NEW,citation forward,2026-12-09,RPT-d6ab1a784bb589245d8b,1,1,first ID in ledger order,original record
+original,REC-147d75e9d506d9b1dd78,CT-F-RI-NEW,citation forward,2026-12-09,RPT-336effb8e755862ed32c,1,1,first ID in ledger order,original record
+original,REC-4c4256bdfd9f95a2dd44,CT-F-RI-NEW,citation forward,2026-12-09,RPT-981bf1cf31b233e2f2c7,1,1,first ID in ledger order,original record
+original,REC-61462b2d8a9b7c4828d9,CT-F-RI-NEW,citation forward,2026-12-09,RPT-8c6d31d0aa08f6ef5f9a,1,1,first ID in ledger order,original record
+original,REC-e3d136aaca57ba09529b,CT-F-RI-NEW,citation forward,2026-12-09,RPT-09bcfa55a9dd9d673485,1,1,first ID in ledger order,original record
+original,REC-f1a4fba850d3dd2692e1,CT-F-RI-NEW,citation forward,2026-12-09,RPT-b351c130edeb7c7ed3dd,1,1,first ID in ledger order,original record
+original,REC-b188baa59c2aeb50a0d9,CT-F-RI-NEW,citation forward,2026-12-09,RPT-23d504536879054d9e9e,1,1,first ID in ledger order,original record
+original,REC-7532c23a90746c5dca67,CT-F-RI-NEW,citation forward,2026-12-09,RPT-034a4c710d2985bcd239,1,1,first ID in ledger order,original record
+original,REC-cde6ded0a63fc8ce8b8a,CT-F-RI-NEW,citation forward,2026-12-09,RPT-056e83a7b25e4e9b77b5,1,1,first ID in ledger order,original record
+original,REC-60e856392c64a874fbdd,CT-F-RI-NEW,citation forward,2026-12-09,RPT-8bcdaeadf00f37c79e05,1,1,first ID in ledger order,original record
+original,REC-7fb389a6b1f4e5a4f3b9,CT-F-RI-NEW,citation forward,2026-12-09,RPT-fbd90c13fec2c113a6b5,1,1,first ID in ledger order,original record
+original,REC-56ffa9979df97fafcf1a,CT-F-RI-NEW,citation forward,2026-12-09,RPT-e7a01f4cb157a8dac66f,1,1,first ID in ledger order,original record
+original,REC-8eb5b338ef7721bd5488,CT-F-RI-NEW,citation forward,2026-12-09,RPT-202b68163482f9fb6f4f,1,1,first ID in ledger order,original record
+original,REC-99185a0ff33dfea90928,CT-F-DW-NEW,citation forward,2026-12-09,RPT-8d654bd8d6dd15d9024a,1,1,first ID in ledger order,original record
+original,REC-038d963dd357de367050,CT-F-DW-NEW,citation forward,2026-12-09,RPT-8bbbf87d2b3b520be10b,1,1,first ID in ledger order,original record
+original,REC-179b70b1dd700adeb7a6,CT-F-DW-NEW,citation forward,2026-12-09,RPT-2480ee26fe86f1ce64b9,1,1,first ID in ledger order,original record
+original,REC-4a8ee3a51ddba69888fd,CT-F-DW-NEW,citation forward,2026-12-09,RPT-18d7de85ff89be600dc6,1,1,first ID in ledger order,original record
+original,REC-77dae17a46acbbe49dc5,CT-F-DW-NEW,citation forward,2026-12-09,RPT-0e6452e79079b5490602,1,1,first ID in ledger order,original record
+original,REC-d370660d8b636d21ed5d,CT-F-DW-NEW,citation forward,2026-12-09,RPT-9aaaf0ab9db79cc737e8,1,1,first ID in ledger order,original record
+original,REC-49f6bcf2c946d30d296e,CT-F-DW-NEW,citation forward,2026-12-09,RPT-138e7c1d92607ae86953,1,1,first ID in ledger order,original record
+original,REC-20c0896e64f278550a74,CT-F-DW-NEW,citation forward,2026-12-09,RPT-78a032702b15cce7b93c,1,1,first ID in ledger order,original record
+original,REC-f407cf6e29f1f4d821fd,CT-F-DW-NEW,citation forward,2026-12-09,RPT-09aca50b2c2b43425de6,1,1,first ID in ledger order,original record
+original,REC-5a0f2cb13093e1eaf15e,CT-F-DW-NEW,citation forward,2026-12-09,RPT-3b2e0d09da8f6031b210,1,1,first ID in ledger order,original record
+original,REC-c7143444863b22d95a82,CT-F-DW-NEW,citation forward,2026-12-09,RPT-33aee4e3b1056de9eccc,1,1,first ID in ledger order,original record
+original,REC-97d3876436619e917336,CT-F-DW-NEW,citation forward,2026-12-09,RPT-84a439a1daf0751cad52,1,0,additional link,original record
+original,REC-0e9a17fdabead1b14cf9,CT-F-DW-NEW,citation forward,2026-12-09,RPT-cb8a78e90eff78ebe4df,1,1,first ID in ledger order,original record
+original,REC-385b5a581058b484c15e,CT-F-DW-NEW,citation forward,2026-12-09,RPT-c93712c833fb4ef703cb,1,0,additional link,original record
+original,REC-e06979157a747f48151f,CT-F-DW-NEW,citation forward,2026-12-09,RPT-72379585eb2c91b108ca,1,1,first ID in ledger order,original record
+original,REC-97c5482752def810ce36,CT-F-DW-NEW,citation forward,2026-12-09,RPT-abe5866dd61022dd0880,1,1,first ID in ledger order,original record
+original,REC-061ab92b244dcb804ebc,CT-F-DW-NEW,citation forward,2026-12-09,RPT-8bed39fe780ee13dbf1a,1,1,first ID in ledger order,original record
+original,REC-8d6e9bc7c84c3d212060,CT-F-DW-NEW,citation forward,2026-12-09,RPT-bae5525beddb445b5e38,1,1,first ID in ledger order,original record
+original,REC-d6b159c375779f8a8d41,CT-F-DW-NEW,citation forward,2026-12-09,RPT-2725352b54688ba4d012,1,1,first ID in ledger order,original record
+original,REC-11a95de689e09f001b42,CT-F-DW-NEW,citation forward,2026-12-09,RPT-bead8170e8897af74ae7,1,1,first ID in ledger order,original record
+original,REC-1bad073e34d594e38bd2,CT-F-DW-NEW,citation forward,2026-12-09,RPT-be2102e9d7aa218ee7dc,1,1,first ID in ledger order,original record
+original,REC-12b3bebc7b9806d7baa4,CT-F-DW-NEW,citation forward,2026-12-09,RPT-0340d6424564d84b7d66,1,1,first ID in ledger order,original record
+original,REC-70b9ee80eff295b55876,CT-F-DW-NEW,citation forward,2026-12-09,RPT-a2a155b1862a7c9e5f31,1,1,first ID in ledger order,original record
+original,REC-c72e83a5105328ca8c36,CT-F-DW-NEW,citation forward,2026-12-09,RPT-4ba8ff180113793e7809,1,1,first ID in ledger order,original record
+original,REC-3e122ea34eda59e8be49,CT-F-DW-NEW,citation forward,2026-12-09,RPT-b3afc910c82db3b3596b,1,0,additional link,original record
+original,REC-3ac7d1a129950aaa68c4,CT-F-DW-NEW,citation forward,2026-12-09,RPT-53639b3a27ab991ad728,1,1,first ID in ledger order,original record
+original,REC-51256a2c49c29222f02a,CT-F-DW-NEW,citation forward,2026-12-09,RPT-b0fed7cd3767a9a24fa0,1,1,first ID in ledger order,original record
+original,REC-5249893eec1a7ae60320,CT-F-DW-NEW,citation forward,2026-12-09,RPT-ac9f3195c8839c91fd04,1,1,first ID in ledger order,original record
+original,REC-60d3b38e29fefdc30194,CT-F-DW-NEW,citation forward,2026-12-09,RPT-2450b41f3b74504e2879,1,1,first ID in ledger order,original record
+original,REC-5b3acb9f8711a895e273,CT-F-DW-NEW,citation forward,2026-12-09,RPT-ccaaff1823094749601e,1,1,first ID in ledger order,original record
+original,REC-fa62c321c5dbc6235a24,CT-F-DW-NEW,citation forward,2026-12-09,RPT-d2b4da4d23f2962a9860,1,1,first ID in ledger order,original record
+original,REC-14e2e5be0d798eea09b0,CT-F-DW-NEW,citation forward,2026-12-09,RPT-1f4ef5e05ec557779fbb,1,1,first ID in ledger order,original record
+original,REC-82c53ee3a7c3d22de11f,CT-F-DW-NEW,citation forward,2026-12-09,RPT-07fddf8935653180319a,1,1,first ID in ledger order,original record
+original,REC-e48e9015574ba2159a71,CT-F-DW-NEW,citation forward,2026-12-09,RPT-cb0dfbea173c3e844fe3,1,1,first ID in ledger order,original record
+original,REC-738e6a9ac37fb6522015,CT-F-DW-NEW,citation forward,2026-12-09,RPT-f91eac2b35b4b65d82d6,1,1,first ID in ledger order,original record
+original,REC-a08d3c9a416b49b3e33b,CT-F-DW-NEW,citation forward,2026-12-09,RPT-9443f2621618443e1b0c,1,1,first ID in ledger order,original record
+original,REC-46e74a94721f4f86e700,CT-F-DW-NEW,citation forward,2026-12-09,RPT-0de1427947889c8bab41,1,0,additional link,original record
+original,REC-4e951205043ae74505c8,CT-F-DW-NEW,citation forward,2026-12-09,RPT-2d1a31bfefbc81685965,1,1,first ID in ledger order,original record
+original,REC-de236c3e9e06c5b3f6b6,CT-F-DW-NEW,citation forward,2026-12-09,RPT-1dddff694006aa44e2bf,1,1,first ID in ledger order,original record
+original,REC-c529e2c9dd9c61421af3,CT-F-DW-NEW,citation forward,2026-12-09,RPT-1fa5bbf754dd95b42e34,1,0,additional link,original record
+original,REC-f4f80f8084f6dd78b39d,CT-F-DW-NEW,citation forward,2026-12-09,RPT-f096d6dd9900e8a691d5,1,0,additional link,original record
+original,REC-28b72e8ca238af7c63b4,CT-F-DW-NEW,citation forward,2026-12-09,RPT-065ac8adef54b80c8b69,1,1,first ID in ledger order,original record
+original,REC-c942b50bd7c263086d7e,CT-F-DW-NEW,citation forward,2026-12-09,RPT-d6b4f5e1cdc32d1b9cc4,1,1,first ID in ledger order,original record
+original,REC-c7babf4c3e146cf63639,CT-F-DW-NEW,citation forward,2026-12-09,RPT-37855b804b9bff3049f3,1,1,first ID in ledger order,original record
+original,REC-3f65d193335c3d0d5077,CT-F-DW-NEW,citation forward,2026-12-09,RPT-4832bc3716d7b283da17,1,1,first ID in ledger order,original record
+original,REC-25e40bee382143e452f1,CT-F-DW-NEW,citation forward,2026-12-09,RPT-a4921288cba23e82f1e4,1,0,additional link,original record
+original,REC-54facaf0189e438343d2,CT-F-DW-NEW,citation forward,2026-12-09,RPT-182e4fd25964c48406bc,1,0,additional link,original record
+original,REC-425dfd7dd1cf74dc9b83,CT-F-DW-NEW,citation forward,2026-12-09,RPT-903eb752436c642bd6d6,1,1,first ID in ledger order,original record
+original,REC-5e2ba96158ca2fc4a816,CT-F-DW-NEW,citation forward,2026-12-09,RPT-ebbb9aeb9b698da05208,1,1,first ID in ledger order,original record
+original,REC-27c3c43cf532e11fb724,CT-F-DW-NEW,citation forward,2026-12-09,RPT-09fcfc1807016600ab45,1,1,first ID in ledger order,original record
+original,REC-248094d8bcf2807d0bcc,CT-F-DW-NEW,citation forward,2026-12-09,RPT-d5c3dc4c919624b7e751,1,0,additional link,original record
+original,REC-1c4fcc59b667b53badbb,CT-F-DW-NEW,citation forward,2026-12-09,RPT-4565011ff4a3c88fb726,1,1,first ID in ledger order,original record
+original,REC-0154ce7a288dc9727811,CT-F-DW-NEW,citation forward,2026-12-09,RPT-be53ec86342aec82e090,1,1,first ID in ledger order,original record
+original,REC-74bb52c3e6be7184d630,CT-F-DW-NEW,citation forward,2026-12-09,RPT-fcf50946ea9e6f4a655e,1,1,first ID in ledger order,original record
+original,REC-36da0d31e2f0d6a620f7,CT-F-DW-NEW,citation forward,2026-12-09,RPT-8e158ec636ae0cb7aaa5,1,0,additional link,original record
+original,REC-83e6438ab1903ca7c899,CT-F-DW-NEW,citation forward,2026-12-09,RPT-1fd81f9268c752b9321b,1,1,first ID in ledger order,original record
+original,REC-5f8971bbf564fb581019,CT-F-DW-NEW,citation forward,2026-12-09,RPT-b2daa0bcd262e3f4e585,1,1,first ID in ledger order,original record
+original,REC-ba91928fe111a9ba74a3,CT-F-DW-NEW,citation forward,2026-12-09,RPT-47432d0cb630ae05635e,1,0,additional link,original record
+original,REC-e49073a0ca0c09236ad2,CT-F-DW-NEW,citation forward,2026-12-09,RPT-916df588022b422d0a92,1,1,first ID in ledger order,original record
+original,REC-1c2664099452e0f0dfff,CT-F-DW-NEW,citation forward,2026-12-09,RPT-305650fade25edd4fb0a,1,1,first ID in ledger order,original record
+original,REC-657b4f8fecd5fc50600b,CT-F-DW-NEW,citation forward,2026-12-09,RPT-71b0767a519257300bf7,1,0,additional link,original record
+original,REC-8369933e55427474f035,CT-F-DW-NEW,citation forward,2026-12-09,RPT-6d1169c396a41acac098,1,1,first ID in ledger order,original record
+original,REC-094a0697195ac7a71769,CT-F-DW-NEW,citation forward,2026-12-09,RPT-2bcb84efc5ea2a1cc931,1,1,first ID in ledger order,original record
+original,REC-7d8b9c5c098a959c3c51,CT-F-DW-NEW,citation forward,2026-12-09,RPT-08327d112d2fa56f196c,1,0,additional link,original record
+original,REC-b559d4b526ace8278629,CT-F-DW-NEW,citation forward,2026-12-09,RPT-9a185dd61d3dcc1d624a,1,1,first ID in ledger order,original record
+original,REC-5492019d3805149a8fca,CT-F-DW-NEW,citation forward,2026-12-09,RPT-d3cc9d9e2fbbf7784f06,1,1,first ID in ledger order,original record
+original,REC-5aad30f533be87b03dcc,CT-F-DW-NEW,citation forward,2026-12-09,RPT-cfb2f853d9f1c6dc8fd2,1,1,first ID in ledger order,original record
+original,REC-b7973cf0ed27f3424178,CT-F-DW-NEW,citation forward,2026-12-09,RPT-7d315241953ba4a74bbc,1,1,first ID in ledger order,original record
+original,REC-69c465bb9055527680a8,CT-F-DW-NEW,citation forward,2026-12-09,RPT-b2fc423c885950ef1fbb,1,0,additional link,original record
+original,REC-8e8d21a8c7e054e7d50f,CT-F-DW-NEW,citation forward,2026-12-09,RPT-ba97a084bf7c3d883061,1,0,additional link,original record
+original,REC-090d7f4dc2d6fe5ca4e2,CT-F-DW-NEW,citation forward,2026-12-09,RPT-b72666e19e56eb75ac2a,1,1,first ID in ledger order,original record
+original,REC-3027689b4c2fcc83f63e,CT-F-DW-NEW,citation forward,2026-12-09,RPT-1ed9cd0293b6da5167c4,1,1,first ID in ledger order,original record
+original,REC-73032a483a1e7d2b3858,CT-F-DW-NEW,citation forward,2026-12-09,RPT-382d8ac2c9f1085970ee,1,1,first ID in ledger order,original record
+original,REC-34c2fec14ddaccb27143,CT-F-DW-NEW,citation forward,2026-12-09,RPT-96cf50c917629dce3d89,1,1,first ID in ledger order,original record
+original,REC-238300c5100481a8d1b6,CT-F-DW-NEW,citation forward,2026-12-09,RPT-f6089dc479bf0ac278ca,1,0,additional link,original record
+original,REC-ddf250164e73c50ffb1f,CT-F-DW-NEW,citation forward,2026-12-09,RPT-b0e87965ac7abbb399a4,1,0,additional link,original record
+original,REC-7685e14e9a923fa4f2b2,CT-F-DW-NEW,citation forward,2026-12-09,RPT-548bde7d6ddbc206b6b6,1,0,additional link,original record
+original,REC-112c5bea3a711fed72cd,CT-F-DW-NEW,citation forward,2026-12-09,RPT-79114c57e1da404ca1e0,1,0,additional link,original record
+original,REC-3379494130918b65e19a,CT-F-DW-NEW,citation forward,2026-12-09,RPT-257a4387b325cd1b2e25,1,1,first ID in ledger order,original record
+original,REC-95996209cfe16b54fb0a,CT-F-DW-NEW,citation forward,2026-12-09,RPT-d08491da31a2ff7c03c8,1,0,additional link,original record
+original,REC-1f1eac0221688cec2d07,CT-F-DW-NEW,citation forward,2026-12-09,RPT-bfab5d2fb2f2bea49399,1,1,first ID in ledger order,original record
+original,REC-9e24a69ada9b401dc4c6,CT-F-DW-NEW,citation forward,2026-12-09,RPT-1455714c40042a39f87e,1,1,first ID in ledger order,original record
+original,REC-c6485989ec701aa7f59b,CT-F-DW-NEW,citation forward,2026-12-09,RPT-b6e2e01618750e67ff17,1,1,first ID in ledger order,original record
+original,REC-e72e4873174f09e18420,CT-F-DW-NEW,citation forward,2026-12-09,RPT-2041b3868f8dda92014c,1,1,first ID in ledger order,original record
+original,REC-c92aa0a7e2f511a431c3,CT-F-DW-NEW,citation forward,2026-12-09,RPT-a63e820e135744cebc99,1,1,first ID in ledger order,original record
+original,REC-1b65890744f13ec61e37,CT-F-DW-NEW,citation forward,2026-12-09,RPT-7b1b0ed3fe4e28f632a6,1,0,additional link,original record
+original,REC-956cc8826030e4e88750,CT-F-DW-NEW,citation forward,2026-12-09,RPT-dd0e43722f6da6721312,1,0,additional link,original record
+original,REC-92e6975bc54f5758bf4b,CT-F-DW-NEW,citation forward,2026-12-09,RPT-6c81f93ba73aab0dc9cf,1,0,additional link,original record
+original,REC-69a3a3f8e840229dde43,CT-F-DW-NEW,citation forward,2026-12-09,RPT-8b5306874e036a1bc904,1,0,additional link,original record
+original,REC-7c5a66ae28a9885ab665,CT-F-DW-NEW,citation forward,2026-12-09,RPT-a5db4c2ac71a65ed5cde,1,0,additional link,original record
+original,REC-d359c44f3afc4102942f,CT-F-DW-NEW,citation forward,2026-12-09,RPT-b85cc15917685ffdb4fc,1,1,first ID in ledger order,original record
+original,REC-ae5f81957e8589571912,CT-F-DW-NEW,citation forward,2026-12-09,RPT-a73d1a4dd5d247838bb9,1,0,additional link,original record
+original,REC-1e64630e833eef982e75,CT-F-DW-NEW,citation forward,2026-12-09,RPT-83a336d2234ead83ac22,1,1,first ID in ledger order,original record
+original,REC-5bf8fad53224d5f447ab,CT-F-DW-NEW,citation forward,2026-12-09,RPT-bb68e8d63e5e99a110c8,1,1,first ID in ledger order,original record
+original,REC-7747d1fab482875dd137,CT-F-DW-NEW,citation forward,2026-12-09,RPT-f4687dc3bf65d135b232,1,0,additional link,original record
+original,REC-f7d7072fb520d3a59ddd,CT-F-DW-NEW,citation forward,2026-12-09,RPT-a27e232df019a268b85f,1,0,additional link,original record
+original,REC-716ff97f7aa2661f4a74,CT-F-DW-NEW,citation forward,2026-12-09,RPT-574ddaef9b3874697c93,1,1,first ID in ledger order,original record
+original,REC-34f31a6a501873b5f912,CT-F-DW-NEW,citation forward,2026-12-09,RPT-416d1e61520b54326c2e,1,1,first ID in ledger order,original record
+original,REC-d6e35c961942753330ef,CT-F-DW-NEW,citation forward,2026-12-09,RPT-5228aa180f5750fd881e,1,0,additional link,original record
+original,REC-e5142b958617028159de,CT-F-DW-NEW,citation forward,2026-12-09,RPT-4c82ace598033f0b0715,1,0,additional link,original record
+original,REC-71e2e28a45a6ace9de2c,CT-F-GEN-ML,citation forward,2026-12-09,RPT-e949dd70fc63b1937ee6,1,1,first ID in ledger order,original record
+original,REC-bfcabd2be316e29190d0,CT-F-GEN-ML,citation forward,2026-12-09,RPT-475632c8a75e62888a28,1,1,first ID in ledger order,original record
+original,REC-af0ddfa0aa73a292b9a8,CT-F-GEN-ML,citation forward,2026-12-09,RPT-3c76962348a76f1ac260,1,1,first ID in ledger order,original record
+original,REC-8794f504da6ea38b3af5,CT-F-GEN-ML,citation forward,2026-12-09,RPT-c3bc66ec520fce8b775b,1,1,first ID in ledger order,original record
+original,REC-a8be6e9f49ee912486e7,CT-F-GEN-ML,citation forward,2026-12-09,RPT-d111c94224f0a7338d66,1,1,first ID in ledger order,original record
+original,REC-e0068ee49f1e3692699a,CT-F-GEN-ML,citation forward,2026-12-09,RPT-0b4ce3f10a012a7feffa,1,1,first ID in ledger order,original record
+original,REC-6f6b7faeb95193771c03,CT-F-GEN-ML,citation forward,2026-12-09,RPT-33173222a0b22d28966d,1,1,first ID in ledger order,original record
+original,REC-23549258977e6514383f,CT-F-GEN-ML,citation forward,2026-12-09,RPT-77a24ed30d8397141c4a,1,1,first ID in ledger order,original record
+original,REC-f2dc3750b77367d43521,CT-F-GEN-ML,citation forward,2026-12-09,RPT-f9532974f865783a1c29,1,1,first ID in ledger order,original record
+original,REC-573b23494be148151141,CT-F-GEN-ML,citation forward,2026-12-09,RPT-9fd10dd3938f5ee657be,1,1,first ID in ledger order,original record
+original,REC-42140f2e6fa7de4c4ea3,CT-F-GEN-CS,citation forward,2026-12-09,RPT-248702848f1f065db5f3,1,1,first ID in ledger order,original record
+original,REC-c543761401699aab07b2,CT-F-GEN-CS,citation forward,2026-12-09,RPT-c1f0cc77aadaaf0f538d,1,1,first ID in ledger order,original record
+original,REC-d5654393c78c78f96cd1,CT-F-GEN-CS,citation forward,2026-12-09,RPT-84ba22bf02a19be5f0fc,1,1,first ID in ledger order,original record
+original,REC-c7a443cac127d136b949,CT-F-GEN-CS,citation forward,2026-12-09,RPT-c75de71d61893c2b3be1,1,1,first ID in ledger order,original record
+original,REC-44d087f621c2ba0c1555,CT-F-GEN-CS,citation forward,2026-12-09,RPT-fdfd188d68aa88c47833,1,1,first ID in ledger order,original record
+original,REC-6de47bcb570fd340c47f,CT-F-GEN-CS,citation forward,2026-12-09,RPT-9b17925dad846dc81916,1,1,first ID in ledger order,original record
+original,REC-b642e3fd20a65a4ec849,CT-F-GEN-CS,citation forward,2026-12-09,RPT-1f9d313a3183b165534d,1,1,first ID in ledger order,original record
+original,REC-922a9ba39c6a8ee573f3,CT-F-GEN-CS,citation forward,2026-12-09,RPT-6e486ef0df3ef8a84e63,1,1,first ID in ledger order,original record
+original,REC-0dba5e6cbf38e4f046ec,CT-F-GEN-CS,citation forward,2026-12-09,RPT-c935ba77e72466ac5023,1,1,first ID in ledger order,original record
+original,REC-eb044d819dd5d9419c6a,CT-F-GEN-CS,citation forward,2026-12-09,RPT-bc2e246a00057e82d6f5,1,1,first ID in ledger order,original record
+original,REC-5d8a46058f9ce947ea8c,CT-F-GEN-CS,citation forward,2026-12-09,RPT-5d58f8d85177838257d9,1,1,first ID in ledger order,original record
+original,REC-660f1e359b4d42b27a74,CT-F-GEN-CS,citation forward,2026-12-09,RPT-d3b75f47869c7bbce449,1,1,first ID in ledger order,original record
+original,REC-7148a7435226ffca980f,CT-F-GEN-CS,citation forward,2026-12-09,RPT-24f9eb020c0e0dfaac48,1,1,first ID in ledger order,original record
+original,REC-192d907d0efd4d5e928e,CT-F-GEN-CS,citation forward,2026-12-09,RPT-10de960b7517a9399e31,1,1,first ID in ledger order,original record
+original,REC-fa83a14d8b686dd6188a,CT-F-GEN-CS,citation forward,2026-12-09,RPT-ac2f32b1d19712ac38ef,1,1,first ID in ledger order,original record
+original,REC-bcbee7800ca497832cca,CT-F-GEN-CS,citation forward,2026-12-09,RPT-ed77d0c29a251be24145,1,1,first ID in ledger order,original record
+original,REC-f0a3453e396271294120,CT-F-GEN-CS,citation forward,2026-12-09,RPT-a716779d06444ce53a89,1,1,first ID in ledger order,original record
+original,REC-f185c6a7d3055e1458e1,CT-F-GEN-CS,citation forward,2026-12-09,RPT-caa394536010cf983c42,1,1,first ID in ledger order,original record
+original,REC-d427b0a04cf4b2a52e23,CT-F-GEN-CS,citation forward,2026-12-09,RPT-813d7dba57d5c80070bc,1,1,first ID in ledger order,original record
+original,REC-87c7c10c86fe13a2e12c,CT-F-GEN-CS,citation forward,2026-12-09,RPT-6f8b623224247eff9c98,1,1,first ID in ledger order,original record
+original,REC-2eff4a9900a7224454ec,CT-F-GEN-CS,citation forward,2026-12-09,RPT-25aa9214e1c8d336759f,1,1,first ID in ledger order,original record
+original,REC-280f76a603a382d0a770,CT-F-GEN-CS,citation forward,2026-12-09,RPT-f4b7857e4bf280630c7a,1,1,first ID in ledger order,original record
+original,REC-131a2ca037eed9271b10,CT-F-GEN-CS,citation forward,2026-12-09,RPT-b9bca5c0d34901655fd2,1,1,first ID in ledger order,original record
+original,REC-08bde2d02f7ea6ae1d25,CT-F-GEN-CS,citation forward,2026-12-09,RPT-94433a5672345da159ef,1,1,first ID in ledger order,original record
+original,REC-2cfe806c4104c36dfd1c,CT-F-GEN-CS,citation forward,2026-12-09,RPT-d6f890d67bdeb01825da,1,1,first ID in ledger order,original record
+original,REC-e2432294187bdf83a0ae,CT-F-GEN-CS,citation forward,2026-12-09,RPT-486d14ede84cbcc54daf,1,1,first ID in ledger order,original record
+original,REC-3dc08d98ab73e0a918d6,CT-F-GEN-CS,citation forward,2026-12-09,RPT-25db6bd8dd2221e76e02,1,1,first ID in ledger order,original record
+original,REC-8479e93a13c36102cd8e,CT-F-GEN-CS,citation forward,2026-12-09,RPT-72395063009a03d4b0bc,1,1,first ID in ledger order,original record
+original,REC-5bb1813733d2ec4ffa32,CT-F-GEN-CS,citation forward,2026-12-09,RPT-8ddb7511b87e7470084d,1,1,first ID in ledger order,original record
+original,REC-d2103de4c0e3b0446770,CT-F-GEN-CS,citation forward,2026-12-09,RPT-3663a14f2965af61c3bd,1,1,first ID in ledger order,original record
+original,REC-de9466fd3ff5fcf17326,CT-F-GEN-CS,citation forward,2026-12-09,RPT-c1adb58639649be004c8,1,1,first ID in ledger order,original record
+original,REC-e0f8ea8e3e908b8d2842,CT-F-GEN-CS,citation forward,2026-12-09,RPT-4722e509d901f871b67d,1,1,first ID in ledger order,original record
+original,REC-9b8477db0b616d200a41,CT-F-GEN-CS,citation forward,2026-12-09,RPT-daf66bbc3ceb83bf61de,1,1,first ID in ledger order,original record
+original,REC-b263ffd016b53a0c9d2e,CT-F-GEN-CS,citation forward,2026-12-09,RPT-73b13a1b1291d0be4c3d,1,1,first ID in ledger order,original record
+original,REC-daf62f52dd953672f399,CT-F-GEN-CS,citation forward,2026-12-09,RPT-f506944678b2cf5c48ef,1,1,first ID in ledger order,original record
+original,REC-f99b39e2e5c300f9d578,CT-F-GEN-CS,citation forward,2026-12-09,RPT-03fe9dbb8e92ff1e6ba6,1,1,first ID in ledger order,original record
+original,REC-08368a436ca6699e34f9,CT-F-GEN-CS,citation forward,2026-12-09,RPT-cad369500add530f8b94,1,1,first ID in ledger order,original record
+original,REC-0b9105ea4e7727fa1d3f,CT-F-GEN-CS,citation forward,2026-12-09,RPT-5131d29e44f713316e7e,1,1,first ID in ledger order,original record
+original,REC-3856db9f58cbb06364fd,CT-F-GEN-CS,citation forward,2026-12-09,RPT-4b8494bbceeaa54a71f8,1,1,first ID in ledger order,original record
+original,REC-677237407e093642c132,CT-WEB-1,citation web discovery,2026-12-09,RPT-3ca1066e4f6157a8fb2e,1,1,first ID in ledger order,original record
+original,REC-b1fc7bb94c03e6b61f88,CT-WEB-1,citation web discovery,2026-12-09,RPT-3ca1066e4f6157a8fb2e,1,0,additional link,original record
+original,REC-f590f27a7326ef3bea9f,CT-WEB-1,citation web discovery,2026-12-09,RPT-3ca1066e4f6157a8fb2e,1,0,additional link,original record
+original,REC-b6f9c03c21aba9da4a73,CT-WEB-1,citation web discovery,2026-12-09,RPT-cf424d8cd4aeb0b1fbed,1,0,additional link,original record
+original,REC-93e1258178c6c6ddbefd,CT-WEB-1,citation web discovery,2026-12-09,RPT-e8c71d7679ff8221acca,1,1,first ID in ledger order,original record
+original,REC-976ecf9d99d6dbeeb595,CT-WEB-1,citation web discovery,2026-12-09,RPT-1d9a2dd0f4fcc51d94fb,1,1,first ID in ledger order,original record
+original,REC-c03186c4fe93456d0a84,CT-WEB-1,citation web discovery,2026-12-09,RPT-b7cefb250d948f7cc729,1,1,first ID in ledger order,original record
+original,REC-3bdb31291d222f2da2e3,CT-WEB-1,citation web discovery,2026-12-09,RPT-6c7c8e2294eae7b244b0,1,1,first ID in ledger order,original record
+original,REC-4e3ea929964d32b457d5,CT-WEB-1,citation web discovery,2026-12-09,RPT-480d87c0f8363e77659d,1,1,first ID in ledger order,original record
+original,REC-a03cc7e467058e96c7c5,CT-WEB-1,citation web discovery,2026-12-09,RPT-3ca1066e4f6157a8fb2e,1,0,additional link,original record
+original,REC-9e83b63333f9e08d37d8,CT-WEB-1,citation web discovery,2026-12-09,RPT-b58eed8256cafe547f5d,1,0,additional link,original record
+original,REC-855a84765c294f8dde66,CT-WEB-1,citation web discovery,2026-12-09,RPT-96be08c7d3cb21f21679,1,1,first ID in ledger order,original record
+original,REC-3df7bb6b3c45cb4bd99c,CT-WEB-1,citation web discovery,2026-12-09,RPT-37d06b53a78223cf06d7,1,1,first ID in ledger order,original record
+original,REC-7104da2fe26eb51409bc,CT-WEB-1,citation web discovery,2026-12-09,RPT-d75dbca49d739eb11a79,1,1,first ID in ledger order,original record
+original,REC-b970cded5fe2ee839c2e,CT-WEB-1,citation web discovery,2026-12-09,RPT-6c7c8e2294eae7b244b0,1,0,additional link,original record
+original,REC-64ca3fbb207005b405e9,CT-WEB-1,citation web discovery,2026-12-09,RPT-3ca1066e4f6157a8fb2e,1,0,additional link,original record
+original,REC-247fffe5c0f5e0846e1e,CT-WEB-1,citation web discovery,2026-12-09,RPT-457750b4d407ac9a982b,1,1,first ID in ledger order,original record
+original,REC-0cdc6c3548ffa1e9a8de,CT-WEB-1,citation web discovery,2026-12-09,RPT-1a8bfe44205908eef5d8,1,1,first ID in ledger order,original record
+original,REC-be23fc87c05fa2ee4d45,CT-WEB-1,citation web discovery,2026-12-09,RPT-18bd7eefad229679d09d,1,1,first ID in ledger order,original record
+original,REC-1edf57ddeeb3a2bffbd8,CT-WEB-1,citation web discovery,2026-12-09,RPT-b58eed8256cafe547f5d,1,0,additional link,original record
+original,REC-e344a29a2da91e7df1c4,CT-WEB-1,citation web discovery,2026-12-09,RPT-77df681e3a8b3f96a006,1,1,first ID in ledger order,original record
+original,REC-3b696adb48a96f5c566e,CT-WEB-1,citation web discovery,2026-12-09,RPT-3dd20dccef4eaa512ae1,1,1,first ID in ledger order,original record
+original,REC-1e04f77134330a90730f,CT-WEB-1,citation web discovery,2026-12-09,RPT-c3eda3156c6bad1b1212,1,1,first ID in ledger order,original record
+original,REC-a50f6c14b9284bd39197,CT-WEB-1,citation web discovery,2026-12-09,RPT-6c7c8e2294eae7b244b0,1,0,additional link,original record
+original,REC-144fa392ecdcfdde31fa,CT-WEB-1,citation web discovery,2026-12-09,RPT-baf52adbcadf57dd6e8b,1,1,first ID in ledger order,original record
+original,REC-2add976649083f4a7b2e,CT-WEB-1,citation web discovery,2026-12-09,RPT-6c7c8e2294eae7b244b0,1,0,additional link,original record
+original,REC-c7014ff00360c7341075,CT-WEB-1,citation web discovery,2026-12-09,RPT-fd3f0c9942c63ca673a5,1,1,first ID in ledger order,original record
+original,REC-9f6d6e38e14408b47d33,CT-WEB-1,citation web discovery,2026-12-09,RPT-3ca1066e4f6157a8fb2e,1,0,additional link,original record
+original,REC-9ba5b9bec35d6fd8531f,CT-WEB-1,citation web discovery,2026-12-09,RPT-3778812bff66b6bc1934,1,1,first ID in ledger order,original record
+original,REC-0d723c678113cd938336,CT-WEB-1,citation web discovery,2026-12-09,RPT-6c7c8e2294eae7b244b0,1,0,additional link,original record
+original,REC-aa8838b8afcf5ce2c6c7,CT-WEB-1,citation web discovery,2026-12-09,RPT-b139a98344bd5b772536,1,1,first ID in ledger order,original record
+original,REC-571b33c103594ddf42d9,CT-WEB-1,citation web discovery,2026-12-09,RPT-6c7c8e2294eae7b244b0,1,0,additional link,original record
+original,REC-8f470e6ecb2631437da7,CT-WEB-1,citation web discovery,2026-12-09,RPT-d3d0d246232a49a5299f,1,1,first ID in ledger order,original record
+original,REC-0906174cbeb5f71a9c50,CT-WEB-1,citation web discovery,2026-12-09,RPT-3ca1066e4f6157a8fb2e,1,0,additional link,original record
+original,REC-3395439c9b4769d87fb8,CT-WEB-2,citation web discovery,2026-12-09,RPT-3ca1066e4f6157a8fb2e,1,0,additional link,original record
+original,REC-b1f618aa93bb4fe608f7,CT-WEB-2,citation web discovery,2026-12-09,RPT-e47028f6dc57c8595312,1,1,first ID in ledger order,original record
+original,REC-66d6811ae399879196e2,CT-WEB-2,citation web discovery,2026-12-09,RPT-3ca1066e4f6157a8fb2e,1,0,additional link,original record
+original,REC-fc42ced1180703cf46c0,CT-WEB-2,citation web discovery,2026-12-09,RPT-b139a98344bd5b772536,1,0,additional link,original record
+original,REC-a85fefeece2a907a4797,CT-WEB-2,citation web discovery,2026-12-09,RPT-3ca1066e4f6157a8fb2e,1,0,additional link,original record
+original,REC-deb87d53d143d51a8a4a,CT-WEB-2,citation web discovery,2026-12-09,RPT-62d58502b1bb90e08b3d,1,1,first ID in ledger order,original record
+original,REC-16ee039507de4e180dcb,CT-WEB-2,citation web discovery,2026-12-09,RPT-e6ef37b29e35c3f4838d,1,0,additional link,original record
+original,REC-1627d4344b87a6df76f7,CT-WEB-2,citation web discovery,2026-12-09,RPT-457b9008279521e2f671,1,1,first ID in ledger order,original record
+original,REC-e31ce10e138dc9a01d2d,CT-WEB-2,citation web discovery,2026-12-09,RPT-f7aec079256f60c01284,1,1,first ID in ledger order,original record
+original,REC-2a2f849fe7e98bd32dd0,CT-WEB-2,citation web discovery,2026-12-09,RPT-fa04f717f19244f380ae,1,1,first ID in ledger order,original record
+original,REC-148af7d6600fa5b5b00d,CT-WEB-3,citation web discovery,2026-12-09,RPT-3ca1066e4f6157a8fb2e,1,0,additional link,original record
+original,REC-13ca890be4535c94281e,CT-WEB-3,citation web discovery,2026-12-09,RPT-3ca1066e4f6157a8fb2e,1,0,additional link,original record
+original,REC-49ef808af85d6e58481c,CT-WEB-3,citation web discovery,2026-12-09,RPT-3ca1066e4f6157a8fb2e,1,0,additional link,original record
+original,REC-5eccf108fe219305eddc,CT-WEB-3,citation web discovery,2026-12-09,RPT-d75dbca49d739eb11a79,1,0,additional link,original record
+original,REC-918dfc8ac3ff6432f5d4,CT-WEB-3,citation web discovery,2026-12-09,RPT-fd3f0c9942c63ca673a5,1,0,additional link,original record
+original,REC-fbdcdbe9dc537eb6eff5,CT-WEB-3,citation web discovery,2026-12-09,RPT-3ca1066e4f6157a8fb2e,1,0,additional link,original record
+original,REC-1f96cc26550eb86f0f22,CT-WEB-3,citation web discovery,2026-12-09,RPT-3ca1066e4f6157a8fb2e,1,0,additional link,original record
+original,REC-39cc31cf776b98e23c74,CT-WEB-3,citation web discovery,2026-12-09,RPT-cf424d8cd4aeb0b1fbed,1,0,additional link,original record
+original,REC-8dd58633e3d4bb70b895,CT-WEB-3,citation web discovery,2026-12-09,RPT-baf52adbcadf57dd6e8b,1,0,additional link,original record
+original,REC-6000144dabc352449f35,CT-WEB-3,citation web discovery,2026-12-09,RPT-3ca1066e4f6157a8fb2e,1,0,additional link,original record
+original,REC-89032b37db07a6a4c9a3,CT-WEB-3,citation web discovery,2026-12-09,RPT-3ca1066e4f6157a8fb2e,1,0,additional link,original record
+original,REC-9d2473c122fe028020c3,CT-WEB-3,citation web discovery,2026-12-09,RPT-457750b4d407ac9a982b,1,0,additional link,original record
+original,REC-28f8862f10d392abd4cb,CT-WEB-3,citation web discovery,2026-12-09,RPT-193c8c168393e195ef42,1,1,first ID in ledger order,original record
+original,REC-61786b3c1a9e6557cac6,CT-WEB-3,citation web discovery,2026-12-09,RPT-3778812bff66b6bc1934,1,0,additional link,original record
+original,REC-f4e9b8cce680b0464ec3,CT-WEB-3,citation web discovery,2026-12-09,RPT-e8c71d7679ff8221acca,1,0,additional link,original record
+original,REC-21cddd254ab995a6ece5,CT-WEB-3,citation web discovery,2026-12-09,RPT-480d87c0f8363e77659d,1,0,additional link,original record
+original,REC-d52500b6202488d416ba,CT-WEB-3,citation web discovery,2026-12-09,RPT-6c7c8e2294eae7b244b0,1,0,additional link,original record
+original,REC-1732b99418d53cc9349a,CT-WEB-3,citation web discovery,2026-12-09,RPT-b4368b99e660026a031e,1,1,first ID in ledger order,original record
+original,REC-cc4094b1ccf46024f1c4,CT-WEB-3,citation web discovery,2026-12-09,RPT-1d9a2dd0f4fcc51d94fb,1,0,additional link,original record
+original,REC-ace04d13be6568fee50c,CT-WEB-3,citation web discovery,2026-12-09,RPT-7a68d9e92aae309521b3,1,1,first ID in ledger order,original record
+original,REC-cbb14d5e8a828cf78cf1,CT-WEB-3,citation web discovery,2026-12-09,RPT-6c7c8e2294eae7b244b0,1,0,additional link,original record
+original,REC-2304c017207ab6d1db3f,CT-WEB-3,citation web discovery,2026-12-09,RPT-465c05d6bd40524ce877,1,1,first ID in ledger order,original record
+original,REC-bbbde4c0f9b0dc360c02,CT-WEB-4,citation web discovery,2026-12-09,RPT-3ca1066e4f6157a8fb2e,1,0,additional link,original record
+original,REC-80169c280b197baaf52c,CT-WEB-4,citation web discovery,2026-12-09,RPT-fd3f0c9942c63ca673a5,1,0,additional link,original record
+original,REC-ce42efbad1983f00fd63,CT-WEB-4,citation web discovery,2026-12-09,RPT-3ca1066e4f6157a8fb2e,1,0,additional link,original record
+original,REC-6b3418e32dd488dd4469,CT-WEB-4,citation web discovery,2026-12-09,RPT-d75dbca49d739eb11a79,1,0,additional link,original record
+original,REC-06060c8898abf00fceca,CT-WEB-4,citation web discovery,2026-12-09,RPT-457750b4d407ac9a982b,1,0,additional link,original record
+original,REC-cae1c73708266a43b099,CT-WEB-4,citation web discovery,2026-12-09,RPT-3778812bff66b6bc1934,1,0,additional link,original record
+original,REC-d9d089fd26ec64d3b05e,CT-WEB-4,citation web discovery,2026-12-09,RPT-77df681e3a8b3f96a006,1,0,additional link,original record
+original,REC-cc649ffcff3d377a4a90,CT-WEB-4,citation web discovery,2026-12-09,RPT-260e6ac5760891bf3c4a,1,1,first ID in ledger order,original record
+original,REC-e6b126c7af1d0c5838da,CT-WEB-4,citation web discovery,2026-12-09,RPT-3ca1066e4f6157a8fb2e,1,0,additional link,original record
+original,REC-28533a6c4a359a4efdcf,CT-WEB-4,citation web discovery,2026-12-09,RPT-d3d0d246232a49a5299f,1,0,additional link,original record
+original,REC-bac9a09ece2d839c4083,CT-WEB-4,citation web discovery,2026-12-09,RPT-a176c5dc91ec3637e1bf,1,1,first ID in ledger order,original record
+original,REC-1856d16bdc9005bcc3d1,CT-WEB-4,citation web discovery,2026-12-09,RPT-7a68d9e92aae309521b3,1,0,additional link,original record
+original,REC-edd8e5ac4fece5455b45,CT-WEB-4,citation web discovery,2026-12-09,RPT-f507b54b199f298d2bf0,1,1,first ID in ledger order,original record
+original,REC-be27f91f66668cc1010d,CT-WEB-4,citation web discovery,2026-12-09,RPT-9b8c06ddc8bd22b59c2c,1,1,first ID in ledger order,original record
+original,REC-d49c1e147875c858763e,CT-WEB-4,citation web discovery,2026-12-09,RPT-ec57dba1c4eadaa4094d,1,1,first ID in ledger order,original record
+original,REC-79e9e6f14a5b74d5318c,CT-WEB-4,citation web discovery,2026-12-09,RPT-018f265e72ca9977b4de,1,1,first ID in ledger order,original record
+original,REC-f0c72e4f355535019dc3,CT-WEB-4,citation web discovery,2026-12-09,RPT-baf52adbcadf57dd6e8b,1,0,additional link,original record
+original,REC-52a33d5107f4dc8ade8b,CT-WEB-4,citation web discovery,2026-12-09,RPT-3ca1066e4f6157a8fb2e,1,0,additional link,original record
+original,REC-834d4a2eb0aa55eef8ec,CT-WEB-4,citation web discovery,2026-12-09,RPT-ac13d89beb2cd440193f,1,1,first ID in ledger order,original record
+original,REC-2ba90669338396b54630,CT-WEB-4,citation web discovery,2026-12-09,RPT-3b7c07df5a7ded04a6b5,1,1,first ID in ledger order,original record
+original,REC-69632344e7e11b9de214,CT-WEB-4,citation web discovery,2026-12-09,RPT-732279d8c13d83988255,1,1,first ID in ledger order,original record
+original,REC-4011208ba2b34a07aa89,CT-WEB-4,citation web discovery,2026-12-09,RPT-0ebc8881f2b8aef01a5d,1,1,first ID in ledger order,original record
+original,REC-2b0887f3378975f63804,CT-WEB-4,citation web discovery,2026-12-09,RPT-c3f5754dc773656ced42,1,1,first ID in ledger order,original record
+original,REC-0103c3fa968c409b4dab,CT-WEB-4,citation web discovery,2026-12-09,RPT-3ca1066e4f6157a8fb2e,1,0,additional link,original record
+original,REC-deecd12eba05f9d7a9da,CT-WEB-4,citation web discovery,2026-12-09,RPT-6da597f28ea570d57a6d,1,1,first ID in ledger order,original record
+original,REC-3630896e92ef2c8441b8,CT-WEB-4,citation web discovery,2026-12-09,RPT-197d9aeed860a9841109,1,1,first ID in ledger order,original record
+original,REC-f5d6748339874b9cb1c9,CT-WEB-4,citation web discovery,2026-12-09,RPT-e1fa603cad22cce9f980,1,1,first ID in ledger order,original record
+original,REC-cf3bad9ccd5cf910c99c,MED01,targeted ranked lookup,2026-12-09,RPT-33e986cd10746cc843bf,1,1,first ID in ledger order,original record
+original,REC-6cd9c48406deeec152b7,MED01,targeted ranked lookup,2026-12-09,RPT-58f1ec3803cdf1bd595f,1,1,first ID in ledger order,original record
+original,REC-f45f7512fab70fbfea9a,MED01,targeted ranked lookup,2026-12-09,RPT-e6e0f9b901d6b31306a2,1,1,first ID in ledger order,original record
+original,REC-f619a26257f5de769476,MED01,targeted ranked lookup,2026-12-09,RPT-e6e0f9b901d6b31306a2,1,0,additional link,original record
+original,REC-f7186345d68cb5a302e5,MED01,targeted ranked lookup,2026-12-09,RPT-33e986cd10746cc843bf,1,0,additional link,original record
+original,REC-919cebcc803dfda45830,MED01,targeted ranked lookup,2026-12-09,RPT-c07d4334b03c053d45b3,1,1,first ID in ledger order,original record
+original,REC-8a1d0c21b559a24f3e8b,MED01,targeted ranked lookup,2026-12-09,RPT-33e986cd10746cc843bf,1,0,additional link,original record
+original,REC-c5356e1871b5f630df1a,MED01,targeted ranked lookup,2026-12-09,RPT-d233d1af9594ef23ff82,1,1,first ID in ledger order,original record
+original,REC-3893d4d44b28a123e85e,MED01,targeted ranked lookup,2026-12-09,RPT-f8f74eaf8a4d652667f2,1,1,first ID in ledger order,original record
+original,REC-b9e47883ae0245ac832c,MED01,targeted ranked lookup,2026-12-09,RPT-6fd0e60c7e762dc9e687,1,1,first ID in ledger order,original record
+original,REC-4c5211c90eb5d776bd9c,MED02,targeted ranked lookup,2026-12-09,RPT-78ba391d914c4dc4049d,1,1,first ID in ledger order,original record
+original,REC-999ea25af5b453155dea,MED02,targeted ranked lookup,2026-12-09,RPT-9502ee9b156eac79820f,1,1,first ID in ledger order,original record
+original,REC-6ffb8afc44d4679e9ed2,MED02,targeted ranked lookup,2026-12-09,RPT-6ba12fdb383fbdf91c95,1,1,first ID in ledger order,original record
+original,REC-aa7f3d2c8e63121a4d18,MED02,targeted ranked lookup,2026-12-09,RPT-3b24ab44c633e9d23b55,1,1,first ID in ledger order,original record
+original,REC-3d8dd9591643f355d910,MED02,targeted ranked lookup,2026-12-09,RPT-533f2c74418f69bfb1b3,1,1,first ID in ledger order,original record
+original,REC-26769d1daec1868ee50e,MED02,targeted ranked lookup,2026-12-09,RPT-00a9331c88199ab3edfb,1,1,first ID in ledger order,original record
+original,REC-79d9c32e0a7c0286f812,MED02,targeted ranked lookup,2026-12-09,RPT-7afdf31a79704dcd4f46,1,1,first ID in ledger order,original record
+original,REC-8c236186ae9599301122,MED02,targeted ranked lookup,2026-12-09,RPT-817a3f6ef3293b2fd8f5,1,1,first ID in ledger order,original record
+original,REC-2a08faa18e68517baeb6,MED02,targeted ranked lookup,2026-12-09,RPT-240bdaa1c22f7a6cd1ad,1,1,first ID in ledger order,original record
+original,REC-54a2685b0857dc5ddc3e,MED02,targeted ranked lookup,2026-12-09,RPT-424b088737833819f6de,1,1,first ID in ledger order,original record
+original,REC-cff2d8fe5222d134f9ce,MED03,targeted ranked lookup,2026-12-09,RPT-5c273c02f84385c1afbd,1,1,first ID in ledger order,original record
+original,REC-689b199a0eab382808fb,MED03,targeted ranked lookup,2026-12-09,RPT-5600055429943b697cff,1,1,first ID in ledger order,original record
+original,REC-3d95b0f10706aeac8fa8,MED03,targeted ranked lookup,2026-12-09,RPT-ae3afd7feda25921fc15,1,1,first ID in ledger order,original record
+original,REC-3713b9b8f2ba8fbfdca8,MED03,targeted ranked lookup,2026-12-09,RPT-fe38fd7b39f901d2d9da,1,1,first ID in ledger order,original record
+original,REC-fa0d5bb7ddf42b421614,MED03,targeted ranked lookup,2026-12-09,RPT-b12e40ce090f9fe93f3b,1,1,first ID in ledger order,original record
+original,REC-fc0610cab0afe577d8c3,MED03,targeted ranked lookup,2026-12-09,RPT-60074d487326cab3f6a6,1,1,first ID in ledger order,original record
+original,REC-358a69dd4192de3cb8d3,MED03,targeted ranked lookup,2026-12-09,RPT-55b91992a96ef924daef,1,1,first ID in ledger order,original record
+original,REC-68472b411942b8e9113f,MED03,targeted ranked lookup,2026-12-09,RPT-ea972d7877c9176e4db8,1,1,first ID in ledger order,original record
+original,REC-ca12d07857dee9a476a9,MED03,targeted ranked lookup,2026-12-09,RPT-43f8a4e86e2e77eac0e8,1,1,first ID in ledger order,original record
+original,REC-c3940de308704e139d85,MED03,targeted ranked lookup,2026-12-09,RPT-62b7f7967a263b99e712,1,1,first ID in ledger order,original record
+original,REC-694cc1966e7648da29c9,MED04,targeted ranked lookup,2026-12-09,RPT-d1e74ee5162c11038680,1,1,first ID in ledger order,original record
+original,REC-8d9d6de3b7172ec6a639,MED04,targeted ranked lookup,2026-12-09,RPT-4dca5279c2f7ec895037,1,1,first ID in ledger order,original record
+original,REC-e698ea9ddf7f8afe0ed4,MED04,targeted ranked lookup,2026-12-09,RPT-4dca5279c2f7ec895037,1,0,additional link,original record
+original,REC-54350982077325a43ff9,MED04,targeted ranked lookup,2026-12-09,RPT-d4dbff2b1d2abf4cc810,1,1,first ID in ledger order,original record
+original,REC-48b7f0780e789dddbf94,MED04,targeted ranked lookup,2026-12-09,RPT-74a01bb783cff093cb7c,1,1,first ID in ledger order,original record
+original,REC-9b3dfe7e114240f0e1b5,MED04,targeted ranked lookup,2026-12-09,RPT-4dca5279c2f7ec895037,1,0,additional link,original record
+original,REC-c1a625327f49862479a5,MED04,targeted ranked lookup,2026-12-09,RPT-4a789f2e1c1b06cfd33b,1,1,first ID in ledger order,original record
+original,REC-3aa947e0dca37a7f9f41,MED04,targeted ranked lookup,2026-12-09,RPT-56280416e2841ad24b88,1,1,first ID in ledger order,original record
+original,REC-d2b49a301d2de2116494,MED05,targeted ranked lookup,2026-12-09,RPT-b3bb4e7881d857b0ac61,1,1,first ID in ledger order,original record
+original,REC-acf765471a340b0c0e6c,MED05,targeted ranked lookup,2026-12-09,RPT-9ab279080ae495dc68d7,1,1,first ID in ledger order,original record
+original,REC-6aebda39e2d2df70984b,MED05,targeted ranked lookup,2026-12-09,RPT-f86afdbdbf8ee65336c7,1,1,first ID in ledger order,original record
+original,REC-9d9a07f290323daf20a9,MED05,targeted ranked lookup,2026-12-09,RPT-a1ffc589b75ba912f6f1,1,1,first ID in ledger order,original record
+original,REC-8f468316f133bf2b4cbf,MED05,targeted ranked lookup,2026-12-09,RPT-63a456d0599ac876f1f3,1,1,first ID in ledger order,original record
+original,REC-1564491142193e98119b,MED05,targeted ranked lookup,2026-12-09,RPT-b5a6e74432636d2646d4,1,1,first ID in ledger order,original record
+original,REC-b2b39f0de5a387f35aa6,MED05,targeted ranked lookup,2026-12-09,RPT-7275ae6dd1f2f9578c66,1,1,first ID in ledger order,original record
+original,REC-ab258d086961a6de933e,MED05,targeted ranked lookup,2026-12-09,RPT-b173be7a7c43fa451caa,1,1,first ID in ledger order,original record
+original,REC-0b36843d17a8c6c2728d,MED06,targeted ranked lookup,2026-12-09,RPT-fd76dd256ac9b2c7ef6a,1,1,first ID in ledger order,original record
+original,REC-a4f7e7b2d15cc8d84b45,MED06,targeted ranked lookup,2026-12-09,RPT-2730b2331a8f73984b17,1,1,first ID in ledger order,original record
+original,REC-5397842a9d41650dad80,MED06,targeted ranked lookup,2026-12-09,RPT-625b9317141a0d68e9d1,1,1,first ID in ledger order,original record
+original,REC-1cb5b0318f927addbe41,MED06,targeted ranked lookup,2026-12-09,RPT-d2c605802d156fc4c872,1,1,first ID in ledger order,original record
+original,REC-6fc7dec3caabb9a41ced,MED06,targeted ranked lookup,2026-12-09,RPT-8d0987ab86aa9d6f0f44,1,1,first ID in ledger order,original record
+original,REC-8f2b011ed4e24f3b0887,MED06,targeted ranked lookup,2026-12-09,RPT-9d2853b217e9b611089c,1,1,first ID in ledger order,original record
+original,REC-d8737149b682edbaa360,MED06,targeted ranked lookup,2026-12-09,RPT-1846afa6ceb976090f8a,1,1,first ID in ledger order,original record
+original,REC-8741fd5de19e5972b21e,MED06,targeted ranked lookup,2026-12-09,RPT-a99a252cb9e492ca590a,1,1,first ID in ledger order,original record
+original,REC-766021f7ef4b8523d2db,SEG01,targeted ranked lookup,2026-12-09,RPT-6c3ea1f97b77c975e7c7,1,1,first ID in ledger order,original record
+original,REC-6a0481813e9049d1184b,SEG01,targeted ranked lookup,2026-12-09,RPT-fd76dd256ac9b2c7ef6a,1,0,additional link,original record
+original,REC-9d0a23cbaef6592bfcf2,SEG01,targeted ranked lookup,2026-12-09,RPT-3812396f8261f39495d5,1,1,first ID in ledger order,original record
+original,REC-38af6843932c7a536848,SEG01,targeted ranked lookup,2026-12-09,RPT-ae679d0474fbcaec74eb,1,1,first ID in ledger order,original record
+original,REC-7385b91c8d4eea0f4cc1,SEG01,targeted ranked lookup,2026-12-09,RPT-e593c0152e1eb3512a44,1,0,additional link,original record
+original,REC-d6880b4f6bc2ccd5bb1c,SEG01,targeted ranked lookup,2026-12-09,RPT-2ae2e868f3e2e35173d4,1,1,first ID in ledger order,original record
+original,REC-b0fb459e16ca79b5c3d8,SEG01,targeted ranked lookup,2026-12-09,RPT-034a4c710d2985bcd239,1,0,additional link,original record
+original,REC-71edf675eada801f14f4,SEG01,targeted ranked lookup,2026-12-09,RPT-6499f50717fa4b520136,1,1,first ID in ledger order,original record
+original,REC-22287d872a570087d935,SEG01,targeted ranked lookup,2026-12-09,RPT-75a86c0c863357d93b77,1,1,first ID in ledger order,original record
+original,REC-30c251d408110a4d66dd,SEG01,targeted ranked lookup,2026-12-09,RPT-3ad79c862c2faa200fbc,1,1,first ID in ledger order,original record
+original,REC-8ddfa4fec3ca103d4870,SEG01,targeted ranked lookup,2026-12-09,RPT-2d846ad90cecb64fc604,1,1,first ID in ledger order,original record
+original,REC-7408153f8ab2ab999f51,SEG02,targeted ranked lookup,2026-12-09,RPT-64065e1851f6fcba80d3,1,1,first ID in ledger order,original record
+original,REC-eaed82b2d98493bb410e,SEG02,targeted ranked lookup,2026-12-09,RPT-ee40c47f3fe870a2cc5f,1,1,first ID in ledger order,original record
+original,REC-edbc7d85fe8e5f2392e3,SEG02,targeted ranked lookup,2026-12-09,RPT-b3e79c54dd71e2a9186e,1,1,first ID in ledger order,original record
+original,REC-45377f3bb6d52282179d,SEG02,targeted ranked lookup,2026-12-09,RPT-6ec14ed845b3bfb42537,1,1,first ID in ledger order,original record
+original,REC-67ab8a1e82ec9a0c5ee9,SEG02,targeted ranked lookup,2026-12-09,RPT-c38d43bbbe7dc28916e7,1,1,first ID in ledger order,original record
+original,REC-a47c45c5da074316462a,SEG02,targeted ranked lookup,2026-12-09,RPT-afa4c44285d606f20275,1,1,first ID in ledger order,original record
+original,REC-d994e3b196649c26e2db,SEG02,targeted ranked lookup,2026-12-09,RPT-a1edfd0b93ada253f599,1,1,first ID in ledger order,original record
+original,REC-3b818aff1c34350bdc39,SEG02,targeted ranked lookup,2026-12-09,RPT-c05e0a6d98f738c92ef9,1,1,first ID in ledger order,original record
+original,REC-3f5add0218903d42116c,SEG02,targeted ranked lookup,2026-12-09,RPT-6d3a53d0ad284b3f34ca,1,1,first ID in ledger order,original record
+original,REC-41aaf0ad560988ebad5c,SEG02,targeted ranked lookup,2026-12-09,RPT-3af0728329320155f872,1,1,first ID in ledger order,original record
+original,REC-8be12a2802332d346474,SEG03,targeted ranked lookup,2026-12-09,RPT-6f5bd60f8d3aef56409c,1,1,first ID in ledger order,original record
+original,REC-ab13e23d54552f342c6d,SEG03,targeted ranked lookup,2026-12-09,RPT-979315eb9e556ffe3d26,1,1,first ID in ledger order,original record
+original,REC-a27d58e3bb55224a06a4,SEG03,targeted ranked lookup,2026-12-09,RPT-9271135085c791eeb766,1,1,first ID in ledger order,original record
+original,REC-55871719e7d7e4da04bc,SEG04,targeted ranked lookup,2026-12-09,RPT-6c3ea1f97b77c975e7c7,1,0,additional link,original record
+original,REC-f29c1f5038f0028bab1e,SEG04,targeted ranked lookup,2026-12-09,RPT-71560156fd16c4b12ccf,1,1,first ID in ledger order,original record
+original,REC-20f26823ba9eef366d82,SEG04,targeted ranked lookup,2026-12-09,RPT-71560156fd16c4b12ccf,1,0,additional link,original record
+original,REC-9c7d8965f9a93a3658e0,SEG04,targeted ranked lookup,2026-12-09,RPT-71560156fd16c4b12ccf,1,0,additional link,original record
+original,REC-7ee0466ef54202e03155,SEG04,targeted ranked lookup,2026-12-09,RPT-3e4ae85186d0d58e72c4,1,1,first ID in ledger order,original record
+original,REC-44bc18e7b3cb06cfbb77,SEG04,targeted ranked lookup,2026-12-09,RPT-82224b0ca2adcff55c98,1,1,first ID in ledger order,original record
+original,REC-a42ee38b537bc9fc846d,SEG04,targeted ranked lookup,2026-12-09,RPT-71560156fd16c4b12ccf,1,0,additional link,original record
+original,REC-62eebd07da1327a5659a,SEG04,targeted ranked lookup,2026-12-09,RPT-f1cc1124622b49015743,1,1,first ID in ledger order,original record
+original,REC-13b9ed80f5e0893b24a4,SEG04,targeted ranked lookup,2026-12-09,RPT-fc5b2a68212675aa7758,1,1,first ID in ledger order,original record
+original,REC-2271f32aaec39ce1d877,SEG04,targeted ranked lookup,2026-12-09,RPT-d977ae5753595452ad76,1,1,first ID in ledger order,original record
+original,REC-696529b82084febc274c,SEG04,targeted ranked lookup,2026-12-09,RPT-f8fee4315a592f6419ff,1,1,first ID in ledger order,original record
+original,REC-d3a85e8315682c380c53,SEG04,targeted ranked lookup,2026-12-09,RPT-b265b61d420dad2a7a2f,1,1,first ID in ledger order,original record
+original,REC-5f8f54d62bb11bcd7c72,SEG05,targeted ranked lookup,2026-12-09,RPT-9271135085c791eeb766,1,0,additional link,original record
+original,REC-6856220062f0bd544a63,SEG05,targeted ranked lookup,2026-12-09,RPT-70507416a82dec7d1344,1,1,first ID in ledger order,original record
+original,REC-f5f6b50a959ee5f60fbd,SEG05,targeted ranked lookup,2026-12-09,RPT-35af9e608a8805ab9fe9,1,1,first ID in ledger order,original record
+original,REC-16bc811666f9108d2d3c,SEG05,targeted ranked lookup,2026-12-09,RPT-a63235b8972773255922,1,1,first ID in ledger order,original record
+original,REC-f22dc279f18ba6761985,SEG06,targeted ranked lookup,2026-12-09,RPT-4cf3c790273cd24cb5b7,1,1,first ID in ledger order,original record
+original,REC-74d62b4358dca57d61e8,SEG07,targeted ranked lookup,2026-12-09,RPT-991fdc08a53b22d30f69,1,1,first ID in ledger order,original record
+original,REC-646b02a6987f9684db6a,SEG08,targeted ranked lookup,2026-12-09,RPT-7173f33e79b19bae729e,1,1,first ID in ledger order,original record
+original,REC-4e11ca321fe578ac3a57,SEG08,targeted ranked lookup,2026-12-09,RPT-4cf3c790273cd24cb5b7,1,0,additional link,original record
+original,REC-88c5a9d6554ff8b772f1,SEG08,targeted ranked lookup,2026-12-09,RPT-b3f9371a1f219a8e2039,1,1,first ID in ledger order,original record
+original,REC-4103b79239528f57f3ef,SEG08,targeted ranked lookup,2026-12-09,RPT-a88684d11835d49a4f90,1,1,first ID in ledger order,original record
+original,REC-b87120f2408bfd7b0d58,SEG08,targeted ranked lookup,2026-12-09,RPT-4cf3c790273cd24cb5b7,1,0,additional link,original record
+original,REC-8933e591ae59d782f165,SEG08,targeted ranked lookup,2026-12-09,RPT-69f79ae35ea76d501ce1,1,1,first ID in ledger order,original record
+original,REC-8aeba89940f6f92e51fa,SEG08,targeted ranked lookup,2026-12-09,RPT-9c948a3a7f1c37a91cd3,1,1,first ID in ledger order,original record
+original,REC-8383a09a285bb37df90e,SEG08,targeted ranked lookup,2026-12-09,RPT-a5e6ec4124e64478fece,1,1,first ID in ledger order,original record
+original,REC-dda5dd10438940243101,SEG08,targeted ranked lookup,2026-12-09,RPT-a37c40a6c3767931f8ac,1,1,first ID in ledger order,original record
+original,REC-4f16b52886cdfcd6e301,SEG08,targeted ranked lookup,2026-12-09,RPT-c0eb161c2ff250b69d54,1,1,first ID in ledger order,original record
+original,REC-cecd938c0f32e3fc3559,DET_SEARCH01,targeted ranked lookup,2026-12-09,RPT-17da78496767caf8efdb,1,1,first ID in ledger order,original record
+original,REC-9404d92a0428807def39,DET_SEARCH01,targeted ranked lookup,2026-12-09,RPT-be1acbee08b916379fde,1,1,first ID in ledger order,original record
+original,REC-e36108a3af60b63a3f53,DET_SEARCH01,targeted ranked lookup,2026-12-09,RPT-810a670705337934b26b,1,1,first ID in ledger order,original record
+original,REC-d4f76d9c556b05708a02,DET_SEARCH01,targeted ranked lookup,2026-12-09,RPT-f2f47cc2a7608d918081,1,1,first ID in ledger order,original record
+original,REC-1755e17662a50d6093b2,DET_SEARCH01,targeted ranked lookup,2026-12-09,RPT-66e67c7ec8fd244ea230,1,1,first ID in ledger order,original record
+original,REC-8cfc15d7e79f9547d453,DET_SEARCH01,targeted ranked lookup,2026-12-09,RPT-8ca925f3c4d955053ec9,1,1,first ID in ledger order,original record
+original,REC-e62f11d871eb0242a31d,DET_SEARCH01,targeted ranked lookup,2026-12-09,RPT-f46c5121ca0b28fd464c,1,1,first ID in ledger order,original record
+original,REC-c3d5e20ac0fdcc3245d0,DET_SEARCH01,targeted ranked lookup,2026-12-09,RPT-ab45f930b98e440bfeb8,1,1,first ID in ledger order,original record
+original,REC-9b166da6b3657d879609,DET_SEARCH01,targeted ranked lookup,2026-12-09,RPT-83c999f6e7f0f65a4f74,1,1,first ID in ledger order,original record
+original,REC-ed86cc3004c882b137ee,DET_SEARCH01,targeted ranked lookup,2026-12-09,RPT-61edf802dea25228387a,1,1,first ID in ledger order,original record
+original,REC-484f0e06f57412eb178c,DET_SEARCH01,targeted ranked lookup,2026-12-09,RPT-d91a787fd51aa6992490,1,1,first ID in ledger order,original record
+original,REC-f8df5a75adacf585e56a,DET_SEARCH01,targeted ranked lookup,2026-12-09,RPT-23419f4a6f0c0905817c,1,1,first ID in ledger order,original record
+original,REC-4836381c8df8e7668561,DET_SEARCH02,targeted ranked lookup,2026-12-09,RPT-b8554104c304893e1416,1,1,first ID in ledger order,original record
+original,REC-770885cadfce3ab2d5bf,DET_SEARCH02,targeted ranked lookup,2026-12-09,RPT-ab0a322fc64e482863bd,1,1,first ID in ledger order,original record
+original,REC-37a2094e406aa524c380,DET_SEARCH02,targeted ranked lookup,2026-12-09,RPT-9b9ffbfd91dbb5a60e3a,1,1,first ID in ledger order,original record
+original,REC-1cff73075b9df289b354,DET_SEARCH02,targeted ranked lookup,2026-12-09,RPT-29d1ff6e0052bac19575,1,1,first ID in ledger order,original record
+original,REC-fb13f6c449792f67cec6,DET_SEARCH02,targeted ranked lookup,2026-12-09,RPT-ab0a322fc64e482863bd,1,0,additional link,original record
+original,REC-6226c5ef3a793dc48d31,DET_SEARCH02,targeted ranked lookup,2026-12-09,RPT-ab0a322fc64e482863bd,1,0,additional link,original record
+original,REC-a878b91282b3ed3b8564,DET_SEARCH02,targeted ranked lookup,2026-12-09,RPT-ac6cb724653e6045fc3e,1,1,first ID in ledger order,original record
+original,REC-d030a25d1bd8c25691ee,DET_SEARCH02,targeted ranked lookup,2026-12-09,RPT-ab0a322fc64e482863bd,1,0,additional link,original record
+original,REC-9d0692908402d45f1edf,DET_SEARCH02,targeted ranked lookup,2026-12-09,RPT-756d69c8bcc59b99b94f,1,1,first ID in ledger order,original record
+original,REC-abd32f610c96d09c0278,DET_SEARCH02,targeted ranked lookup,2026-12-09,RPT-85fa102d9230727d7afb,1,1,first ID in ledger order,original record
+original,REC-a5b164a4737c27efc5f3,DET_SEARCH02,targeted ranked lookup,2026-12-09,RPT-5d5bd571d8e241532b02,1,1,first ID in ledger order,original record
+original,REC-db9d084aaafdedd0abe9,DET_SEARCH02,targeted ranked lookup,2026-12-09,RPT-b14570cf8e4e06a0bb2d,1,1,first ID in ledger order,original record
+original,REC-471fe42cf261a1423eaa,DET_SEARCH03,targeted ranked lookup,2026-12-09,RPT-a31da61c5c463a79a81c,1,1,first ID in ledger order,original record
+original,REC-8ff0036318a3f391640f,DET_SEARCH03,targeted ranked lookup,2026-12-09,RPT-c2f3017bdbd067a43de7,1,1,first ID in ledger order,original record
+original,REC-4db09e47c02c8700188d,DET_SEARCH03,targeted ranked lookup,2026-12-09,RPT-a4e0a00c8f44f0431364,1,1,first ID in ledger order,original record
+original,REC-43dadd280e931e06293e,DET_SEARCH03,targeted ranked lookup,2026-12-09,RPT-fd5102249f7afb8b6268,1,1,first ID in ledger order,original record
+original,REC-bc264b3f7b5df2f2644c,DET_SEARCH03,targeted ranked lookup,2026-12-09,RPT-e24a1616db9a51e7c9b0,1,1,first ID in ledger order,original record
+original,REC-25f1f97662cd7be8eb25,DET_SEARCH03,targeted ranked lookup,2026-12-09,RPT-7db2d37f3b108f46b092,1,1,first ID in ledger order,original record
+original,REC-4b41a10ab8abeecf6d4c,DET_SEARCH03,targeted ranked lookup,2026-12-09,RPT-fd5102249f7afb8b6268,1,0,additional link,original record
+original,REC-739310a8010558768846,DET_SEARCH03,targeted ranked lookup,2026-12-09,RPT-81adf3b4b2b0da88f3f5,1,1,first ID in ledger order,original record
+original,REC-c7d42f3c4328402df18a,DET_SEARCH03,targeted ranked lookup,2026-12-09,RPT-5c0116dd604297b19cd6,1,1,first ID in ledger order,original record
+original,REC-59509c8c5cec21bd8ef0,USER-SEEDS,user-supplied seed,,RPT-b58eed8256cafe547f5d,1,0,additional link,original record
+original,REC-3c8221bc2dc130b640e9,USER-SEEDS,user-supplied seed,,RPT-fe2bea91c95c2f1542a6,1,1,first ID in ledger order,original record
+original,REC-dac9ffa0de2673e88acf,USER-SEEDS,user-supplied seed,,RPT-c7ea9924f97b79060568,1,1,first ID in ledger order,original record
+original,REC-d3334d0ea581e3537ace,USER-SEEDS,user-supplied seed,,RPT-400c0a519f852d77e17b,1,1,first ID in ledger order,original record
+original,REC-bed97af411cc6499a8be,USER-SEEDS,user-supplied seed,,RPT-94a92fad28e906a95e79,1,1,first ID in ledger order,original record
+original,REC-7916ee080a6c1cbc4d42,PILOT-OTHER,pilot candidate check,,RPT-64bca32e994d01b5eea6,1,1,first ID in ledger order,original record
+original,REC-7f21ab1f609a82710e5c,PILOT-OTHER,pilot candidate check,,RPT-9a0eb2e7e38d2a66388f,1,1,first ID in ledger order,original record
+original,REC-7e199d35196cecae3f3a,HIST-PILOT-DATASETDM,targeted pilot lookup,2026-12-09,RPT-b89c030353c68f08c939,1,1,first ID in ledger order,original record
+original,REC-63a422e7feda732698e1,HIST-PILOT-KEMETER,targeted pilot lookup,2026-12-09,RPT-a497ac714ede47fbc9e2,1,1,first ID in ledger order,original record
+original,REC-74b2c487ab262118e444,HIST-CITE-MOT,related-review backward citation,2026-12-09,RPT-e0f052dd86b8477c2452,1,1,first ID in ledger order,original record
+original,REC-f90e39be29d25140e926,HIST-CITE-HIN,related-review backward citation,2026-12-09,RPT-db41d55c8d37fbf17110,1,0,additional link,original record
+original,REC-5a5b069c20762eabc539,HIST-R-CVF-SEG1-WINSYN,recovered ranked CVF lookup,2026-12-09,RPT-f5bacf683e13eac02c00,1,1,first ID in ledger order,original record
+original,T01-CVF-DETECT-SYNTH-R001,T01-CVF-DETECT-SYNTH,targeted ranked lookup,2026-12-09,RPT-4e0dc35b4ad5daefa5ed,1,0,additional link,linked to archived candidate
+original,T01-CVF-DETECT-SYNTH-R002,T01-CVF-DETECT-SYNTH,targeted ranked lookup,2026-12-09,RPT-dce7a83d52c3f12c9067,1,1,first ID in ledger order,linked to archived candidate
+original,T01-CVF-DETECT-SYNTH-R003,T01-CVF-DETECT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-5119b22e7af0970e13da,1,1,first ID in ledger order,new provisional report candidate
+original,T01-CVF-DETECT-SYNTH-R004,T01-CVF-DETECT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-ea91a0917ebfe2705d10,1,1,first ID in ledger order,new provisional report candidate
+original,T01-CVF-DETECT-SYNTH-R005,T01-CVF-DETECT-SYNTH,targeted ranked lookup,2026-12-09,RPT-fb7c8b4310220a6e7480,1,0,additional link,linked to archived candidate
+original,T01-CVF-DETECT-SYNTH-R006,T01-CVF-DETECT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-cdd3d92cb6c20cd9942f,1,1,first ID in ledger order,new provisional report candidate
+original,T01-CVF-DETECT-SYNTH-R007,T01-CVF-DETECT-SYNTH,targeted ranked lookup,2026-12-09,RPT-db41d55c8d37fbf17110,1,0,additional link,linked to archived candidate
+original,T01-CVF-DETECT-SYNTH-R008,T01-CVF-DETECT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-9dc6c1cd819e1044e6d7,1,1,first ID in ledger order,new provisional report candidate
+original,T01-CVF-DETECT-SYNTH-R009,T01-CVF-DETECT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-9b125b1ca7e3438ecfc7,1,1,first ID in ledger order,new provisional report candidate
+original,T01-CVF-DETECT-SYNTH-R010,T01-CVF-DETECT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-0849aaab1f90c7c5e3a7,1,1,first ID in ledger order,new provisional report candidate
+original,T01-CVF-DETECT-SYNTH-R011,T01-CVF-DETECT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-c524bd96f63b39e1b80c,1,1,first ID in ledger order,new provisional report candidate
+original,T01-CVF-SEGMENT-SYNTH-R001,T01-CVF-SEGMENT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-14c6b17ee0e0ebab4e7e,1,1,first ID in ledger order,new provisional report candidate
+original,T01-CVF-SEGMENT-SYNTH-R002,T01-CVF-SEGMENT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-14c6b17ee0e0ebab4e7e,1,0,additional link,linked to another new search fragment
+original,T01-CVF-SEGMENT-SYNTH-R003,T01-CVF-SEGMENT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-14c6b17ee0e0ebab4e7e,1,0,additional link,linked to another new search fragment
+original,T01-CVF-SEGMENT-SYNTH-R004,T01-CVF-SEGMENT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-8ac55abe2e69150aca24,1,1,first ID in ledger order,new provisional report candidate
+original,T01-CVF-SEGMENT-SYNTH-R005,T01-CVF-SEGMENT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-f991386cfa39c6bd3fc3,1,1,first ID in ledger order,new provisional report candidate
+original,T01-CVF-SEGMENT-SYNTH-R006,T01-CVF-SEGMENT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-9760dc93d9995d8a9904,1,1,first ID in ledger order,new provisional report candidate
+original,T01-CVF-SEGMENT-SYNTH-R007,T01-CVF-SEGMENT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-3b37350ecf149252dc6b,1,1,first ID in ledger order,new provisional report candidate
+original,T01-CVF-SEGMENT-SYNTH-R008,T01-CVF-SEGMENT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-e0beded56dd94b7d9e41,1,1,first ID in ledger order,new provisional report candidate
+original,T01-CVF-SEGMENT-SYNTH-R009,T01-CVF-SEGMENT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-6160f370a70eaf71a4f1,1,1,first ID in ledger order,new provisional report candidate
+original,T01-CVF-SEGMENT-SYNTH-R010,T01-CVF-SEGMENT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-0e5b508f99407c938444,1,1,first ID in ledger order,new provisional report candidate
+original,T01-CVF-SEGMENT-SYNTH-R011,T01-CVF-SEGMENT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-0e5b508f99407c938444,1,0,additional link,linked to another new search fragment
+original,T01-ECCV-DETECT-SYNTH-R001,T01-ECCV-DETECT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-3cac093e7074c91f8d3a,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ECCV-DETECT-SYNTH-R002,T01-ECCV-DETECT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-cfba036a28af5a260c90,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ECCV-DETECT-SYNTH-R003,T01-ECCV-DETECT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-f404594966e6d747aa15,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ECCV-DETECT-SYNTH-R004,T01-ECCV-DETECT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-f404594966e6d747aa15,1,0,additional link,linked to another new search fragment
+original,T01-ECCV-DETECT-SYNTH-R005,T01-ECCV-DETECT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-e91759b188cd20a113d7,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ECCV-DETECT-SYNTH-R006,T01-ECCV-DETECT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-66922e185f1e4a5a2b63,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ECCV-DETECT-SYNTH-R007,T01-ECCV-DETECT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-66922e185f1e4a5a2b63,1,0,additional link,linked to another new search fragment
+original,T01-ECCV-DETECT-SYNTH-R008,T01-ECCV-DETECT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-7b61f71e8a36332b4a1f,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ECCV-DETECT-SYNTH-R009,T01-ECCV-DETECT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-3cac093e7074c91f8d3a,1,0,additional link,linked to another new search fragment
+original,T01-ECCV-DETECT-SYNTH-R010,T01-ECCV-DETECT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-c222e89c218c2e804895,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ECCV-DETECT-SYNTH-R011,T01-ECCV-DETECT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-3cac093e7074c91f8d3a,1,0,additional link,linked to another new search fragment
+original,T01-ECCV-SEGMENT-SYNTH-R001,T01-ECCV-SEGMENT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-4bb2565456f2bc7bb29d,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ECCV-SEGMENT-SYNTH-R002,T01-ECCV-SEGMENT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-4bb2565456f2bc7bb29d,1,0,additional link,linked to another new search fragment
+original,T01-ECCV-SEGMENT-SYNTH-R003,T01-ECCV-SEGMENT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-70033e29605efb392b17,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ECCV-SEGMENT-SYNTH-R004,T01-ECCV-SEGMENT-SYNTH,targeted ranked lookup,2026-12-09,RPT-9271135085c791eeb766,1,0,additional link,linked to archived candidate
+original,T01-ECCV-SEGMENT-SYNTH-R005,T01-ECCV-SEGMENT-SYNTH,targeted ranked lookup,2026-12-09,RPT-9271135085c791eeb766,1,0,additional link,linked to archived candidate
+original,T01-ECCV-SEGMENT-SYNTH-R006,T01-ECCV-SEGMENT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-640ae02170032da174a1,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ECCV-SEGMENT-SYNTH-R007,T01-ECCV-SEGMENT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-4bb2565456f2bc7bb29d,1,0,additional link,linked to another new search fragment
+original,T01-ECCV-SEGMENT-SYNTH-R008,T01-ECCV-SEGMENT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-66922e185f1e4a5a2b63,1,0,additional link,linked to another new search fragment
+original,T01-ECCV-SEGMENT-SYNTH-R009,T01-ECCV-SEGMENT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-ab76079a09b36a514ff7,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ECCV-SEGMENT-SYNTH-R010,T01-ECCV-SEGMENT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-640ae02170032da174a1,1,0,additional link,linked to another new search fragment
+original,T01-ECCV-SEGMENT-SYNTH-R011,T01-ECCV-SEGMENT-SYNTH,targeted ranked lookup,2026-12-09,RPT-9271135085c791eeb766,1,0,additional link,linked to archived candidate
+original,T01-OPENREVIEW-DETECT-SYNTH-R001,T01-OPENREVIEW-DETECT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-14123c0a48191c694460,1,1,first ID in ledger order,new provisional report candidate
+original,T01-OPENREVIEW-DETECT-SYNTH-R002,T01-OPENREVIEW-DETECT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-e92d362df1108d92084f,1,1,first ID in ledger order,new provisional report candidate
+original,T01-OPENREVIEW-DETECT-SYNTH-R003,T01-OPENREVIEW-DETECT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-03b57df77bc691ce5322,1,1,first ID in ledger order,new provisional report candidate
+original,T01-OPENREVIEW-DETECT-SYNTH-R004,T01-OPENREVIEW-DETECT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-1c8a9a24711c0a5c984d,1,1,first ID in ledger order,new provisional report candidate
+original,T01-OPENREVIEW-DETECT-SYNTH-R005,T01-OPENREVIEW-DETECT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-332d56e9dff158702596,1,1,first ID in ledger order,new provisional report candidate
+original,T01-OPENREVIEW-DETECT-SYNTH-R006,T01-OPENREVIEW-DETECT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-e18d2ea509e8da8c55aa,1,1,first ID in ledger order,new provisional report candidate
+original,T01-OPENREVIEW-DETECT-SYNTH-R007,T01-OPENREVIEW-DETECT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-43f1700a4853c18bb872,1,1,first ID in ledger order,new provisional report candidate
+original,T01-OPENREVIEW-DETECT-SYNTH-R008,T01-OPENREVIEW-DETECT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-c40e85dbfed48777531c,1,1,first ID in ledger order,new provisional report candidate
+original,T01-OPENREVIEW-DETECT-SYNTH-R009,T01-OPENREVIEW-DETECT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-54e02e65a3ad18a72f4c,1,1,first ID in ledger order,new provisional report candidate
+original,T01-OPENREVIEW-DETECT-SYNTH-R010,T01-OPENREVIEW-DETECT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-d5da5a57ef777aa2523b,1,1,first ID in ledger order,new provisional report candidate
+original,T01-OPENREVIEW-DETECT-SYNTH-R011,T01-OPENREVIEW-DETECT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-2fda36bd48be380e616f,1,1,first ID in ledger order,new provisional report candidate
+original,T01-OPENREVIEW-SEGMENT-SYNTH-R001,T01-OPENREVIEW-SEGMENT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-74950bc6b42cb2192bd5,1,1,first ID in ledger order,new provisional report candidate
+original,T01-OPENREVIEW-SEGMENT-SYNTH-R002,T01-OPENREVIEW-SEGMENT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-6889959f6fc2b2a88457,1,1,first ID in ledger order,new provisional report candidate
+original,T01-OPENREVIEW-SEGMENT-SYNTH-R003,T01-OPENREVIEW-SEGMENT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-468d575acde0d6e819c1,1,1,first ID in ledger order,new provisional report candidate
+original,T01-OPENREVIEW-SEGMENT-SYNTH-R004,T01-OPENREVIEW-SEGMENT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-c40e85dbfed48777531c,1,0,additional link,linked to another new search fragment
+original,T01-OPENREVIEW-SEGMENT-SYNTH-R005,T01-OPENREVIEW-SEGMENT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-1f54464ae825a9e9ed8d,1,1,first ID in ledger order,new provisional report candidate
+original,T01-OPENREVIEW-SEGMENT-SYNTH-R006,T01-OPENREVIEW-SEGMENT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-2c24684361080965ac0f,1,1,first ID in ledger order,new provisional report candidate
+original,T01-OPENREVIEW-SEGMENT-SYNTH-R007,T01-OPENREVIEW-SEGMENT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-a06d2a7b3708b72ff4cd,1,1,first ID in ledger order,new provisional report candidate
+original,T01-OPENREVIEW-SEGMENT-SYNTH-R008,T01-OPENREVIEW-SEGMENT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-a0c25f7b96f62dd2cf0a,1,1,first ID in ledger order,new provisional report candidate
+original,T01-OPENREVIEW-SEGMENT-SYNTH-R009,T01-OPENREVIEW-SEGMENT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-4bdb86c2f96d3604e860,1,1,first ID in ledger order,new provisional report candidate
+original,T01-OPENREVIEW-SEGMENT-SYNTH-R010,T01-OPENREVIEW-SEGMENT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-f956587aea90b897b105,1,1,first ID in ledger order,new provisional report candidate
+original,T01-OPENREVIEW-SEGMENT-SYNTH-R011,T01-OPENREVIEW-SEGMENT-SYNTH,targeted ranked lookup,2026-12-09,RPT-S-a33adbe859958076d25a,1,1,first ID in ledger order,new provisional report candidate
+original,T01-PUBMED-DETECT-R001,T01-PUBMED-DETECT,targeted ranked lookup,2026-12-09,RPT-S-461266369e7dfe6e1757,1,1,first ID in ledger order,new provisional report candidate
+original,T01-PUBMED-DETECT-R002,T01-PUBMED-DETECT,targeted ranked lookup,2026-12-09,RPT-S-157139c8e5b8682ad82d,1,1,first ID in ledger order,new provisional report candidate
+original,T01-PUBMED-DETECT-R003,T01-PUBMED-DETECT,targeted ranked lookup,2026-12-09,RPT-S-9028bb3370c0238bbef4,1,1,first ID in ledger order,new provisional report candidate
+original,T01-PUBMED-DETECT-R004,T01-PUBMED-DETECT,targeted ranked lookup,2026-12-09,RPT-S-4073be918206dea3902f,1,1,first ID in ledger order,new provisional report candidate
+original,T01-PUBMED-DETECT-R005,T01-PUBMED-DETECT,targeted ranked lookup,2026-12-09,RPT-S-15e3b3b05b4a59b5e072,1,1,first ID in ledger order,new provisional report candidate
+original,T01-PUBMED-DETECT-R006,T01-PUBMED-DETECT,targeted ranked lookup,2026-12-09,RPT-S-ad17a327bd331d024056,1,1,first ID in ledger order,new provisional report candidate
+original,T01-PUBMED-DETECT-R007,T01-PUBMED-DETECT,targeted ranked lookup,2026-12-09,RPT-S-b6166b315c64dc84abe2,1,1,first ID in ledger order,new provisional report candidate
+original,T01-PUBMED-DETECT-R008,T01-PUBMED-DETECT,targeted ranked lookup,2026-12-09,RPT-S-4073be918206dea3902f,1,0,additional link,linked to another new search fragment
+original,T01-PUBMED-DETECT-R009,T01-PUBMED-DETECT,targeted ranked lookup,2026-12-09,RPT-S-50abede31f0bd61b7b2e,1,1,first ID in ledger order,new provisional report candidate
+original,T01-PUBMED-DETECT-R010,T01-PUBMED-DETECT,targeted ranked lookup,2026-12-09,RPT-S-42e37443d5d29d25ccf4,1,1,first ID in ledger order,new provisional report candidate
+original,T01-PUBMED-DETECT-R011,T01-PUBMED-DETECT,targeted ranked lookup,2026-12-09,RPT-S-10db266e373a3ac71e29,1,1,first ID in ledger order,new provisional report candidate
+original,T01-PUBMED-DETECT-R012,T01-PUBMED-DETECT,targeted ranked lookup,2026-12-09,RPT-S-b4852b1dc7ab0e05b976,1,1,first ID in ledger order,new provisional report candidate
+original,T01-PUBMED-DETECT-R013,T01-PUBMED-DETECT,targeted ranked lookup,2026-12-09,RPT-S-31d380186daed5de6c72,1,1,first ID in ledger order,new provisional report candidate
+original,T01-PUBMED-DETECT-R014,T01-PUBMED-DETECT,targeted ranked lookup,2026-12-09,RPT-S-054f0ef7bb385ca14edc,1,1,first ID in ledger order,new provisional report candidate
+original,T01-PUBMED-DETECT-R015,T01-PUBMED-DETECT,targeted ranked lookup,2026-12-09,RPT-S-3cc105f60402880e2179,1,1,first ID in ledger order,new provisional report candidate
+original,T01-PUBMED-DETECT-R016,T01-PUBMED-DETECT,targeted ranked lookup,2026-12-09,RPT-S-6b49f324afcd2dd0c010,1,1,first ID in ledger order,new provisional report candidate
+original,T01-PUBMED-DETECT-R017,T01-PUBMED-DETECT,targeted ranked lookup,2026-12-09,RPT-S-c79cab0580d73a356ce0,1,1,first ID in ledger order,new provisional report candidate
+original,T01-PUBMED-DETECT-R018,T01-PUBMED-DETECT,targeted ranked lookup,2026-12-09,RPT-S-1b0ed45a61860128507a,1,1,first ID in ledger order,new provisional report candidate
+original,T01-PUBMED-SEGMENT-R001,T01-PUBMED-SEGMENT,targeted ranked lookup,2026-12-09,RPT-S-d98e7677d2ad093f9605,1,1,first ID in ledger order,new provisional report candidate
+original,T01-PUBMED-SEGMENT-R002,T01-PUBMED-SEGMENT,targeted ranked lookup,2026-12-09,RPT-S-e194a55d4e420c304038,1,1,first ID in ledger order,new provisional report candidate
+original,T01-PUBMED-SEGMENT-R003,T01-PUBMED-SEGMENT,targeted ranked lookup,2026-12-09,RPT-S-e74608c18b61eb8aa03f,1,1,first ID in ledger order,new provisional report candidate
+original,T01-PUBMED-SEGMENT-R004,T01-PUBMED-SEGMENT,targeted ranked lookup,2026-12-09,RPT-S-245e673570786e09f80b,1,1,first ID in ledger order,new provisional report candidate
+original,T01-PUBMED-SEGMENT-R005,T01-PUBMED-SEGMENT,targeted ranked lookup,2026-12-09,RPT-S-14f7d740ac292a0c2715,1,1,first ID in ledger order,new provisional report candidate
+original,T01-PUBMED-SEGMENT-R006,T01-PUBMED-SEGMENT,targeted ranked lookup,2026-12-09,RPT-S-17e7aa968e9c7acee556,1,1,first ID in ledger order,new provisional report candidate
+original,T01-PUBMED-SEGMENT-R007,T01-PUBMED-SEGMENT,targeted ranked lookup,2026-12-09,RPT-S-289d961fb4277ca7de65,1,1,first ID in ledger order,new provisional report candidate
+original,T01-PUBMED-SEGMENT-R008,T01-PUBMED-SEGMENT,targeted ranked lookup,2026-12-09,RPT-S-9b7d650cf1a4d08bda2a,1,1,first ID in ledger order,new provisional report candidate
+original,T01-PUBMED-SEGMENT-R009,T01-PUBMED-SEGMENT,targeted ranked lookup,2026-12-09,RPT-S-17e7aa968e9c7acee556,1,0,additional link,linked to another new search fragment
+original,T01-PUBMED-SEGMENT-R010,T01-PUBMED-SEGMENT,targeted ranked lookup,2026-12-09,RPT-S-3a8e068d6738a8265834,1,1,first ID in ledger order,new provisional report candidate
+original,T01-PUBMED-SEGMENT-R011,T01-PUBMED-SEGMENT,targeted ranked lookup,2026-12-09,RPT-S-e827205771bae500973a,1,1,first ID in ledger order,new provisional report candidate
+original,T01-PUBMED-SEGMENT-R012,T01-PUBMED-SEGMENT,targeted ranked lookup,2026-12-09,RPT-S-11d09ad572ed0842e004,1,1,first ID in ledger order,new provisional report candidate
+original,T01-PUBMED-SEGMENT-R013,T01-PUBMED-SEGMENT,targeted ranked lookup,2026-12-09,RPT-S-11d09ad572ed0842e004,1,0,additional link,linked to another new search fragment
+original,T01-PUBMED-SEGMENT-R014,T01-PUBMED-SEGMENT,targeted ranked lookup,2026-12-09,RPT-S-4073be918206dea3902f,1,0,additional link,linked to another new search fragment
+original,T01-PUBMED-SEGMENT-R015,T01-PUBMED-SEGMENT,targeted ranked lookup,2026-12-09,RPT-S-3442abccc560c0a49d8b,1,1,first ID in ledger order,new provisional report candidate
+original,T01-PUBMED-SEGMENT-R016,T01-PUBMED-SEGMENT,targeted ranked lookup,2026-12-09,RPT-S-c9675aa7d60c090ca0ac,1,1,first ID in ledger order,new provisional report candidate
+original,T01-PUBMED-SEGMENT-R017,T01-PUBMED-SEGMENT,targeted ranked lookup,2026-12-09,RPT-S-152f95327cf782943569,1,1,first ID in ledger order,new provisional report candidate
+original,T01-PUBMED-SEGMENT-R018,T01-PUBMED-SEGMENT,targeted ranked lookup,2026-12-09,RPT-S-51e1c554bfa04e08a2e3,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-DET-GRAPHICS-R001,T01-ARX-DET-GRAPHICS,arXiv ranked full-text extension,2026-12-09,RPT-S-78be76a553caeea964c4,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-DET-GRAPHICS-R002,T01-ARX-DET-GRAPHICS,arXiv ranked full-text extension,2026-12-09,RPT-S-4d7b33903d251919f99a,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-DET-GRAPHICS-R003,T01-ARX-DET-GRAPHICS,arXiv ranked full-text extension,2026-12-09,RPT-S-0af0e76569afed097f76,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-DET-GRAPHICS-R004,T01-ARX-DET-GRAPHICS,arXiv ranked full-text extension,2026-12-09,RPT-S-b8e1633259e7dd2d2db6,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-DET-GRAPHICS-R005,T01-ARX-DET-GRAPHICS,arXiv ranked full-text extension,2026-12-09,RPT-S-78be76a553caeea964c4,1,0,additional link,linked to another new search fragment
+original,T01-ARX-DET-GRAPHICS-R006,T01-ARX-DET-GRAPHICS,arXiv ranked full-text extension,2026-12-09,RPT-17da78496767caf8efdb,1,0,additional link,linked to archived candidate
+original,T01-ARX-DET-GRAPHICS-R007,T01-ARX-DET-GRAPHICS,arXiv ranked full-text extension,2026-12-09,RPT-S-00bff12a82454d9287e2,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-DET-GRAPHICS-R008,T01-ARX-DET-GRAPHICS,arXiv ranked full-text extension,2026-12-09,RPT-3971d96622c7ff8598dd,1,1,first ID in ledger order,linked to archived candidate
+original,T01-ARX-DET-GRAPHICS-R009,T01-ARX-DET-GRAPHICS,arXiv ranked full-text extension,2026-12-09,RPT-S-a66bec77c208d0a25e31,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-DET-GRAPHICS-R010,T01-ARX-DET-GRAPHICS,arXiv ranked full-text extension,2026-12-09,RPT-S-147616396fc326753f97,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-DET-GRAPHICS-R011,T01-ARX-DET-GRAPHICS,arXiv ranked full-text extension,2026-12-09,RPT-S-0e824d981f427bbdafe3,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-DET-GRAPHICS-R012,T01-ARX-DET-GRAPHICS,arXiv ranked full-text extension,2026-12-09,RPT-c3d7a007fade366e7e1b,1,0,additional link,linked to archived candidate
+original,T01-ARX-DET-GRAPHICS-R013,T01-ARX-DET-GRAPHICS,arXiv ranked full-text extension,2026-12-09,RPT-S-f01211d3ae1916e0b561,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-DET-GRAPHICS-R014,T01-ARX-DET-GRAPHICS,arXiv ranked full-text extension,2026-12-09,RPT-S-a66bec77c208d0a25e31,1,0,additional link,linked to another new search fragment
+original,T01-ARX-DET-GRAPHICS-R015,T01-ARX-DET-GRAPHICS,arXiv ranked full-text extension,2026-12-09,RPT-S-f01211d3ae1916e0b561,1,0,additional link,linked to another new search fragment
+original,T01-ARX-DET-GRAPHICS-R016,T01-ARX-DET-GRAPHICS,arXiv ranked full-text extension,2026-12-09,RPT-S-ac32ed5c60f3d0df21fc,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-DET-GRAPHICS-R017,T01-ARX-DET-GRAPHICS,arXiv ranked full-text extension,2026-12-09,RPT-S-147616396fc326753f97,1,0,additional link,linked to another new search fragment
+original,T01-ARX-DET-GRAPHICS-R018,T01-ARX-DET-GRAPHICS,arXiv ranked full-text extension,2026-12-09,RPT-S-245bb5ad0711ac8ac91b,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-SEG-GRAPHICS-R001,T01-ARX-SEG-GRAPHICS,arXiv ranked full-text extension,2026-12-09,RPT-S-213aa3440ba4cb3085d9,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-SEG-GRAPHICS-R002,T01-ARX-SEG-GRAPHICS,arXiv ranked full-text extension,2026-12-09,RPT-7900b4a50603fc3870f0,1,0,additional link,linked to archived candidate
+original,T01-ARX-SEG-GRAPHICS-R003,T01-ARX-SEG-GRAPHICS,arXiv ranked full-text extension,2026-12-09,RPT-S-06bdb2c89fac9b5dd72f,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-SEG-GRAPHICS-R004,T01-ARX-SEG-GRAPHICS,arXiv ranked full-text extension,2026-12-09,RPT-S-5d8ca040915ee7d7fa36,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-SEG-GRAPHICS-R005,T01-ARX-SEG-GRAPHICS,arXiv ranked full-text extension,2026-12-09,RPT-S-28f7597b905dbb49ff13,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-SEG-GRAPHICS-R006,T01-ARX-SEG-GRAPHICS,arXiv ranked full-text extension,2026-12-09,RPT-S-f82ae2bb943ff9a4f286,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-SEG-GRAPHICS-R007,T01-ARX-SEG-GRAPHICS,arXiv ranked full-text extension,2026-12-09,RPT-S-f82ae2bb943ff9a4f286,1,0,additional link,linked to another new search fragment
+original,T01-ARX-SEG-GRAPHICS-R008,T01-ARX-SEG-GRAPHICS,arXiv ranked full-text extension,2026-12-09,RPT-S-213aa3440ba4cb3085d9,1,0,additional link,linked to another new search fragment
+original,T01-ARX-SEG-GRAPHICS-R009,T01-ARX-SEG-GRAPHICS,arXiv ranked full-text extension,2026-12-09,RPT-S-96fa2d05a4b866307fe8,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-SEG-GRAPHICS-R010,T01-ARX-SEG-GRAPHICS,arXiv ranked full-text extension,2026-12-09,RPT-S-36552b5a0cd23cf802bf,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-SEG-GRAPHICS-R011,T01-ARX-SEG-GRAPHICS,arXiv ranked full-text extension,2026-12-09,RPT-S-0dda1ce1018ae690a8ba,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-SEG-GRAPHICS-R012,T01-ARX-SEG-GRAPHICS,arXiv ranked full-text extension,2026-12-09,RPT-S-1ed804afc096321f4736,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-SEG-GRAPHICS-R013,T01-ARX-SEG-GRAPHICS,arXiv ranked full-text extension,2026-12-09,RPT-S-45355d9e9edf99eb0be4,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-SEG-GRAPHICS-R014,T01-ARX-SEG-GRAPHICS,arXiv ranked full-text extension,2026-12-09,RPT-S-213aa3440ba4cb3085d9,1,0,additional link,linked to another new search fragment
+original,T01-ARX-SEG-GRAPHICS-R015,T01-ARX-SEG-GRAPHICS,arXiv ranked full-text extension,2026-12-09,RPT-S-4864ae2ce678c23204a0,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-SEG-GRAPHICS-R016,T01-ARX-SEG-GRAPHICS,arXiv ranked full-text extension,2026-12-09,RPT-S-fb5ed042316bbd655a44,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-SEG-GRAPHICS-R017,T01-ARX-SEG-GRAPHICS,arXiv ranked full-text extension,2026-12-09,RPT-S-d9a29ba93927ac93e2e7,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-SEG-GRAPHICS-R018,T01-ARX-SEG-GRAPHICS,arXiv ranked full-text extension,2026-12-09,RPT-S-434a4e6c83a01f772613,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-DET-LEARNED-R001,T01-ARX-DET-LEARNED,arXiv ranked full-text extension,2026-12-09,RPT-S-f01211d3ae1916e0b561,1,0,additional link,linked to another new search fragment
+original,T01-ARX-DET-LEARNED-R002,T01-ARX-DET-LEARNED,arXiv ranked full-text extension,2026-12-09,RPT-S-f01211d3ae1916e0b561,1,0,additional link,linked to another new search fragment
+original,T01-ARX-DET-LEARNED-R003,T01-ARX-DET-LEARNED,arXiv ranked full-text extension,2026-12-09,RPT-S-147616396fc326753f97,1,0,additional link,linked to another new search fragment
+original,T01-ARX-DET-LEARNED-R004,T01-ARX-DET-LEARNED,arXiv ranked full-text extension,2026-12-09,RPT-S-3500d6f007b779ef5a89,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-DET-LEARNED-R005,T01-ARX-DET-LEARNED,arXiv ranked full-text extension,2026-12-09,RPT-S-dea73af4743a49041204,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-DET-LEARNED-R006,T01-ARX-DET-LEARNED,arXiv ranked full-text extension,2026-12-09,RPT-S-f01b36563e21a4e58f0f,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-DET-LEARNED-R007,T01-ARX-DET-LEARNED,arXiv ranked full-text extension,2026-12-09,RPT-S-dea73af4743a49041204,1,0,additional link,linked to another new search fragment
+original,T01-ARX-DET-LEARNED-R008,T01-ARX-DET-LEARNED,arXiv ranked full-text extension,2026-12-09,RPT-S-f01211d3ae1916e0b561,1,0,additional link,linked to another new search fragment
+original,T01-ARX-DET-LEARNED-R009,T01-ARX-DET-LEARNED,arXiv ranked full-text extension,2026-12-09,RPT-S-c660d783f7b1912491be,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-DET-LEARNED-R010,T01-ARX-DET-LEARNED,arXiv ranked full-text extension,2026-12-09,RPT-f2dd6d6e1be16a5316de,1,0,additional link,linked to archived candidate
+original,T01-ARX-DET-LEARNED-R011,T01-ARX-DET-LEARNED,arXiv ranked full-text extension,2026-12-09,RPT-S-ed3566ce57a7cfdf7ff7,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-DET-LEARNED-R012,T01-ARX-DET-LEARNED,arXiv ranked full-text extension,2026-12-09,RPT-S-3500d6f007b779ef5a89,1,0,additional link,linked to another new search fragment
+original,T01-ARX-DET-LEARNED-R013,T01-ARX-DET-LEARNED,arXiv ranked full-text extension,2026-12-09,RPT-S-f01b36563e21a4e58f0f,1,0,additional link,linked to another new search fragment
+original,T01-ARX-DET-LEARNED-R014,T01-ARX-DET-LEARNED,arXiv ranked full-text extension,2026-12-09,RPT-S-dea73af4743a49041204,1,0,additional link,linked to another new search fragment
+original,T01-ARX-DET-LEARNED-R015,T01-ARX-DET-LEARNED,arXiv ranked full-text extension,2026-12-09,RPT-0ed35f78b652df6e8b30,1,0,additional link,linked to archived candidate
+original,T01-ARX-DET-LEARNED-R016,T01-ARX-DET-LEARNED,arXiv ranked full-text extension,2026-12-09,RPT-S-dea73af4743a49041204,1,0,additional link,linked to another new search fragment
+original,T01-ARX-DET-LEARNED-R017,T01-ARX-DET-LEARNED,arXiv ranked full-text extension,2026-12-09,RPT-S-f01211d3ae1916e0b561,1,0,additional link,linked to another new search fragment
+original,T01-ARX-DET-LEARNED-R018,T01-ARX-DET-LEARNED,arXiv ranked full-text extension,2026-12-09,RPT-S-c4b529aaa385aeaf7d53,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-SEG-LEARNED-R001,T01-ARX-SEG-LEARNED,arXiv ranked full-text extension,2026-12-09,RPT-S-1ed804afc096321f4736,1,0,additional link,linked to another new search fragment
+original,T01-ARX-SEG-LEARNED-R002,T01-ARX-SEG-LEARNED,arXiv ranked full-text extension,2026-12-09,RPT-S-142a653c9867d52d5d9f,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-SEG-LEARNED-R003,T01-ARX-SEG-LEARNED,arXiv ranked full-text extension,2026-12-09,RPT-S-142a653c9867d52d5d9f,1,0,additional link,linked to another new search fragment
+original,T01-ARX-SEG-LEARNED-R004,T01-ARX-SEG-LEARNED,arXiv ranked full-text extension,2026-12-09,RPT-S-dc3c888119c7cccf1a83,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-SEG-LEARNED-R005,T01-ARX-SEG-LEARNED,arXiv ranked full-text extension,2026-12-09,RPT-S-f82ae2bb943ff9a4f286,1,0,additional link,linked to another new search fragment
+original,T01-ARX-SEG-LEARNED-R006,T01-ARX-SEG-LEARNED,arXiv ranked full-text extension,2026-12-09,RPT-S-f82ae2bb943ff9a4f286,1,0,additional link,linked to another new search fragment
+original,T01-ARX-SEG-LEARNED-R007,T01-ARX-SEG-LEARNED,arXiv ranked full-text extension,2026-12-09,RPT-S-0cb5d8d5648784f8bdc0,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-SEG-LEARNED-R008,T01-ARX-SEG-LEARNED,arXiv ranked full-text extension,2026-12-09,RPT-S-9e18d68843863d7d20f9,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-SEG-LEARNED-R009,T01-ARX-SEG-LEARNED,arXiv ranked full-text extension,2026-12-09,RPT-S-691dc7afc3b5e06544e6,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-SEG-LEARNED-R010,T01-ARX-SEG-LEARNED,arXiv ranked full-text extension,2026-12-09,RPT-S-20c04682496846951e31,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-SEG-LEARNED-R011,T01-ARX-SEG-LEARNED,arXiv ranked full-text extension,2026-12-09,RPT-S-7ec6df74e05c5fca3641,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-SEG-LEARNED-R012,T01-ARX-SEG-LEARNED,arXiv ranked full-text extension,2026-12-09,RPT-S-fb5ed042316bbd655a44,1,0,additional link,linked to another new search fragment
+original,T01-ARX-SEG-LEARNED-R013,T01-ARX-SEG-LEARNED,arXiv ranked full-text extension,2026-12-09,RPT-S-d24bbd5eac4432249324,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-SEG-LEARNED-R014,T01-ARX-SEG-LEARNED,arXiv ranked full-text extension,2026-12-09,RPT-S-783e13962ee5964bca4a,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-SEG-LEARNED-R015,T01-ARX-SEG-LEARNED,arXiv ranked full-text extension,2026-12-09,RPT-S-f82ae2bb943ff9a4f286,1,0,additional link,linked to another new search fragment
+original,T01-ARX-SEG-LEARNED-R016,T01-ARX-SEG-LEARNED,arXiv ranked full-text extension,2026-12-09,RPT-S-0cb5d8d5648784f8bdc0,1,0,additional link,linked to another new search fragment
+original,T01-ARX-SEG-LEARNED-R017,T01-ARX-SEG-LEARNED,arXiv ranked full-text extension,2026-12-09,RPT-7900b4a50603fc3870f0,1,0,additional link,linked to archived candidate
+original,T01-ARX-SEG-LEARNED-R018,T01-ARX-SEG-LEARNED,arXiv ranked full-text extension,2026-12-09,RPT-S-e7f4e10db2b78ec4aca4,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-DET-BUDGET-R001,T01-ARX-DET-BUDGET,arXiv ranked full-text extension,2026-12-09,RPT-S-a44eb9a3ee8538a118e5,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-DET-BUDGET-R002,T01-ARX-DET-BUDGET,arXiv ranked full-text extension,2026-12-09,RPT-S-28f7597b905dbb49ff13,1,0,additional link,linked to another new search fragment
+original,T01-ARX-DET-BUDGET-R003,T01-ARX-DET-BUDGET,arXiv ranked full-text extension,2026-12-09,RPT-S-e18780cf14ed6310e3f1,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-DET-BUDGET-R004,T01-ARX-DET-BUDGET,arXiv ranked full-text extension,2026-12-09,RPT-S-e18780cf14ed6310e3f1,1,0,additional link,linked to another new search fragment
+original,T01-ARX-DET-BUDGET-R005,T01-ARX-DET-BUDGET,arXiv ranked full-text extension,2026-12-09,RPT-S-e18780cf14ed6310e3f1,1,0,additional link,linked to another new search fragment
+original,T01-ARX-DET-BUDGET-R006,T01-ARX-DET-BUDGET,arXiv ranked full-text extension,2026-12-09,RPT-S-134267e137ced775126a,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-DET-BUDGET-R007,T01-ARX-DET-BUDGET,arXiv ranked full-text extension,2026-12-09,RPT-7c0d29a9f477017da9bc,1,0,additional link,linked to archived candidate
+original,T01-ARX-DET-BUDGET-R008,T01-ARX-DET-BUDGET,arXiv ranked full-text extension,2026-12-09,RPT-f4687dc3bf65d135b232,1,0,additional link,linked to archived candidate
+original,T01-ARX-DET-BUDGET-R009,T01-ARX-DET-BUDGET,arXiv ranked full-text extension,2026-12-09,RPT-S-ad0b7646d71c19fcae09,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-DET-BUDGET-R010,T01-ARX-DET-BUDGET,arXiv ranked full-text extension,2026-12-09,RPT-S-e18780cf14ed6310e3f1,1,0,additional link,linked to another new search fragment
+original,T01-ARX-DET-BUDGET-R011,T01-ARX-DET-BUDGET,arXiv ranked full-text extension,2026-12-09,RPT-S-c5988cdb5634ea47962f,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-DET-BUDGET-R012,T01-ARX-DET-BUDGET,arXiv ranked full-text extension,2026-12-09,RPT-S-eefa4be0c4418cf725e7,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-DET-BUDGET-R013,T01-ARX-DET-BUDGET,arXiv ranked full-text extension,2026-12-09,RPT-S-0120d9dbde168e83cb43,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-DET-BUDGET-R014,T01-ARX-DET-BUDGET,arXiv ranked full-text extension,2026-12-09,RPT-S-a44eb9a3ee8538a118e5,1,0,additional link,linked to another new search fragment
+original,T01-ARX-DET-BUDGET-R015,T01-ARX-DET-BUDGET,arXiv ranked full-text extension,2026-12-09,RPT-S-a44eb9a3ee8538a118e5,1,0,additional link,linked to another new search fragment
+original,T01-ARX-DET-BUDGET-R016,T01-ARX-DET-BUDGET,arXiv ranked full-text extension,2026-12-09,RPT-e593c0152e1eb3512a44,1,0,additional link,linked to archived candidate
+original,T01-ARX-DET-BUDGET-R017,T01-ARX-DET-BUDGET,arXiv ranked full-text extension,2026-12-09,RPT-e593c0152e1eb3512a44,1,0,additional link,linked to archived candidate
+original,T01-ARX-DET-BUDGET-R018,T01-ARX-DET-BUDGET,arXiv ranked full-text extension,2026-12-09,RPT-1f3b29ca42aa0e025da0,1,0,additional link,linked to archived candidate
+original,T01-ARX-SEG-BUDGET-R001,T01-ARX-SEG-BUDGET,arXiv ranked full-text extension,2026-12-09,RPT-S-9747b86de8da1ade0562,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-SEG-BUDGET-R002,T01-ARX-SEG-BUDGET,arXiv ranked full-text extension,2026-12-09,RPT-S-6612b3f4d6957d23b7c2,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-SEG-BUDGET-R003,T01-ARX-SEG-BUDGET,arXiv ranked full-text extension,2026-12-09,RPT-S-292936a037324a2a1691,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-SEG-BUDGET-R004,T01-ARX-SEG-BUDGET,arXiv ranked full-text extension,2026-12-09,RPT-S-73c2b5f7c4c4b09c4ea0,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-SEG-BUDGET-R005,T01-ARX-SEG-BUDGET,arXiv ranked full-text extension,2026-12-09,RPT-2450b41f3b74504e2879,1,0,additional link,linked to archived candidate
+original,T01-ARX-SEG-BUDGET-R006,T01-ARX-SEG-BUDGET,arXiv ranked full-text extension,2026-12-09,RPT-S-0cb5d8d5648784f8bdc0,1,0,additional link,linked to another new search fragment
+original,T01-ARX-SEG-BUDGET-R007,T01-ARX-SEG-BUDGET,arXiv ranked full-text extension,2026-12-09,RPT-S-292936a037324a2a1691,1,0,additional link,linked to another new search fragment
+original,T01-ARX-SEG-BUDGET-R008,T01-ARX-SEG-BUDGET,arXiv ranked full-text extension,2026-12-09,RPT-S-2b8ec1894516ab6668f2,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-SEG-BUDGET-R009,T01-ARX-SEG-BUDGET,arXiv ranked full-text extension,2026-12-09,RPT-S-2b8ec1894516ab6668f2,1,0,additional link,linked to another new search fragment
+original,T01-ARX-SEG-BUDGET-R010,T01-ARX-SEG-BUDGET,arXiv ranked full-text extension,2026-12-09,RPT-S-0a349a6521acfab11b41,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-SEG-BUDGET-R011,T01-ARX-SEG-BUDGET,arXiv ranked full-text extension,2026-12-09,RPT-S-a5ca6156d4a42a75031d,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-SEG-BUDGET-R012,T01-ARX-SEG-BUDGET,arXiv ranked full-text extension,2026-12-09,RPT-S-948851b770fad922089e,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-SEG-BUDGET-R013,T01-ARX-SEG-BUDGET,arXiv ranked full-text extension,2026-12-09,RPT-2450b41f3b74504e2879,1,0,additional link,linked to archived candidate
+original,T01-ARX-SEG-BUDGET-R014,T01-ARX-SEG-BUDGET,arXiv ranked full-text extension,2026-12-09,RPT-S-0a6b6c49d60e31cddd94,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-SEG-BUDGET-R015,T01-ARX-SEG-BUDGET,arXiv ranked full-text extension,2026-12-09,RPT-S-36fbafc639a451efd556,1,1,first ID in ledger order,new provisional report candidate
+original,T01-ARX-SEG-BUDGET-R016,T01-ARX-SEG-BUDGET,arXiv ranked full-text extension,2026-12-09,RPT-S-2b8ec1894516ab6668f2,1,0,additional link,linked to another new search fragment
+original,T01-ARX-SEG-BUDGET-R017,T01-ARX-SEG-BUDGET,arXiv ranked full-text extension,2026-12-09,RPT-S-0a349a6521acfab11b41,1,0,additional link,linked to another new search fragment
+original,T01-ARX-SEG-BUDGET-R018,T01-ARX-SEG-BUDGET,arXiv ranked full-text extension,2026-12-09,RPT-S-0a349a6521acfab11b41,1,0,additional link,linked to another new search fragment
+original,ECVA-2024-L01878,T01-ECVA-TITLE-2024,direct proceedings title sweep,2026-12-09,RPT-S-66093706646409e06a83,1,1,first ID in ledger order,new provisional report candidate
+original,ECVA-2024-L02413,T01-ECVA-TITLE-2024,direct proceedings title sweep,2026-12-09,RPT-S-102775a8b9575264e054,1,1,first ID in ledger order,new provisional report candidate
+original,ECVA-2024-L02779,T01-ECVA-TITLE-2024,direct proceedings title sweep,2026-12-09,RPT-S-ebda5f21265ad6afaea0,1,1,first ID in ledger order,new provisional report candidate
+original,ECVA-2024-L03037,T01-ECVA-TITLE-2024,direct proceedings title sweep,2026-12-09,RPT-S-84e80a344213e942a20d,1,1,first ID in ledger order,new provisional report candidate
+original,ECVA-2024-L04255,T01-ECVA-TITLE-2024,direct proceedings title sweep,2026-12-09,RPT-S-7b61f71e8a36332b4a1f,1,0,additional link,linked to another new search fragment
+original,ECVA-2024-L04402,T01-ECVA-TITLE-2024,direct proceedings title sweep,2026-12-09,RPT-S-c25a1f0ef80330d1414b,1,1,first ID in ledger order,new provisional report candidate
+original,ECVA-2024-L04423,T01-ECVA-TITLE-2024,direct proceedings title sweep,2026-12-09,RPT-S-4bb2565456f2bc7bb29d,1,0,additional link,linked to another new search fragment
+original,ECVA-2024-L04625,T01-ECVA-TITLE-2024,direct proceedings title sweep,2026-12-09,RPT-S-74c2b89de3df35c0daa2,1,1,first ID in ledger order,new provisional report candidate
+original,ECVA-2024-L04740,T01-ECVA-TITLE-2024,direct proceedings title sweep,2026-12-09,RPT-S-6699f4f4a115f3a92b29,1,1,first ID in ledger order,new provisional report candidate
+original,ECVA-2024-L05561,T01-ECVA-TITLE-2024,direct proceedings title sweep,2026-12-09,RPT-S-1c84d8c987c9e402ad9a,1,1,first ID in ledger order,new provisional report candidate
+original,ECVA-2024-L06411,T01-ECVA-TITLE-2024,direct proceedings title sweep,2026-12-09,RPT-S-8af477acd3c714147a3f,1,1,first ID in ledger order,new provisional report candidate
+original,ECVA-2024-L06662,T01-ECVA-TITLE-2024,direct proceedings title sweep,2026-12-09,RPT-S-a92580b1647b327ff78f,1,1,first ID in ledger order,new provisional report candidate
+original,ECVA-2024-L06881,T01-ECVA-TITLE-2024,direct proceedings title sweep,2026-12-09,RPT-S-baeef09703b53e4d4180,1,1,first ID in ledger order,new provisional report candidate
+original,ECVA-2024-L07394,T01-ECVA-TITLE-2024,direct proceedings title sweep,2026-12-09,RPT-S-25a6515102345d1dfc17,1,1,first ID in ledger order,new provisional report candidate
+original,ECVA-2024-L07897,T01-ECVA-TITLE-2024,direct proceedings title sweep,2026-12-09,RPT-S-a63a61fc73d149123fbe,1,1,first ID in ledger order,new provisional report candidate
+original,ECVA-2024-L07905,T01-ECVA-TITLE-2024,direct proceedings title sweep,2026-12-09,RPT-S-a97680ee36de80ffa21e,1,1,first ID in ledger order,new provisional report candidate
+original,ECVA-2024-L08119,T01-ECVA-TITLE-2024,direct proceedings title sweep,2026-12-09,RPT-S-07ed209802de933f346d,1,1,first ID in ledger order,new provisional report candidate
+original,ECVA-2024-L09252,T01-ECVA-TITLE-2024,direct proceedings title sweep,2026-12-09,RPT-S-12531364729a2c2bac7d,1,1,first ID in ledger order,new provisional report candidate
+original,ECVA-2024-L10546,T01-ECVA-TITLE-2024,direct proceedings title sweep,2026-12-09,RPT-S-5f858bd98e4cff20318d,1,1,first ID in ledger order,new provisional report candidate
+original,ECVA-2024-L11118,T01-ECVA-TITLE-2024,direct proceedings title sweep,2026-12-09,RPT-S-e044dac97575f75449d0,1,1,first ID in ledger order,new provisional report candidate
+original,ECVA-2024-L12761,T01-ECVA-TITLE-2024,direct proceedings title sweep,2026-12-09,RPT-a31da61c5c463a79a81c,1,0,additional link,linked to archived candidate
+original,ECVA-2024-L12869,T01-ECVA-TITLE-2024,direct proceedings title sweep,2026-12-09,RPT-S-7c4f2d9d7c760cbb9cd0,1,1,first ID in ledger order,new provisional report candidate
+original,ECVA-2024-L13060,T01-ECVA-TITLE-2024,direct proceedings title sweep,2026-12-09,RPT-S-35d14533a03a7f5dc029,1,1,first ID in ledger order,new provisional report candidate
+original,ECVA-2024-L13572,T01-ECVA-TITLE-2024,direct proceedings title sweep,2026-12-09,RPT-S-66922e185f1e4a5a2b63,1,0,additional link,linked to another new search fragment
+original,ECVA-2024-L15125,T01-ECVA-TITLE-2024,direct proceedings title sweep,2026-12-09,RPT-S-feeb289d4590d1957af1,1,1,first ID in ledger order,new provisional report candidate
+original,ECVA-2022-L21909,T01-ECVA-TITLE-2022,direct proceedings title sweep,2026-12-09,RPT-S-be81ac0f318c3922cd8d,1,1,first ID in ledger order,new provisional report candidate
+original,ECVA-2022-L22745,T01-ECVA-TITLE-2022,direct proceedings title sweep,2026-12-09,RPT-S-a8e02307da4bae707320,1,1,first ID in ledger order,new provisional report candidate
+original,ECVA-2022-L23094,T01-ECVA-TITLE-2022,direct proceedings title sweep,2026-12-09,RPT-S-f0f9bfd410cb0dd9d1a8,1,1,first ID in ledger order,new provisional report candidate
+original,ECVA-2022-L24094,T01-ECVA-TITLE-2022,direct proceedings title sweep,2026-12-09,RPT-S-cfba036a28af5a260c90,1,0,additional link,linked to another new search fragment
+original,ECVA-2022-L24641,T01-ECVA-TITLE-2022,direct proceedings title sweep,2026-12-09,RPT-S-e91759b188cd20a113d7,1,0,additional link,linked to another new search fragment
+original,ECVA-2022-L25246,T01-ECVA-TITLE-2022,direct proceedings title sweep,2026-12-09,RPT-S-88825da2150f165db814,1,1,first ID in ledger order,new provisional report candidate
+original,ECVA-2022-L25655,T01-ECVA-TITLE-2022,direct proceedings title sweep,2026-12-09,RPT-S-5deef479b4acbd97a92b,1,1,first ID in ledger order,new provisional report candidate
+original,ECVA-2022-L26225,T01-ECVA-TITLE-2022,direct proceedings title sweep,2026-12-09,RPT-S-1f1693b67d59be421d7a,1,1,first ID in ledger order,new provisional report candidate
+original,ECVA-2022-L28885,T01-ECVA-TITLE-2022,direct proceedings title sweep,2026-12-09,RPT-S-c53e4906d29374c91b51,1,1,first ID in ledger order,new provisional report candidate
+original,ECVA-2022-L28953,T01-ECVA-TITLE-2022,direct proceedings title sweep,2026-12-09,RPT-S-7db353d84e90d488dce0,1,1,first ID in ledger order,new provisional report candidate
+original,ECVA-2020-L29097,T01-ECVA-TITLE-2020,direct proceedings title sweep,2026-12-09,RPT-S-1b2526c4aec1c720ed43,1,1,first ID in ledger order,new provisional report candidate
+original,ECVA-2020-L30163,T01-ECVA-TITLE-2020,direct proceedings title sweep,2026-12-09,RPT-S-c385dfe77a2974a8bd5d,1,1,first ID in ledger order,new provisional report candidate
+original,ECVA-2020-L30885,T01-ECVA-TITLE-2020,direct proceedings title sweep,2026-12-09,RPT-S-0e8ce2bacee2ab74d9d5,1,1,first ID in ledger order,new provisional report candidate
+original,ECVA-2020-L33046,T01-ECVA-TITLE-2020,direct proceedings title sweep,2026-12-09,RPT-S-fdb07e67aa73a0135669,1,1,first ID in ledger order,new provisional report candidate
+original,ECVA-2020-L34618,T01-ECVA-TITLE-2020,direct proceedings title sweep,2026-12-09,RPT-S-9f237a5f0a428eb45c97,1,1,first ID in ledger order,new provisional report candidate
+original,ECVA-2020-L35857,T01-ECVA-TITLE-2020,direct proceedings title sweep,2026-12-09,RPT-S-f14d6bfb491c93e071b0,1,1,first ID in ledger order,new provisional report candidate
+original,ECVA-2020-L36077,T01-ECVA-TITLE-2020,direct proceedings title sweep,2026-12-09,RPT-S-f404594966e6d747aa15,1,0,additional link,linked to another new search fragment
+original,ECVA-2020-L37824,T01-ECVA-TITLE-2020,direct proceedings title sweep,2026-12-09,RPT-S-8acd010e1e8887c4be52,1,1,first ID in ledger order,new provisional report candidate
+original,ECVA-2020-L37837,T01-ECVA-TITLE-2020,direct proceedings title sweep,2026-12-09,RPT-S-c1380ac102510092992b,1,1,first ID in ledger order,new provisional report candidate
+original,ECVA-2020-L37899,T01-ECVA-TITLE-2020,direct proceedings title sweep,2026-12-09,RPT-S-888bdc4cca6e8dfe0e62,1,1,first ID in ledger order,new provisional report candidate
+original,ECVA-2020-L38570,T01-ECVA-TITLE-2020,direct proceedings title sweep,2026-12-09,RPT-S-ba9f5913aa53685d4f74,1,1,first ID in ledger order,new provisional report candidate
+original,ECVA-2018-L40545,T01-ECVA-TITLE-2018,direct proceedings title sweep,2026-12-09,RPT-S-0ffaf58e60353db8a6ea,1,1,first ID in ledger order,new provisional report candidate
+original,ECVA-2018-L41697,T01-ECVA-TITLE-2018,direct proceedings title sweep,2026-12-09,RPT-S-2a9627d8b614f59e3212,1,1,first ID in ledger order,new provisional report candidate
+original,ECVA-2018-L44185,T01-ECVA-TITLE-2018,direct proceedings title sweep,2026-12-09,RPT-S-70033e29605efb392b17,1,0,additional link,linked to another new search fragment
+original,CVPR24-SCHEDULE-L227,CVPR2024-OFFICIAL-TITLE,direct CVPR schedule title sweep,2026-12-09,RPT-S-eb875a9695c3ddb65706,1,1,first ID in ledger order,new provisional report candidate
+original,CVPR24-SCHEDULE-L266,CVPR2024-OFFICIAL-TITLE,direct CVPR schedule title sweep,2026-12-09,RPT-S-e9110c8eaf4864d7bdfc,1,1,first ID in ledger order,new provisional report candidate
+original,CVPR24-SCHEDULE-L281,CVPR2024-OFFICIAL-TITLE,direct CVPR schedule title sweep,2026-12-09,RPT-S-37c082a1b7c423c4ece8,1,1,first ID in ledger order,new provisional report candidate
+original,CVPR24-SCHEDULE-L290,CVPR2024-OFFICIAL-TITLE,direct CVPR schedule title sweep,2026-12-09,RPT-S-c0067a85cb6c88dc615f,1,1,first ID in ledger order,new provisional report candidate
+original,CVPR24-SCHEDULE-L298,CVPR2024-OFFICIAL-TITLE,direct CVPR schedule title sweep,2026-12-09,RPT-S-8a5578562889527846c3,1,1,first ID in ledger order,new provisional report candidate
+original,CVPR24-SCHEDULE-L491,CVPR2024-OFFICIAL-TITLE,direct CVPR schedule title sweep,2026-12-09,RPT-S-df2117484c88d587cc62,1,1,first ID in ledger order,new provisional report candidate
+original,CVPR24-SCHEDULE-L570,CVPR2024-OFFICIAL-TITLE,direct CVPR schedule title sweep,2026-12-09,RPT-S-cb87bb3d4d33c7b0036d,1,1,first ID in ledger order,new provisional report candidate
+original,CVPR24-SCHEDULE-L622,CVPR2024-OFFICIAL-TITLE,direct CVPR schedule title sweep,2026-12-09,RPT-S-5baf7d58132535c4b00e,1,1,first ID in ledger order,new provisional report candidate
+original,CVPR24-SCHEDULE-L679,CVPR2024-OFFICIAL-TITLE,direct CVPR schedule title sweep,2026-12-09,RPT-S-afedc8d4e0942f98a8e1,1,1,first ID in ledger order,new provisional report candidate
+original,CVPR24-SCHEDULE-L692,CVPR2024-OFFICIAL-TITLE,direct CVPR schedule title sweep,2026-12-09,RPT-S-c9ab23ce00772bea6649,1,1,first ID in ledger order,new provisional report candidate
+original,CVPR24-SCHEDULE-L697,CVPR2024-OFFICIAL-TITLE,direct CVPR schedule title sweep,2026-12-09,RPT-S-ab2523e26917dc531cb8,1,1,first ID in ledger order,new provisional report candidate
+original,CVPR24-SCHEDULE-L706,CVPR2024-OFFICIAL-TITLE,direct CVPR schedule title sweep,2026-12-09,RPT-S-3356d1969046335a60ce,1,1,first ID in ledger order,new provisional report candidate
+original,CVPR24-SCHEDULE-L745,CVPR2024-OFFICIAL-TITLE,direct CVPR schedule title sweep,2026-12-09,RPT-S-d488c13cc299e6c464bf,1,1,first ID in ledger order,new provisional report candidate
+original,CVPR24-SCHEDULE-L778,CVPR2024-OFFICIAL-TITLE,direct CVPR schedule title sweep,2026-12-09,RPT-S-4c5ce4877a52ca4c3704,1,1,first ID in ledger order,new provisional report candidate
+original,CVPR24-SCHEDULE-L782,CVPR2024-OFFICIAL-TITLE,direct CVPR schedule title sweep,2026-12-09,RPT-S-9105020c20cdf5a5b619,1,1,first ID in ledger order,new provisional report candidate
+original,CVPR24-SCHEDULE-L1008,CVPR2024-OFFICIAL-TITLE,direct CVPR schedule title sweep,2026-12-09,RPT-f5bacf683e13eac02c00,1,0,additional link,linked to archived candidate
+original,CVPR24-SCHEDULE-L1139,CVPR2024-OFFICIAL-TITLE,direct CVPR schedule title sweep,2026-12-09,RPT-S-3296b7974cf6ec8618a0,1,1,first ID in ledger order,new provisional report candidate
+original,CVPR24-SCHEDULE-L1302,CVPR2024-OFFICIAL-TITLE,direct CVPR schedule title sweep,2026-12-09,RPT-S-019cb800a1667c7aad7b,1,1,first ID in ledger order,new provisional report candidate
+original,CVPR24-SCHEDULE-L1380,CVPR2024-OFFICIAL-TITLE,direct CVPR schedule title sweep,2026-12-09,RPT-S-d1809ae2121ea1c901f4,1,1,first ID in ledger order,new provisional report candidate
+original,CVPR24-SCHEDULE-L1438,CVPR2024-OFFICIAL-TITLE,direct CVPR schedule title sweep,2026-12-09,RPT-S-850bc8a486ffe4b83dd3,1,1,first ID in ledger order,new provisional report candidate
+original,CVPR24-SCHEDULE-L1475,CVPR2024-OFFICIAL-TITLE,direct CVPR schedule title sweep,2026-12-09,RPT-S-13a211c54f0fa76d9431,1,1,first ID in ledger order,new provisional report candidate
+original,CVPR24-SCHEDULE-L1663,CVPR2024-OFFICIAL-TITLE,direct CVPR schedule title sweep,2026-12-09,RPT-S-2954efb5be9629773f12,1,1,first ID in ledger order,new provisional report candidate
+original,CVPR24-SCHEDULE-L1752,CVPR2024-OFFICIAL-TITLE,direct CVPR schedule title sweep,2026-12-09,RPT-S-91585ad9837fe194bd7a,1,1,first ID in ledger order,new provisional report candidate
+original,CVPR24-SCHEDULE-L1768,CVPR2024-OFFICIAL-TITLE,direct CVPR schedule title sweep,2026-12-09,RPT-S-b7f2a4649f7dfe9dac5c,1,1,first ID in ledger order,new provisional report candidate
+original,CVPR24-SCHEDULE-L1788,CVPR2024-OFFICIAL-TITLE,direct CVPR schedule title sweep,2026-12-09,RPT-S-a7e5c6bf7cc27202d020,1,1,first ID in ledger order,new provisional report candidate
+original,CVPR24-SCHEDULE-L1944,CVPR2024-OFFICIAL-TITLE,direct CVPR schedule title sweep,2026-12-09,RPT-S-78ba25736859752ca4e3,1,1,first ID in ledger order,new provisional report candidate
+original,CVPR24-SCHEDULE-L2024,CVPR2024-OFFICIAL-TITLE,direct CVPR schedule title sweep,2026-12-09,RPT-72cbd6fd31aa8b60c08e,1,0,additional link,linked to archived candidate
+original,CVPR24-SCHEDULE-L2162,CVPR2024-OFFICIAL-TITLE,direct CVPR schedule title sweep,2026-12-09,RPT-S-9b125b1ca7e3438ecfc7,1,0,additional link,linked to archived candidate
+original,CVPR24-SCHEDULE-L2209,CVPR2024-OFFICIAL-TITLE,direct CVPR schedule title sweep,2026-12-09,RPT-S-5259654bfe39f4de8274,1,1,first ID in ledger order,new provisional report candidate
+original,CVPR24-SCHEDULE-L2276,CVPR2024-OFFICIAL-TITLE,direct CVPR schedule title sweep,2026-12-09,RPT-S-f36582fe41567fd1cf19,1,1,first ID in ledger order,new provisional report candidate
+original,CVPR24-SCHEDULE-L2286,CVPR2024-OFFICIAL-TITLE,direct CVPR schedule title sweep,2026-12-09,RPT-S-af0a8e574cc0b0de3ec3,1,1,first ID in ledger order,new provisional report candidate
+original,CVPR24-SCHEDULE-L2379,CVPR2024-OFFICIAL-TITLE,direct CVPR schedule title sweep,2026-12-09,RPT-S-fec5dffefd9fdb9fae51,1,1,first ID in ledger order,new provisional report candidate
+original,CVPR24-SCHEDULE-L2386,CVPR2024-OFFICIAL-TITLE,direct CVPR schedule title sweep,2026-12-09,RPT-S-3d47db2cc587c76e755a,1,1,first ID in ledger order,new provisional report candidate
+original,CVPR24-SCHEDULE-L2391,CVPR2024-OFFICIAL-TITLE,direct CVPR schedule title sweep,2026-12-09,RPT-S-d2b539bbf7714f25d43c,1,1,first ID in ledger order,new provisional report candidate
+original,CVPR24-SCHEDULE-L2586,CVPR2024-OFFICIAL-TITLE,direct CVPR schedule title sweep,2026-12-09,RPT-S-50aa7c27cbb06adaa65a,1,1,first ID in ledger order,new provisional report candidate
+original,CVPR24-SCHEDULE-L2630,CVPR2024-OFFICIAL-TITLE,direct CVPR schedule title sweep,2026-12-09,RPT-S-27246959a703bcc14c80,1,1,first ID in ledger order,new provisional report candidate
+original,CVPR24-SCHEDULE-L2663,CVPR2024-OFFICIAL-TITLE,direct CVPR schedule title sweep,2026-12-09,RPT-b5779aee1355e8119387,1,0,additional link,linked to archived candidate
+original,CVPR24-SCHEDULE-L2802,CVPR2024-OFFICIAL-TITLE,direct CVPR schedule title sweep,2026-12-09,RPT-S-2350e4adbb9227976de0,1,1,first ID in ledger order,new provisional report candidate
+original,CVPR24-SCHEDULE-L2809,CVPR2024-OFFICIAL-TITLE,direct CVPR schedule title sweep,2026-12-09,RPT-S-a7d4a1cc149d3b2e26db,1,1,first ID in ledger order,new provisional report candidate
+original,CVPR24-SCHEDULE-L2821,CVPR2024-OFFICIAL-TITLE,direct CVPR schedule title sweep,2026-12-09,RPT-S-da593a365bec8af5b6ef,1,1,first ID in ledger order,new provisional report candidate
+original,CVPR24-SCHEDULE-L2851,CVPR2024-OFFICIAL-TITLE,direct CVPR schedule title sweep,2026-12-09,RPT-S-ff37eb09a154a39dd1b4,1,1,first ID in ledger order,new provisional report candidate
+original,CT2-F-DIFFUMASK-2505_06068,CT2-F-DIFFUMASK-R1,citation forward,2026-12-09,RPT-S-4d8c481020c3acb190db,1,1,first ID in ledger order,new provisional report candidate
+original,CT2-F-DIFFUMASK-2603_18427,CT2-F-DIFFUMASK-R2,citation forward,2026-12-09,RPT-S-2799834c536b863c5625,1,1,first ID in ledger order,new provisional report candidate
+original,CT2-F-DIFFUMASK-2507_16254,CT2-F-DIFFUMASK-R2,citation forward,2026-12-09,RPT-S-f2c9f387b8f14711ce8f,1,1,first ID in ledger order,new provisional report candidate
+original,CT2-F-DIFFUMASK-2506_23038,CT2-F-DIFFUMASK-R2,citation forward,2026-12-09,RPT-S-e3b2222d6b0b95f8e4a3,1,1,first ID in ledger order,new provisional report candidate
+original,CT2-F-DIFFUMASK-2412_08116,CT2-F-DIFFUMASK-R2,citation forward,2026-12-09,RPT-S-a33f40d6de67c6a3b88a,1,1,first ID in ledger order,new provisional report candidate
+original,CT2-F-GEODIFF-2506_05872,CT2-F-GEODIFF-R1,citation forward,2026-12-09,RPT-S-2b0a9f7ea75c965039fb,1,1,first ID in ledger order,new provisional report candidate
+original,CT2-F-GEODIFF-2510_18229,CT2-F-GEODIFF-R1,citation forward,2026-12-09,RPT-S-98d3756a2be94c8cd079,1,1,first ID in ledger order,new provisional report candidate
+original,CT2-F-GEODIFF-2508_21712,CT2-F-GEODIFF-R1,citation forward,2026-12-09,RPT-S-c19ebdaca826198bffee,1,1,first ID in ledger order,new provisional report candidate
+original,CT2-F-GEODIFF-2602_21141,CT2-F-GEODIFF-R1,citation forward,2026-12-09,RPT-S-0bbd282c2ac04559546a,1,1,first ID in ledger order,new provisional report candidate
+original,CT2-F-GEODIFF-2610_26922,CT2-F-GEODIFF-R1,citation forward,2026-12-09,RPT-9aaaf0ab9db79cc737e8,1,0,additional link,linked to archived candidate
+original,CT2-F-GEODIFF-2611_35544,CT2-F-GEODIFF-R1,citation forward,2026-12-09,RPT-8bbbf87d2b3b520be10b,1,0,additional link,linked to archived candidate
+original,CT2-B-SYNSUR-019,CT2-B-SYNSUR,citation backward,2026-12-09,RPT-S-fbf3cedf14a72d1d736a,1,1,first ID in ledger order,new provisional report candidate
+original,CT2-B-SYNSUR-022,CT2-B-SYNSUR,citation backward,2026-12-09,RPT-S-7011597072989aad0316,1,1,first ID in ledger order,new provisional report candidate
+original,CT2-B-SYNSUR-027,CT2-B-SYNSUR,citation backward,2026-12-09,RPT-S-57b24004c4de355f7c2f,1,1,first ID in ledger order,new provisional report candidate
+original,CT2-B-QAMAR-060,CT2-B-QAMAR,citation backward,2026-12-09,RPT-S-abb883c69586dea77406,1,1,first ID in ledger order,new provisional report candidate
+original,CT2-W-PPE-1-R3,CT2-W-PPE-1,citation forward,2026-12-09,RPT-S-a89dd8a5e81b765d45f5,1,1,first ID in ledger order,new provisional report candidate
+original,CT2-V-LIU-01-R001,CT2-V-LIU-01,retrieval verification follow-up,2026-12-09,RPT-S-4a39ab81230cefac01b0,1,1,first ID in ledger order,new provisional report candidate
+retrospective,RETRO-20261209-01,RETRO-20261209-01,retrospective source retrieval,2026-12-09,RPT-022dbbe1306f60c54267,0,1,first ID in ledger order,retrospective link only
+retrospective,RETRO-20261209-02,RETRO-20261209-02,retrospective source retrieval,2026-12-09,RPT-152728753c96619a83ff,0,1,first ID in ledger order,retrospective link only
+retrospective,RETRO-20261209-03,RETRO-20261209-03,retrospective source retrieval,2026-12-09,RPT-36225258023b2439b2c1,0,1,first ID in ledger order,retrospective link only
+retrospective,RETRO-20261209-04,RETRO-20261209-04,retrospective source retrieval,2026-12-09,RPT-3971d96622c7ff8598dd,0,0,additional link,retrospective link only
+retrospective,RETRO-20261209-05,RETRO-20261209-05,retrospective source retrieval,2026-12-09,RPT-3f0d547f3240486f61c4,0,1,first ID in ledger order,retrospective link only
+retrospective,RETRO-20261209-06,RETRO-20261209-06,retrospective source retrieval,2026-12-09,RPT-4759754bc23c49c66ac7,0,1,first ID in ledger order,retrospective link only
+retrospective,RETRO-20261209-07,RETRO-20261209-07,retrospective source retrieval,2026-12-09,RPT-5e9940375a574ec9a5e6,0,1,first ID in ledger order,retrospective link only
+retrospective,RETRO-20261209-08,RETRO-20261209-08,retrospective source retrieval,2026-12-09,RPT-7630ef65002641025d41,0,1,first ID in ledger order,retrospective link only
+retrospective,RETRO-20261209-09,RETRO-20261209-09,retrospective source retrieval,2026-12-09,RPT-78456a2f4e2fe4d7a64d,0,1,first ID in ledger order,retrospective link only
+retrospective,RETRO-20261209-10,RETRO-20261209-10,retrospective source retrieval,2026-12-09,RPT-9467ada811be6a77fadc,0,1,first ID in ledger order,retrospective link only
+retrospective,RETRO-20261209-11,RETRO-20261209-11,retrospective source retrieval,2026-12-09,RPT-cbbe5028bb55690191f7,0,1,first ID in ledger order,retrospective link only
+retrospective,RETRO-20261209-12,RETRO-20261209-12,retrospective source retrieval,2026-12-09,RPT-dc242e8e8a99236c59d6,0,1,first ID in ledger order,retrospective link only
+retrospective,RETRO-20261209-13,RETRO-20261209-13,retrospective source retrieval,2026-12-09,RPT-dce7a83d52c3f12c9067,0,0,additional link,retrospective link only
+retrospective,RETRO-20261209-14,RETRO-20261209-14,retrospective source retrieval,2026-12-09,RPT-e24ec7c5bd637313022f,0,1,first ID in ledger order,retrospective link only
+retrospective,RETRO-20261209-15,RETRO-20261209-15,retrospective source retrieval,2026-12-09,RPT-e52620552b7d7a4928ba,0,1,first ID in ledger order,retrospective link only
+Europe PMC,AGR-IND608592864,R1-EPMC-SEG,Europe PMC REST,2026-12-12,R1-AGR-IND608592864,1,1,first ID in ledger order,new record
+Europe PMC,MED-32544777,R1-EPMC-SEG,Europe PMC REST,2026-12-12,R1-MED-32544777,1,1,first ID in ledger order,new record
+Europe PMC,R3-EPMC-DET-43120782,R3-EPMC-DET,detection update,2026-12-12,R3-EPMC-DET-43120782,1,1,first ID in ledger order,new R3 record
+Europe PMC,R3-EPMC-DET-40553295,R3-EPMC-DET,detection update,2026-12-12,RPT-S-4073be918206dea3902f,1,0,additional link,linked R3 record
+admin,T01-OPENREVIEW-DETECT-SYNTH-R012,T01-OPENREVIEW-DETECT-SYNTH,targeted ranked lookup,2026-12-09,,0,0,administrative only,administrative fragment
+admin,T01-OPENREVIEW-DETECT-SYNTH-R013,T01-OPENREVIEW-DETECT-SYNTH,targeted ranked lookup,2026-12-09,,0,0,administrative only,administrative fragment
+admin,T01-OPENREVIEW-DETECT-SYNTH-R014,T01-OPENREVIEW-DETECT-SYNTH,targeted ranked lookup,2026-12-09,,0,0,administrative only,administrative fragment
+admin,T01-OPENREVIEW-DETECT-SYNTH-R015,T01-OPENREVIEW-DETECT-SYNTH,targeted ranked lookup,2026-12-09,,0,0,administrative only,administrative fragment
+admin,T01-OPENREVIEW-DETECT-SYNTH-R016,T01-OPENREVIEW-DETECT-SYNTH,targeted ranked lookup,2026-12-09,,0,0,administrative only,administrative fragment
+admin,T01-OPENREVIEW-SEGMENT-SYNTH-R012,T01-OPENREVIEW-SEGMENT-SYNTH,targeted ranked lookup,2026-12-09,,0,0,administrative only,administrative fragment
+admin,T01-OPENREVIEW-SEGMENT-SYNTH-R013,T01-OPENREVIEW-SEGMENT-SYNTH,targeted ranked lookup,2026-12-09,,0,0,administrative only,administrative fragment
+R8 bounded lead,REC-362973e4c13b3f3e68c1,R8-targeted-leads,retrospective critique lead,2026-12-27,RPT-8c6974df58d8ff889acb,0,1,first ID in ledger order,targeted lead outside historical return count
+R8 bounded lead,REC-36906f69665f8c543790,R8-targeted-leads,retrospective critique lead,2026-12-27,RPT-92c5eea202e44d2cd179,0,1,first ID in ledger order,targeted lead outside historical return count
+R8 bounded lead,REC-5f1b674ddf933705ad18,R8-targeted-leads,retrospective critique lead,2026-12-27,RPT-7ea75c69f346a03a9458,0,1,first ID in ledger order,targeted lead outside historical return count

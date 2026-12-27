@@ -1,0 +1,5 @@
+# Preserve the source snapshot, byte-exact CSV and release checksums.
+* -text
+*.py diff=python
+*.tex diff=tex
+*.pdf binary

@@ -1,0 +1,773 @@
+key,original,combined,combined_result
+AeroScapes-SkyScenes-FT-Average,AeroScapes-SkyScenes-FT,AeroScapes-SkyScenes-FT,smaller
+AeroScapes-SkyScenes-FT-Background,AeroScapes-SkyScenes-FT,AeroScapes-SkyScenes-FT,smaller
+AeroScapes-SkyScenes-FT-Bicycle,AeroScapes-SkyScenes-FT,AeroScapes-SkyScenes-FT,smaller
+AeroScapes-SkyScenes-FT-Building,AeroScapes-SkyScenes-FT,AeroScapes-SkyScenes-FT,smaller
+AeroScapes-SkyScenes-FT-Person,AeroScapes-SkyScenes-FT,AeroScapes-SkyScenes-FT,smaller
+AeroScapes-SkyScenes-FT-Road,AeroScapes-SkyScenes-FT,AeroScapes-SkyScenes-FT,smaller
+AeroScapes-SkyScenes-FT-Sky,AeroScapes-SkyScenes-FT,AeroScapes-SkyScenes-FT,smaller
+AeroScapes-SkyScenes-FT-Vegetation,AeroScapes-SkyScenes-FT,AeroScapes-SkyScenes-FT,smaller
+AeroScapes-SkyScenes-FT-Vehicle,AeroScapes-SkyScenes-FT,AeroScapes-SkyScenes-FT,smaller
+AeroScapes-SkyScenes-JT-Average,AeroScapes-SkyScenes-JT,AeroScapes-SkyScenes-JT,smaller
+AeroScapes-SkyScenes-JT-Background,AeroScapes-SkyScenes-JT,AeroScapes-SkyScenes-JT,smaller
+AeroScapes-SkyScenes-JT-Bicycle,AeroScapes-SkyScenes-JT,AeroScapes-SkyScenes-JT,smaller
+AeroScapes-SkyScenes-JT-Building,AeroScapes-SkyScenes-JT,AeroScapes-SkyScenes-JT,smaller
+AeroScapes-SkyScenes-JT-Person,AeroScapes-SkyScenes-JT,AeroScapes-SkyScenes-JT,smaller
+AeroScapes-SkyScenes-JT-Road,AeroScapes-SkyScenes-JT,AeroScapes-SkyScenes-JT,smaller
+AeroScapes-SkyScenes-JT-Sky,AeroScapes-SkyScenes-JT,AeroScapes-SkyScenes-JT,smaller
+AeroScapes-SkyScenes-JT-Vegetation,AeroScapes-SkyScenes-JT,AeroScapes-SkyScenes-JT,smaller
+AeroScapes-SkyScenes-JT-Vehicle,AeroScapes-SkyScenes-JT,AeroScapes-SkyScenes-JT,smaller
+AeroScapes-SynDrone-FT-Average,AeroScapes-SynDrone-FT,AeroScapes-SynDrone-FT,smaller
+AeroScapes-SynDrone-FT-Background,AeroScapes-SynDrone-FT,AeroScapes-SynDrone-FT,smaller
+AeroScapes-SynDrone-FT-Bicycle,AeroScapes-SynDrone-FT,AeroScapes-SynDrone-FT,smaller
+AeroScapes-SynDrone-FT-Building,AeroScapes-SynDrone-FT,AeroScapes-SynDrone-FT,smaller
+AeroScapes-SynDrone-FT-Person,AeroScapes-SynDrone-FT,AeroScapes-SynDrone-FT,smaller
+AeroScapes-SynDrone-FT-Road,AeroScapes-SynDrone-FT,AeroScapes-SynDrone-FT,smaller
+AeroScapes-SynDrone-FT-Sky,AeroScapes-SynDrone-FT,AeroScapes-SynDrone-FT,smaller
+AeroScapes-SynDrone-FT-Vegetation,AeroScapes-SynDrone-FT,AeroScapes-SynDrone-FT,smaller
+AeroScapes-SynDrone-FT-Vehicle,AeroScapes-SynDrone-FT,AeroScapes-SynDrone-FT,smaller
+AeroScapes-SynDrone-JT-Average,AeroScapes-SynDrone-JT,AeroScapes-SynDrone-JT,smaller
+AeroScapes-SynDrone-JT-Background,AeroScapes-SynDrone-JT,AeroScapes-SynDrone-JT,smaller
+AeroScapes-SynDrone-JT-Bicycle,AeroScapes-SynDrone-JT,AeroScapes-SynDrone-JT,smaller
+AeroScapes-SynDrone-JT-Building,AeroScapes-SynDrone-JT,AeroScapes-SynDrone-JT,smaller
+AeroScapes-SynDrone-JT-Person,AeroScapes-SynDrone-JT,AeroScapes-SynDrone-JT,smaller
+AeroScapes-SynDrone-JT-Road,AeroScapes-SynDrone-JT,AeroScapes-SynDrone-JT,smaller
+AeroScapes-SynDrone-JT-Sky,AeroScapes-SynDrone-JT,AeroScapes-SynDrone-JT,smaller
+AeroScapes-SynDrone-JT-Vegetation,AeroScapes-SynDrone-JT,AeroScapes-SynDrone-JT,smaller
+AeroScapes-SynDrone-JT-Vehicle,AeroScapes-SynDrone-JT,AeroScapes-SynDrone-JT,smaller
+Beyond-1-2,CDI-PASCAL VOC2012-Synthetic foregrounds on real backgrounds,CDI-PASCAL VOC2012-Synthetic foregrounds on real backgrounds,smaller
+Beyond-2-2,CDI-PASCAL VOC2012-Synthetic foregrounds on real backgrounds,CDI-PASCAL VOC2012-Synthetic foregrounds on real backgrounds,smaller
+Beyond-1-3,CDI-PASCAL VOC2012-mixed synthetic plus real,CDI-PASCAL VOC2012-mixed synthetic plus real,smaller
+Beyond-2-3,CDI-PASCAL VOC2012-mixed synthetic plus real,CDI-PASCAL VOC2012-mixed synthetic plus real,smaller
+Beyond-1-1,CDI-PASCAL VOC2012-real copy-paste,CDI-PASCAL VOC2012-real copy-paste,shortfall
+Beyond-2-1,CDI-PASCAL VOC2012-real copy-paste,CDI-PASCAL VOC2012-real copy-paste,shortfall
+DAFormer-AeroScapes-SkyScenes-FT-Average,DAFormer-AeroScapes-SkyScenes-FT,DAFormer-AeroScapes-SkyScenes-FT,shortfall
+DAFormer-AeroScapes-SkyScenes-FT-Background,DAFormer-AeroScapes-SkyScenes-FT,DAFormer-AeroScapes-SkyScenes-FT,shortfall
+DAFormer-AeroScapes-SkyScenes-FT-Bicycle,DAFormer-AeroScapes-SkyScenes-FT,DAFormer-AeroScapes-SkyScenes-FT,shortfall
+DAFormer-AeroScapes-SkyScenes-FT-Building,DAFormer-AeroScapes-SkyScenes-FT,DAFormer-AeroScapes-SkyScenes-FT,shortfall
+DAFormer-AeroScapes-SkyScenes-FT-Person,DAFormer-AeroScapes-SkyScenes-FT,DAFormer-AeroScapes-SkyScenes-FT,shortfall
+DAFormer-AeroScapes-SkyScenes-FT-Road,DAFormer-AeroScapes-SkyScenes-FT,DAFormer-AeroScapes-SkyScenes-FT,shortfall
+DAFormer-AeroScapes-SkyScenes-FT-Sky,DAFormer-AeroScapes-SkyScenes-FT,DAFormer-AeroScapes-SkyScenes-FT,shortfall
+DAFormer-AeroScapes-SkyScenes-FT-Vegetation,DAFormer-AeroScapes-SkyScenes-FT,DAFormer-AeroScapes-SkyScenes-FT,shortfall
+DAFormer-AeroScapes-SkyScenes-FT-Vehicle,DAFormer-AeroScapes-SkyScenes-FT,DAFormer-AeroScapes-SkyScenes-FT,shortfall
+DAFormer-AeroScapes-SkyScenes-JT-Average,DAFormer-AeroScapes-SkyScenes-JT,DAFormer-AeroScapes-SkyScenes-JT,same
+DAFormer-AeroScapes-SkyScenes-JT-Background,DAFormer-AeroScapes-SkyScenes-JT,DAFormer-AeroScapes-SkyScenes-JT,same
+DAFormer-AeroScapes-SkyScenes-JT-Bicycle,DAFormer-AeroScapes-SkyScenes-JT,DAFormer-AeroScapes-SkyScenes-JT,same
+DAFormer-AeroScapes-SkyScenes-JT-Building,DAFormer-AeroScapes-SkyScenes-JT,DAFormer-AeroScapes-SkyScenes-JT,same
+DAFormer-AeroScapes-SkyScenes-JT-Person,DAFormer-AeroScapes-SkyScenes-JT,DAFormer-AeroScapes-SkyScenes-JT,same
+DAFormer-AeroScapes-SkyScenes-JT-Road,DAFormer-AeroScapes-SkyScenes-JT,DAFormer-AeroScapes-SkyScenes-JT,same
+DAFormer-AeroScapes-SkyScenes-JT-Sky,DAFormer-AeroScapes-SkyScenes-JT,DAFormer-AeroScapes-SkyScenes-JT,same
+DAFormer-AeroScapes-SkyScenes-JT-Vegetation,DAFormer-AeroScapes-SkyScenes-JT,DAFormer-AeroScapes-SkyScenes-JT,same
+DAFormer-AeroScapes-SkyScenes-JT-Vehicle,DAFormer-AeroScapes-SkyScenes-JT,DAFormer-AeroScapes-SkyScenes-JT,same
+DAFormer-AeroScapes-SynDrone-FT-Average,DAFormer-AeroScapes-SynDrone-FT,DAFormer-AeroScapes-SynDrone-FT,shortfall
+DAFormer-AeroScapes-SynDrone-FT-Background,DAFormer-AeroScapes-SynDrone-FT,DAFormer-AeroScapes-SynDrone-FT,shortfall
+DAFormer-AeroScapes-SynDrone-FT-Bicycle,DAFormer-AeroScapes-SynDrone-FT,DAFormer-AeroScapes-SynDrone-FT,shortfall
+DAFormer-AeroScapes-SynDrone-FT-Building,DAFormer-AeroScapes-SynDrone-FT,DAFormer-AeroScapes-SynDrone-FT,shortfall
+DAFormer-AeroScapes-SynDrone-FT-Person,DAFormer-AeroScapes-SynDrone-FT,DAFormer-AeroScapes-SynDrone-FT,shortfall
+DAFormer-AeroScapes-SynDrone-FT-Road,DAFormer-AeroScapes-SynDrone-FT,DAFormer-AeroScapes-SynDrone-FT,shortfall
+DAFormer-AeroScapes-SynDrone-FT-Sky,DAFormer-AeroScapes-SynDrone-FT,DAFormer-AeroScapes-SynDrone-FT,shortfall
+DAFormer-AeroScapes-SynDrone-FT-Vegetation,DAFormer-AeroScapes-SynDrone-FT,DAFormer-AeroScapes-SynDrone-FT,shortfall
+DAFormer-AeroScapes-SynDrone-FT-Vehicle,DAFormer-AeroScapes-SynDrone-FT,DAFormer-AeroScapes-SynDrone-FT,shortfall
+DAFormer-AeroScapes-SynDrone-JT-Average,DAFormer-AeroScapes-SynDrone-JT,DAFormer-AeroScapes-SynDrone-JT,shortfall
+DAFormer-AeroScapes-SynDrone-JT-Background,DAFormer-AeroScapes-SynDrone-JT,DAFormer-AeroScapes-SynDrone-JT,shortfall
+DAFormer-AeroScapes-SynDrone-JT-Bicycle,DAFormer-AeroScapes-SynDrone-JT,DAFormer-AeroScapes-SynDrone-JT,shortfall
+DAFormer-AeroScapes-SynDrone-JT-Building,DAFormer-AeroScapes-SynDrone-JT,DAFormer-AeroScapes-SynDrone-JT,shortfall
+DAFormer-AeroScapes-SynDrone-JT-Person,DAFormer-AeroScapes-SynDrone-JT,DAFormer-AeroScapes-SynDrone-JT,shortfall
+DAFormer-AeroScapes-SynDrone-JT-Road,DAFormer-AeroScapes-SynDrone-JT,DAFormer-AeroScapes-SynDrone-JT,shortfall
+DAFormer-AeroScapes-SynDrone-JT-Sky,DAFormer-AeroScapes-SynDrone-JT,DAFormer-AeroScapes-SynDrone-JT,shortfall
+DAFormer-AeroScapes-SynDrone-JT-Vegetation,DAFormer-AeroScapes-SynDrone-JT,DAFormer-AeroScapes-SynDrone-JT,shortfall
+DAFormer-AeroScapes-SynDrone-JT-Vehicle,DAFormer-AeroScapes-SynDrone-JT,DAFormer-AeroScapes-SynDrone-JT,shortfall
+DAFormer-UAVid-SkyScenes-FT-Building,DAFormer-UAVid-SkyScenes-FT,DAFormer-UAVid-SkyScenes-FT,same
+DAFormer-UAVid-SkyScenes-FT-Clutter,DAFormer-UAVid-SkyScenes-FT,DAFormer-UAVid-SkyScenes-FT,same
+DAFormer-UAVid-SkyScenes-FT-Human,DAFormer-UAVid-SkyScenes-FT,DAFormer-UAVid-SkyScenes-FT,same
+DAFormer-UAVid-SkyScenes-FT-Low-vegetation,DAFormer-UAVid-SkyScenes-FT,DAFormer-UAVid-SkyScenes-FT,same
+DAFormer-UAVid-SkyScenes-FT-Road,DAFormer-UAVid-SkyScenes-FT,DAFormer-UAVid-SkyScenes-FT,same
+DAFormer-UAVid-SkyScenes-FT-Tree,DAFormer-UAVid-SkyScenes-FT,DAFormer-UAVid-SkyScenes-FT,same
+DAFormer-UAVid-SkyScenes-FT-Vehicle,DAFormer-UAVid-SkyScenes-FT,DAFormer-UAVid-SkyScenes-FT,same
+SkyScenes-2-2,DAFormer-UAVid-SkyScenes-FT,DAFormer-UAVid-SkyScenes-FT,same
+DAFormer-UAVid-SkyScenes-JT-Building,DAFormer-UAVid-SkyScenes-JT,DAFormer-UAVid-SkyScenes-JT,shortfall
+DAFormer-UAVid-SkyScenes-JT-Clutter,DAFormer-UAVid-SkyScenes-JT,DAFormer-UAVid-SkyScenes-JT,shortfall
+DAFormer-UAVid-SkyScenes-JT-Human,DAFormer-UAVid-SkyScenes-JT,DAFormer-UAVid-SkyScenes-JT,shortfall
+DAFormer-UAVid-SkyScenes-JT-Low-vegetation,DAFormer-UAVid-SkyScenes-JT,DAFormer-UAVid-SkyScenes-JT,shortfall
+DAFormer-UAVid-SkyScenes-JT-Road,DAFormer-UAVid-SkyScenes-JT,DAFormer-UAVid-SkyScenes-JT,shortfall
+DAFormer-UAVid-SkyScenes-JT-Tree,DAFormer-UAVid-SkyScenes-JT,DAFormer-UAVid-SkyScenes-JT,shortfall
+DAFormer-UAVid-SkyScenes-JT-Vehicle,DAFormer-UAVid-SkyScenes-JT,DAFormer-UAVid-SkyScenes-JT,shortfall
+SkyScenes-2-1,DAFormer-UAVid-SkyScenes-JT,DAFormer-UAVid-SkyScenes-JT,shortfall
+DAFormer-UAVid-SynDrone-FT-Average,DAFormer-UAVid-SynDrone-FT,DAFormer-UAVid-SynDrone-FT,same
+DAFormer-UAVid-SynDrone-FT-Building,DAFormer-UAVid-SynDrone-FT,DAFormer-UAVid-SynDrone-FT,same
+DAFormer-UAVid-SynDrone-FT-Clutter,DAFormer-UAVid-SynDrone-FT,DAFormer-UAVid-SynDrone-FT,same
+DAFormer-UAVid-SynDrone-FT-Human,DAFormer-UAVid-SynDrone-FT,DAFormer-UAVid-SynDrone-FT,same
+DAFormer-UAVid-SynDrone-FT-Low-vegetation,DAFormer-UAVid-SynDrone-FT,DAFormer-UAVid-SynDrone-FT,same
+DAFormer-UAVid-SynDrone-FT-Road,DAFormer-UAVid-SynDrone-FT,DAFormer-UAVid-SynDrone-FT,same
+DAFormer-UAVid-SynDrone-FT-Tree,DAFormer-UAVid-SynDrone-FT,DAFormer-UAVid-SynDrone-FT,same
+DAFormer-UAVid-SynDrone-FT-Vehicle,DAFormer-UAVid-SynDrone-FT,DAFormer-UAVid-SynDrone-FT,same
+DAFormer-UAVid-SynDrone-JT-Average,DAFormer-UAVid-SynDrone-JT,DAFormer-UAVid-SynDrone-JT,shortfall
+DAFormer-UAVid-SynDrone-JT-Building,DAFormer-UAVid-SynDrone-JT,DAFormer-UAVid-SynDrone-JT,shortfall
+DAFormer-UAVid-SynDrone-JT-Clutter,DAFormer-UAVid-SynDrone-JT,DAFormer-UAVid-SynDrone-JT,shortfall
+DAFormer-UAVid-SynDrone-JT-Human,DAFormer-UAVid-SynDrone-JT,DAFormer-UAVid-SynDrone-JT,shortfall
+DAFormer-UAVid-SynDrone-JT-Low-vegetation,DAFormer-UAVid-SynDrone-JT,DAFormer-UAVid-SynDrone-JT,shortfall
+DAFormer-UAVid-SynDrone-JT-Road,DAFormer-UAVid-SynDrone-JT,DAFormer-UAVid-SynDrone-JT,shortfall
+DAFormer-UAVid-SynDrone-JT-Tree,DAFormer-UAVid-SynDrone-JT,DAFormer-UAVid-SynDrone-JT,shortfall
+DAFormer-UAVid-SynDrone-JT-Vehicle,DAFormer-UAVid-SynDrone-JT,DAFormer-UAVid-SynDrone-JT,shortfall
+FIVES-ABD-Dice,FIVES-ABD,FIVES-ABD,smaller
+FIVES-ABD-Jaccard,FIVES-ABD,FIVES-ABD,smaller
+FIVES-BCP-Dice,FIVES-BCP,FIVES-BCP,smaller
+FIVES-BCP-Jaccard,FIVES-BCP,FIVES-BCP,smaller
+FIVES-CGS-Dice,FIVES-CGS,FIVES-CGS,smaller
+FIVES-CGS-Jaccard,FIVES-CGS,FIVES-CGS,smaller
+FIVES-CrossMatch-Dice,FIVES-CrossMatch,FIVES-CrossMatch,smaller
+FIVES-CrossMatch-Jaccard,FIVES-CrossMatch,FIVES-CrossMatch,smaller
+FIVES-DiffRect-Dice,FIVES-DiffRect,FIVES-DiffRect,smaller
+FIVES-DiffRect-Jaccard,FIVES-DiffRect,FIVES-DiffRect,smaller
+FIVES-SRA-Seg-Dice,FIVES-SRA-Seg,FIVES-SRA-Seg,smaller
+FIVES-SRA-Seg-Jaccard,FIVES-SRA-Seg,FIVES-SRA-Seg,smaller
+Karam-GAN-IoU,Karam-GAN,Karam-GAN,same
+Karam-GAN-R50,Karam-GAN,Karam-GAN,same
+Karam-NoGAN-IoU,Karam-NoGAN,Karam-NoGAN,same
+Karam-NoGAN-R50,Karam-NoGAN,Karam-NoGAN,same
+LowData-simulation-mAP50,LowData-0,LowData-0,same
+LowData-simulation-mAP50-95,LowData-0,LowData-0,same
+LowData-generation-mAP50,LowData-1,LowData-1,same
+LowData-generation-mAP50-95,LowData-1,LowData-1,same
+LowData-combined-mAP50,LowData-2,LowData-2,same
+LowData-combined-mAP50-95,LowData-2,LowData-2,same
+MPAD-COCO-synthesis-nAP,MPAD-COCO,MPAD-COCO,smaller
+MPAD-COCO-synthesis-nAP50,MPAD-COCO,MPAD-COCO,smaller
+MPAD-COCO-synthesis-nAP75,MPAD-COCO,MPAD-COCO,smaller
+ODG-Underwater-YOLOv5s-GeoDiffusion-5000-50,ODG-Underwater-YOLOv5s-GeoDiffusion-5000,ODG-Underwater-YOLOv5s-GeoDiffusion-5000,shortfall
+ODG-Underwater-YOLOv5s-GeoDiffusion-5000-5095,ODG-Underwater-YOLOv5s-GeoDiffusion-5000,ODG-Underwater-YOLOv5s-GeoDiffusion-5000,shortfall
+ODG-Underwater-YOLOv5s-ODGENunfiltered-5000-50,ODG-Underwater-YOLOv5s-ODGENunfiltered-5000,ODG-Underwater-YOLOv5s-ODGENunfiltered-5000,unassessed
+ODG-Underwater-YOLOv5s-ODGENunfiltered-5000-5095,ODG-Underwater-YOLOv5s-ODGENunfiltered-5000,ODG-Underwater-YOLOv5s-ODGENunfiltered-5000,unassessed
+ODG-Underwater-YOLOv5s-ReCo-5000-50,ODG-Underwater-YOLOv5s-ReCo-5000,ODG-Underwater-YOLOv5s-ReCo-5000,shortfall
+ODG-Underwater-YOLOv5s-ReCo-5000-5095,ODG-Underwater-YOLOv5s-ReCo-5000,ODG-Underwater-YOLOv5s-ReCo-5000,shortfall
+ODG-Underwater-YOLOv7-GeoDiffusion-5000-50,ODG-Underwater-YOLOv7-GeoDiffusion-5000,ODG-Underwater-YOLOv7-GeoDiffusion-5000,same
+ODG-Underwater-YOLOv7-GeoDiffusion-5000-5095,ODG-Underwater-YOLOv7-GeoDiffusion-5000,ODG-Underwater-YOLOv7-GeoDiffusion-5000,same
+ODG-Underwater-YOLOv7-ODGENunfiltered-5000-50,ODG-Underwater-YOLOv7-ODGENunfiltered-5000,ODG-Underwater-YOLOv7-ODGENunfiltered-5000,unassessed
+ODG-Underwater-YOLOv7-ODGENunfiltered-5000-5095,ODG-Underwater-YOLOv7-ODGENunfiltered-5000,ODG-Underwater-YOLOv7-ODGENunfiltered-5000,unassessed
+ODG-Underwater-YOLOv7-ReCo-5000-50,ODG-Underwater-YOLOv7-ReCo-5000,ODG-Underwater-YOLOv7-ReCo-5000,same
+ODG-Underwater-YOLOv7-ReCo-5000-5095,ODG-Underwater-YOLOv7-ReCo-5000,ODG-Underwater-YOLOv7-ReCo-5000,same
+P129-R4-MF-FDR,P129-R4-MF,P129-R4-MF,unassessed
+P129-R4-MF-FNR,P129-R4-MF,P129-R4-MF,unassessed
+P129-R4-MF-mAP50,P129-R4-MF,P129-R4-MF,unassessed
+P129-R4-MF-mAP50-95,P129-R4-MF,P129-R4-MF,unassessed
+P129-R4-MFprime-FDR,P129-R4-MFprime,P129-R4-MFprime,shortfall
+P129-R4-MFprime-FNR,P129-R4-MFprime,P129-R4-MFprime,shortfall
+P129-R4-MFprime-mAP50,P129-R4-MFprime,P129-R4-MFprime,shortfall
+P129-R4-MFprime-mAP50-95,P129-R4-MFprime,P129-R4-MFprime,shortfall
+P129-R4-MM-FDR,P129-R4-MM,P129-R4-MM,unassessed
+P129-R4-MM-FNR,P129-R4-MM,P129-R4-MM,unassessed
+P129-R4-MM-mAP50,P129-R4-MM,P129-R4-MM,unassessed
+P129-R4-MM-mAP50-95,P129-R4-MM,P129-R4-MM,unassessed
+R3-11b62627973ed1138491,R3-0a89c0c0704b4be2f2fa,R3-0a89c0c0704b4be2f2fa,same
+R3-1444d2525047b2512519,R3-0a89c0c0704b4be2f2fa,R3-0a89c0c0704b4be2f2fa,same
+R3-5b555edd4a493b58b183,R3-0a89c0c0704b4be2f2fa,R3-0a89c0c0704b4be2f2fa,same
+P2-O-427f4f18f315cc21cc462ba3,R3-0ff8e01c30be15060b90,R3-0ff8e01c30be15060b90,shortfall
+P2-O-46dc04d56c50f0bb9bf173e5,R3-0ff8e01c30be15060b90,R3-0ff8e01c30be15060b90,shortfall
+P2-O-474ddfe87fb8777979725a4e,R3-0ff8e01c30be15060b90,R3-0ff8e01c30be15060b90,shortfall
+SeeDiff-12-2,R3-103eb9c9b7cbda023586,R3-103eb9c9b7cbda023586,unassessed
+SeeDiff-13-2,R3-103eb9c9b7cbda023586,R3-103eb9c9b7cbda023586,unassessed
+SeeDiff-14-2,R3-103eb9c9b7cbda023586,R3-103eb9c9b7cbda023586,unassessed
+SeeDiff-15-2,R3-103eb9c9b7cbda023586,R3-103eb9c9b7cbda023586,unassessed
+SeeDiff-16-2,R3-103eb9c9b7cbda023586,R3-103eb9c9b7cbda023586,unassessed
+SeeDiff-17-2,R3-103eb9c9b7cbda023586,R3-103eb9c9b7cbda023586,unassessed
+SeeDiff-18-2,R3-103eb9c9b7cbda023586,R3-103eb9c9b7cbda023586,unassessed
+SeeDiff-19-2,R3-103eb9c9b7cbda023586,R3-103eb9c9b7cbda023586,unassessed
+SeeDiff-20-2,R3-103eb9c9b7cbda023586,R3-103eb9c9b7cbda023586,unassessed
+SeeDiff-21-2,R3-103eb9c9b7cbda023586,R3-103eb9c9b7cbda023586,unassessed
+SeeDiff-22-2,R3-103eb9c9b7cbda023586,R3-103eb9c9b7cbda023586,unassessed
+P2-O-37841c29ab78a38a6f7547bc,R3-1e5027e1a9a4c8a41bf7,R3-1e5027e1a9a4c8a41bf7,shortfall
+R3-43eebf5fedf423911bac,R3-1e5027e1a9a4c8a41bf7,R3-1e5027e1a9a4c8a41bf7,shortfall
+R3-49731e5910524e2ea098,R3-1e5027e1a9a4c8a41bf7,R3-1e5027e1a9a4c8a41bf7,shortfall
+P2-O-149e3a32efd396cfafc3b1bd,R3-1ecd6666dc2b6816675c,R3-1ecd6666dc2b6816675c,shortfall
+R3-24758dec80f5f55b340c,R3-1ecd6666dc2b6816675c,R3-1ecd6666dc2b6816675c,shortfall
+R3-73b835e1c74cb6963068,R3-1ecd6666dc2b6816675c,R3-1ecd6666dc2b6816675c,shortfall
+R3-927c3bd24d440862c718,R3-1ecd6666dc2b6816675c,R3-1ecd6666dc2b6816675c,shortfall
+R3-cb7126f8d2e3e99642fa,R3-1ecd6666dc2b6816675c,R3-1ecd6666dc2b6816675c,shortfall
+R3-f105b3236942824486a3,R3-1ecd6666dc2b6816675c,R3-1ecd6666dc2b6816675c,shortfall
+P2-O-deaae5fa0b7dc09da45394b7,R3-23d2c3192eb486ea3793,R3-23d2c3192eb486ea3793,same
+R3-8bdc6495edef5ed1f21b,R3-23d2c3192eb486ea3793,R3-23d2c3192eb486ea3793,same
+R3-b9e34faaafabbdfa58e7,R3-23d2c3192eb486ea3793,R3-23d2c3192eb486ea3793,same
+P2-O-82258d6587084f5a36dea0e1,R3-28a53952095aa2b1498a,R3-28a53952095aa2b1498a,unassessed
+R3-04164170114d14e0a7a1,R3-28a53952095aa2b1498a,R3-28a53952095aa2b1498a,unassessed
+R3-0fbb092afe244680137d,R3-28a53952095aa2b1498a,R3-28a53952095aa2b1498a,unassessed
+R3-102713edf02125b00835,R3-28a53952095aa2b1498a,R3-28a53952095aa2b1498a,unassessed
+R3-141ffad70fb523b0079c,R3-28a53952095aa2b1498a,R3-28a53952095aa2b1498a,unassessed
+R3-15e5100389ec45355e0b,R3-28a53952095aa2b1498a,R3-28a53952095aa2b1498a,unassessed
+R3-198f5cd49a2bcb2559ff,R3-28a53952095aa2b1498a,R3-28a53952095aa2b1498a,unassessed
+R3-28cd38e9dee7811f0230,R3-28a53952095aa2b1498a,R3-28a53952095aa2b1498a,unassessed
+R3-4695b690cc237ee526dc,R3-28a53952095aa2b1498a,R3-28a53952095aa2b1498a,unassessed
+R3-58390d98cf5447fd08e2,R3-28a53952095aa2b1498a,R3-28a53952095aa2b1498a,unassessed
+R3-864b58bc4acaf97d5e6f,R3-28a53952095aa2b1498a,R3-28a53952095aa2b1498a,unassessed
+R3-abf425763e4966e0f898,R3-28a53952095aa2b1498a,R3-28a53952095aa2b1498a,unassessed
+R3-c33ad58f459587467733,R3-28a53952095aa2b1498a,R3-28a53952095aa2b1498a,unassessed
+R3-c65e1184586b3e90d100,R3-28a53952095aa2b1498a,R3-28a53952095aa2b1498a,unassessed
+P2-O-482be8030057f4a9c87ebc8b,R3-2d4f54994b38370ca9e8,R3-2d4f54994b38370ca9e8,unassessed
+R3-4c3c2be8467c693290d6,R3-2d4f54994b38370ca9e8,R3-2d4f54994b38370ca9e8,unassessed
+R3-7d2a4ad17c67efc81f7d,R3-2d4f54994b38370ca9e8,R3-2d4f54994b38370ca9e8,unassessed
+R3-849eafb0bc0813c60140,R3-2d4f54994b38370ca9e8,R3-2d4f54994b38370ca9e8,unassessed
+R3-bf56b9e9045c0e4d1360,R3-2d4f54994b38370ca9e8,R3-2d4f54994b38370ca9e8,unassessed
+R3-d7e9d757742c85654a11,R3-2d4f54994b38370ca9e8,R3-2d4f54994b38370ca9e8,unassessed
+R3-979aee4fa1e1ec86f9a3,R3-355b7919d4e18c2bca5d,R3-355b7919d4e18c2bca5d,same
+R3-b1e1aabfd102252122f3,R3-355b7919d4e18c2bca5d,R3-355b7919d4e18c2bca5d,same
+R3-c596778ece22df3b9c0f,R3-355b7919d4e18c2bca5d,R3-355b7919d4e18c2bca5d,same
+P2-O-f3ca7cb2e07fbae9f5e91962,R3-36bd42539ee5f4d87fd8,R3-36bd42539ee5f4d87fd8,smaller
+R3-1b918485fe0bcdc9560f,R3-36bd42539ee5f4d87fd8,R3-36bd42539ee5f4d87fd8,smaller
+R3-658c49478c195641e69f,R3-36bd42539ee5f4d87fd8,R3-36bd42539ee5f4d87fd8,smaller
+R3-96549e095c00328052ca,R3-36bd42539ee5f4d87fd8,R3-36bd42539ee5f4d87fd8,smaller
+R3-ad370cdad2cb34388d36,R3-36bd42539ee5f4d87fd8,R3-36bd42539ee5f4d87fd8,smaller
+R3-d0375a217f1d72a5817a,R3-36bd42539ee5f4d87fd8,R3-36bd42539ee5f4d87fd8,smaller
+R3-dc9a453a0055f330aa92,R3-36bd42539ee5f4d87fd8,R3-36bd42539ee5f4d87fd8,smaller
+FreeMask-1-2,R3-3befe1be11b92bec2419,R3-3befe1be11b92bec2419,unassessed
+R3-32a898318ea0d85a030f,R3-3befe1be11b92bec2419,R3-3befe1be11b92bec2419,unassessed
+R3-39f428ca04945b7c6a19,R3-3befe1be11b92bec2419,R3-3befe1be11b92bec2419,unassessed
+R3-3c9c155243d71574d7a4,R3-3befe1be11b92bec2419,R3-3befe1be11b92bec2419,unassessed
+R3-3f1ce14d99442fd73876,R3-3befe1be11b92bec2419,R3-3befe1be11b92bec2419,unassessed
+R3-44ed2816a292c68b6f6f,R3-3befe1be11b92bec2419,R3-3befe1be11b92bec2419,unassessed
+R3-512e2bc82b59defa76bb,R3-3befe1be11b92bec2419,R3-3befe1be11b92bec2419,unassessed
+R3-6b0f82d7ae1b853a4339,R3-3befe1be11b92bec2419,R3-3befe1be11b92bec2419,unassessed
+R3-7e65f5b46f3637a4d2da,R3-3befe1be11b92bec2419,R3-3befe1be11b92bec2419,unassessed
+R3-ace7ca381a2182f41703,R3-3befe1be11b92bec2419,R3-3befe1be11b92bec2419,unassessed
+R3-c2a5bee3c5f799e98c94,R3-3befe1be11b92bec2419,R3-3befe1be11b92bec2419,unassessed
+R3-c6b638cd68cc766dd759,R3-3befe1be11b92bec2419,R3-3befe1be11b92bec2419,unassessed
+R3-e8a9c62457334db674f0,R3-3befe1be11b92bec2419,R3-3befe1be11b92bec2419,unassessed
+R3-f40488e75d91a8375f45,R3-3befe1be11b92bec2419,R3-3befe1be11b92bec2419,unassessed
+OVAM-3-1,R3-4d99b87f0eab369c14f4,R3-4d99b87f0eab369c14f4,shortfall
+R3-0049670318254f72396e,R3-4d99b87f0eab369c14f4,R3-4d99b87f0eab369c14f4,shortfall
+R3-23209eae7e7ace280d93,R3-4d99b87f0eab369c14f4,R3-4d99b87f0eab369c14f4,shortfall
+R3-481b78f2b4efe7e53769,R3-4d99b87f0eab369c14f4,R3-4d99b87f0eab369c14f4,shortfall
+R3-547cd5cea9c2febb0709,R3-4d99b87f0eab369c14f4,R3-4d99b87f0eab369c14f4,shortfall
+R3-5a22560a97aa7148672a,R3-4d99b87f0eab369c14f4,R3-4d99b87f0eab369c14f4,shortfall
+R3-695920d09f5a0a3221e9,R3-4d99b87f0eab369c14f4,R3-4d99b87f0eab369c14f4,shortfall
+R3-85400ce416c36f5e947d,R3-4d99b87f0eab369c14f4,R3-4d99b87f0eab369c14f4,shortfall
+R3-863a42e7c5af22e15770,R3-4d99b87f0eab369c14f4,R3-4d99b87f0eab369c14f4,shortfall
+R3-868f0b3acb8bccf18149,R3-4d99b87f0eab369c14f4,R3-4d99b87f0eab369c14f4,shortfall
+R3-b5b1698a21757bbce1af,R3-4d99b87f0eab369c14f4,R3-4d99b87f0eab369c14f4,shortfall
+R3-fc92099e3da90189d9c4,R3-4d99b87f0eab369c14f4,R3-4d99b87f0eab369c14f4,shortfall
+R3-886aa4241892ebc48e7c,R3-4ecf145272cc3fbba531,R3-4ecf145272cc3fbba531,smaller
+R3-fb7076aa9a70c7d7b232,R3-4ecf145272cc3fbba531,R3-4ecf145272cc3fbba531,smaller
+R3-4d1414f60303b5661d43,R3-52fcc9f5800af8898c8a,R3-52fcc9f5800af8898c8a,smaller
+R3-b159a31e413bc711bd6d,R3-52fcc9f5800af8898c8a,R3-52fcc9f5800af8898c8a,smaller
+R3-e014cbfbc630010378ea,R3-52fcc9f5800af8898c8a,R3-52fcc9f5800af8898c8a,smaller
+OVAM-1-1,R3-5683e8b5b62639cbdaf6,R3-5683e8b5b62639cbdaf6,shortfall
+R3-216cdda32f83e89d2a4d,R3-5683e8b5b62639cbdaf6,R3-5683e8b5b62639cbdaf6,shortfall
+R3-35fd275ce0c820ef75ec,R3-5683e8b5b62639cbdaf6,R3-5683e8b5b62639cbdaf6,shortfall
+R3-43815c6cbc4bf39c7deb,R3-5683e8b5b62639cbdaf6,R3-5683e8b5b62639cbdaf6,shortfall
+R3-5ec6030b80ba51fa1dd6,R3-5683e8b5b62639cbdaf6,R3-5683e8b5b62639cbdaf6,shortfall
+R3-8b14587b7bf800ccbe4d,R3-5683e8b5b62639cbdaf6,R3-5683e8b5b62639cbdaf6,shortfall
+R3-b01d9f908a9adcff089e,R3-5683e8b5b62639cbdaf6,R3-5683e8b5b62639cbdaf6,shortfall
+R3-c4f1a680e2b616e6a0ec,R3-5683e8b5b62639cbdaf6,R3-5683e8b5b62639cbdaf6,shortfall
+R3-cf95035145d4e953015a,R3-5683e8b5b62639cbdaf6,R3-5683e8b5b62639cbdaf6,shortfall
+R3-d89d2dfcc66f1f79d402,R3-5683e8b5b62639cbdaf6,R3-5683e8b5b62639cbdaf6,shortfall
+R3-e5709d3a27d44e39f37d,R3-5683e8b5b62639cbdaf6,R3-5683e8b5b62639cbdaf6,shortfall
+R3-f2651237a818cb002d16,R3-5683e8b5b62639cbdaf6,R3-5683e8b5b62639cbdaf6,shortfall
+P2-O-31170d3977da0ef867039cd0,R3-5936ed1314fb0714f7fe,R3-5936ed1314fb0714f7fe,shortfall
+R3-1b61d5d29199e75d45a8,R3-5936ed1314fb0714f7fe,R3-5936ed1314fb0714f7fe,shortfall
+R3-27f13514608ad8c0cbfe,R3-5936ed1314fb0714f7fe,R3-5936ed1314fb0714f7fe,shortfall
+R3-5d1bbb88e4e81fc9bb1c,R3-5936ed1314fb0714f7fe,R3-5936ed1314fb0714f7fe,shortfall
+P2-O-bb9b885ec9f0ab411846abe1,R3-5db793a2618e945f747a,R3-5db793a2618e945f747a,shortfall
+R3-04a81f7079853786090b,R3-5db793a2618e945f747a,R3-5db793a2618e945f747a,shortfall
+R3-59e8d7dc09bf93df6265,R3-5db793a2618e945f747a,R3-5db793a2618e945f747a,shortfall
+R3-032efd933d326789ac96,R3-648a64da4f16db8b3db0,R3-648a64da4f16db8b3db0,smaller
+R3-8513363162014b9202f2,R3-648a64da4f16db8b3db0,R3-648a64da4f16db8b3db0,smaller
+R3-f67c74083595f20c57f2,R3-648a64da4f16db8b3db0,R3-648a64da4f16db8b3db0,smaller
+SeeDiff-1-2,R3-6c87976b863483d14a31,R3-6c87976b863483d14a31,unassessed
+SeeDiff-10-2,R3-6c87976b863483d14a31,R3-6c87976b863483d14a31,unassessed
+SeeDiff-11-2,R3-6c87976b863483d14a31,R3-6c87976b863483d14a31,unassessed
+SeeDiff-2-2,R3-6c87976b863483d14a31,R3-6c87976b863483d14a31,unassessed
+SeeDiff-3-2,R3-6c87976b863483d14a31,R3-6c87976b863483d14a31,unassessed
+SeeDiff-4-2,R3-6c87976b863483d14a31,R3-6c87976b863483d14a31,unassessed
+SeeDiff-5-2,R3-6c87976b863483d14a31,R3-6c87976b863483d14a31,unassessed
+SeeDiff-6-2,R3-6c87976b863483d14a31,R3-6c87976b863483d14a31,unassessed
+SeeDiff-7-2,R3-6c87976b863483d14a31,R3-6c87976b863483d14a31,unassessed
+SeeDiff-8-2,R3-6c87976b863483d14a31,R3-6c87976b863483d14a31,unassessed
+SeeDiff-9-2,R3-6c87976b863483d14a31,R3-6c87976b863483d14a31,unassessed
+P2-O-ed50ef264b7987cd0294c51e,R3-7a898812084c922bc013,R3-7a898812084c922bc013,smaller
+R3-69338590eea1f36fe27b,R3-7a898812084c922bc013,R3-7a898812084c922bc013,smaller
+R3-b1f087b79d81f02c11be,R3-7a898812084c922bc013,R3-7a898812084c922bc013,smaller
+R3-5047c19c8689c60f01cf,R3-88d37d0437aacce3d182,R3-88d37d0437aacce3d182,same
+R3-cce8bfb8a6a8e145f556,R3-88d37d0437aacce3d182,R3-88d37d0437aacce3d182,same
+R3-d0036b538a53ca6fbf2c,R3-88d37d0437aacce3d182,R3-88d37d0437aacce3d182,same
+Penn-1-1,R3-893d42afd1e1ebd591c7,R3-893d42afd1e1ebd591c7,shortfall
+Penn-2-1,R3-893d42afd1e1ebd591c7,R3-893d42afd1e1ebd591c7,shortfall
+Penn-3-1,R3-893d42afd1e1ebd591c7,R3-893d42afd1e1ebd591c7,shortfall
+Penn-Autel-F1,R3-893d42afd1e1ebd591c7,R3-893d42afd1e1ebd591c7,shortfall
+Penn-Autel-precision,R3-893d42afd1e1ebd591c7,R3-893d42afd1e1ebd591c7,shortfall
+Penn-Autel-recall,R3-893d42afd1e1ebd591c7,R3-893d42afd1e1ebd591c7,shortfall
+Penn-FLA-450-F1,R3-893d42afd1e1ebd591c7,R3-893d42afd1e1ebd591c7,shortfall
+Penn-FLA-450-precision,R3-893d42afd1e1ebd591c7,R3-893d42afd1e1ebd591c7,shortfall
+Penn-FLA-450-recall,R3-893d42afd1e1ebd591c7,R3-893d42afd1e1ebd591c7,shortfall
+P2-O-deeb1dbc86bc1a43cdcac729,R3-9a326870f10d056f467a,R3-9a326870f10d056f467a,smaller
+R3-04e3e8607904342e0e07,R3-9a326870f10d056f467a,R3-9a326870f10d056f467a,smaller
+R3-d602df934b4c0331bae1,R3-9a326870f10d056f467a,R3-9a326870f10d056f467a,smaller
+P2-O-b1383e607b23643b4da4bcc0,R3-9c8bd860c71da150031e,R3-9c8bd860c71da150031e,unassessed
+R3-1789a0aebd46ca0ce2a6,R3-9c8bd860c71da150031e,R3-9c8bd860c71da150031e,unassessed
+R3-57ac983b9c115ba90318,R3-9c8bd860c71da150031e,R3-9c8bd860c71da150031e,unassessed
+R3-581a17783052778e1bdb,R3-9c8bd860c71da150031e,R3-9c8bd860c71da150031e,unassessed
+R3-7a5b19cb229c22048358,R3-9c8bd860c71da150031e,R3-9c8bd860c71da150031e,unassessed
+R3-7b101cec641c779a5f0c,R3-9c8bd860c71da150031e,R3-9c8bd860c71da150031e,unassessed
+R3-8e5bd10d6341634c6386,R3-9c8bd860c71da150031e,R3-9c8bd860c71da150031e,unassessed
+R3-aed9ec75dd773709f1e5,R3-9c8bd860c71da150031e,R3-9c8bd860c71da150031e,unassessed
+R3-d69d778fb9f6d7b6c078,R3-9c8bd860c71da150031e,R3-9c8bd860c71da150031e,unassessed
+R3-d78119fa1d2717899a19,R3-9c8bd860c71da150031e,R3-9c8bd860c71da150031e,unassessed
+R3-e70d699eeb8bbaf1a768,R3-9c8bd860c71da150031e,R3-9c8bd860c71da150031e,unassessed
+R3-f6a79f19957604bd644f,R3-9c8bd860c71da150031e,R3-9c8bd860c71da150031e,unassessed
+R3-7c7d184056ff8937ce71,R3-a4a25539c69bb4d3fb65,R3-a4a25539c69bb4d3fb65,smaller
+R3-c151b9d2e660b40a41f4,R3-a4a25539c69bb4d3fb65,R3-a4a25539c69bb4d3fb65,smaller
+R3-eb5847c662db1c4400f0,R3-a4a25539c69bb4d3fb65,R3-a4a25539c69bb4d3fb65,smaller
+R3-3179bbe566fff42bb549,R3-a4b17d68f93396d7f8ee,R3-a4b17d68f93396d7f8ee,shortfall
+R3-96f7590b3890925f1139,R3-a4b17d68f93396d7f8ee,R3-a4b17d68f93396d7f8ee,shortfall
+R3-dfdabde3eadfd0010456,R3-a4b17d68f93396d7f8ee,R3-a4b17d68f93396d7f8ee,shortfall
+OVAM-2-1,R3-a589ed9d34a43279e0ac,R3-a589ed9d34a43279e0ac,shortfall
+R3-1b7d7aeeeb44c6c6adc3,R3-a589ed9d34a43279e0ac,R3-a589ed9d34a43279e0ac,shortfall
+R3-3ef078a8e33b3af926df,R3-a589ed9d34a43279e0ac,R3-a589ed9d34a43279e0ac,shortfall
+R3-47195c1720ae64097b80,R3-a589ed9d34a43279e0ac,R3-a589ed9d34a43279e0ac,shortfall
+R3-7941091ee91f9b5ae15b,R3-a589ed9d34a43279e0ac,R3-a589ed9d34a43279e0ac,shortfall
+R3-873f403a29c3097fe70e,R3-a589ed9d34a43279e0ac,R3-a589ed9d34a43279e0ac,shortfall
+R3-9ae88b6fac4d0782f68a,R3-a589ed9d34a43279e0ac,R3-a589ed9d34a43279e0ac,shortfall
+R3-9cb0ef14600a11dcc128,R3-a589ed9d34a43279e0ac,R3-a589ed9d34a43279e0ac,shortfall
+R3-a13fc1ce8e68d79a776a,R3-a589ed9d34a43279e0ac,R3-a589ed9d34a43279e0ac,shortfall
+R3-c38487dde797a1030f5a,R3-a589ed9d34a43279e0ac,R3-a589ed9d34a43279e0ac,shortfall
+R3-cc268f7c8db7eb38d5f3,R3-a589ed9d34a43279e0ac,R3-a589ed9d34a43279e0ac,shortfall
+R3-f38ff36e7d67c327d321,R3-a589ed9d34a43279e0ac,R3-a589ed9d34a43279e0ac,shortfall
+P2-O-8f0ff4a555edb46499849fca,R3-a6bd0d038e7256bdf436,R3-a6bd0d038e7256bdf436,shortfall
+P2-O-ca3ea1456bac77fcd9c85cba,R3-a6bd0d038e7256bdf436,R3-a6bd0d038e7256bdf436,shortfall
+R3-61412edef0b49b4acd3f,R3-a6bd0d038e7256bdf436,R3-a6bd0d038e7256bdf436,shortfall
+R3-eb433e189e527cadea19,R3-a6bd0d038e7256bdf436,R3-a6bd0d038e7256bdf436,shortfall
+P2-O-bd6038fe6012b8ef5155efda,R3-a90580eb3d030b7ae3a5,R3-a90580eb3d030b7ae3a5,unassessed
+R3-11cb444eadc158b4ad3a,R3-a90580eb3d030b7ae3a5,R3-a90580eb3d030b7ae3a5,unassessed
+R3-2168e6aa4aafc71f079c,R3-a90580eb3d030b7ae3a5,R3-a90580eb3d030b7ae3a5,unassessed
+R3-2860587fa2570aa5caa7,R3-a90580eb3d030b7ae3a5,R3-a90580eb3d030b7ae3a5,unassessed
+R3-338e24c808b7578f2ca5,R3-a90580eb3d030b7ae3a5,R3-a90580eb3d030b7ae3a5,unassessed
+R3-94f612d930e1b12a899b,R3-a90580eb3d030b7ae3a5,R3-a90580eb3d030b7ae3a5,unassessed
+R3-b6080c2e1cd3d22140b6,R3-a90580eb3d030b7ae3a5,R3-a90580eb3d030b7ae3a5,unassessed
+R3-b9624626870fa0be292b,R3-a90580eb3d030b7ae3a5,R3-a90580eb3d030b7ae3a5,unassessed
+R3-d68588f68e21d1292814,R3-a90580eb3d030b7ae3a5,R3-a90580eb3d030b7ae3a5,unassessed
+R3-dcd19458e29cd8719e07,R3-a90580eb3d030b7ae3a5,R3-a90580eb3d030b7ae3a5,unassessed
+R3-e472e15792c913a6bad1,R3-a90580eb3d030b7ae3a5,R3-a90580eb3d030b7ae3a5,unassessed
+R3-f1da015f7f3b2382403d,R3-a90580eb3d030b7ae3a5,R3-a90580eb3d030b7ae3a5,unassessed
+P2-O-ca1224c78bc9039f70b988a1,R3-b2264e6efdcfe531993a,R3-b2264e6efdcfe531993a,unassessed
+R3-11080715be4dd2dac3ff,R3-b2264e6efdcfe531993a,R3-b2264e6efdcfe531993a,unassessed
+R3-ad85a83ed2e4a081dfa3,R3-b2264e6efdcfe531993a,R3-b2264e6efdcfe531993a,unassessed
+R3-d65c1c2fa3b10094d88c,R3-b2264e6efdcfe531993a,R3-b2264e6efdcfe531993a,unassessed
+R3-dd808fcbe7868b4ff0f1,R3-b2264e6efdcfe531993a,R3-b2264e6efdcfe531993a,unassessed
+R3-ea76de6f313859b3cd94,R3-b2264e6efdcfe531993a,R3-b2264e6efdcfe531993a,unassessed
+R3-16762c35e9969f2b4399,R3-b9d33f631cc675abd84f,R3-b9d33f631cc675abd84f,smaller
+R3-71e9231e4e693ad12b30,R3-b9d33f631cc675abd84f,R3-b9d33f631cc675abd84f,smaller
+R3-77f185524517def76ef2,R3-b9d33f631cc675abd84f,R3-b9d33f631cc675abd84f,smaller
+R3-04dabfef0c72501176e6,R3-c991793cb95a6e7545e7,R3-c991793cb95a6e7545e7,unassessed
+R3-281faa5fe8d0e80f2afc,R3-c991793cb95a6e7545e7,R3-c991793cb95a6e7545e7,unassessed
+R3-34d856f60f1a8f3150c2,R3-c991793cb95a6e7545e7,R3-c991793cb95a6e7545e7,unassessed
+R3-4a5108e1bbd0ec4847ba,R3-c991793cb95a6e7545e7,R3-c991793cb95a6e7545e7,unassessed
+R3-4c699bf80df79bfbef22,R3-c991793cb95a6e7545e7,R3-c991793cb95a6e7545e7,unassessed
+R3-65ed69ef745c39381ae5,R3-c991793cb95a6e7545e7,R3-c991793cb95a6e7545e7,unassessed
+R3-6d87d945de9a71a515ec,R3-c991793cb95a6e7545e7,R3-c991793cb95a6e7545e7,unassessed
+R3-84c7655243e83287cb20,R3-c991793cb95a6e7545e7,R3-c991793cb95a6e7545e7,unassessed
+R3-8e48a92d40604db77262,R3-c991793cb95a6e7545e7,R3-c991793cb95a6e7545e7,unassessed
+R3-9c5a5708d7dd699a0f3e,R3-c991793cb95a6e7545e7,R3-c991793cb95a6e7545e7,unassessed
+R3-a4c4a4d2dec49db92a2a,R3-c991793cb95a6e7545e7,R3-c991793cb95a6e7545e7,unassessed
+R3-b138d96d74beeb5411c1,R3-c991793cb95a6e7545e7,R3-c991793cb95a6e7545e7,unassessed
+R3-c40198cf4af6d31edb6a,R3-c991793cb95a6e7545e7,R3-c991793cb95a6e7545e7,unassessed
+R3-ea685ee451f811196e17,R3-c991793cb95a6e7545e7,R3-c991793cb95a6e7545e7,unassessed
+P2-O-f0aad207c92f72235e29fc28,R3-cc8eb22d9b5cf54dda45,R3-cc8eb22d9b5cf54dda45,shortfall
+R3-406bd90f2386c978f151,R3-cc8eb22d9b5cf54dda45,R3-cc8eb22d9b5cf54dda45,shortfall
+R3-5cb0cab57a9bb456ef6e,R3-cc8eb22d9b5cf54dda45,R3-cc8eb22d9b5cf54dda45,shortfall
+R3-a7ba58e88a653402731f,R3-cc8eb22d9b5cf54dda45,R3-cc8eb22d9b5cf54dda45,shortfall
+P2-O-b31242ec4d3d53b052b5cbd7,R3-d46983aed937a0e14ebe,R3-d46983aed937a0e14ebe,shortfall
+R3-0a33adfd447aab9edf5a,R3-d46983aed937a0e14ebe,R3-d46983aed937a0e14ebe,shortfall
+R3-0c1e653d4284030d868e,R3-d46983aed937a0e14ebe,R3-d46983aed937a0e14ebe,shortfall
+R3-1478c36c00e591bd53f6,R3-d46983aed937a0e14ebe,R3-d46983aed937a0e14ebe,shortfall
+R3-16253012acb6e4fae5ff,R3-d46983aed937a0e14ebe,R3-d46983aed937a0e14ebe,shortfall
+R3-1eb7d65a90f35ce9ee11,R3-d46983aed937a0e14ebe,R3-d46983aed937a0e14ebe,shortfall
+R3-214382defeb2c03fa625,R3-d46983aed937a0e14ebe,R3-d46983aed937a0e14ebe,shortfall
+R3-2c236546ddd714b80790,R3-d46983aed937a0e14ebe,R3-d46983aed937a0e14ebe,shortfall
+R3-32398c6b061e2f3fc060,R3-d46983aed937a0e14ebe,R3-d46983aed937a0e14ebe,shortfall
+R3-43edd69833e1dea0691d,R3-d46983aed937a0e14ebe,R3-d46983aed937a0e14ebe,shortfall
+R3-66afc1e9a0fdb862e172,R3-d46983aed937a0e14ebe,R3-d46983aed937a0e14ebe,shortfall
+R3-6ffbd267ff45cd6841f5,R3-d46983aed937a0e14ebe,R3-d46983aed937a0e14ebe,shortfall
+R3-9df60b323ad5ad15dba1,R3-d46983aed937a0e14ebe,R3-d46983aed937a0e14ebe,shortfall
+R3-9ed4e98b5f7632884909,R3-d46983aed937a0e14ebe,R3-d46983aed937a0e14ebe,shortfall
+R3-a4d9598c80fb2fb5ce14,R3-d46983aed937a0e14ebe,R3-d46983aed937a0e14ebe,shortfall
+R3-b5107469e951d92fe761,R3-d46983aed937a0e14ebe,R3-d46983aed937a0e14ebe,shortfall
+R3-e4aed9cb90a69cd427cb,R3-d46983aed937a0e14ebe,R3-d46983aed937a0e14ebe,shortfall
+R3-ee3d1e6210e5c28a105c,R3-d46983aed937a0e14ebe,R3-d46983aed937a0e14ebe,shortfall
+R3-f1be61be9e3372ac4cdd,R3-d46983aed937a0e14ebe,R3-d46983aed937a0e14ebe,shortfall
+R3-fdbfdc6fb1715783fbed,R3-d46983aed937a0e14ebe,R3-d46983aed937a0e14ebe,shortfall
+DatasetDM-1-1,R3-d6e7183fbe7407d4e99c,R3-d6e7183fbe7407d4e99c,unassessed
+R3-65d8427f126a88dbf5b9,R3-d6e7183fbe7407d4e99c,R3-d6e7183fbe7407d4e99c,unassessed
+R3-b11b773c96f25d003f59,R3-d6e7183fbe7407d4e99c,R3-d6e7183fbe7407d4e99c,unassessed
+R3-b3608a89bac7f4db7563,R3-d6e7183fbe7407d4e99c,R3-d6e7183fbe7407d4e99c,unassessed
+R3-bb477bc00d4a2c083b50,R3-d6e7183fbe7407d4e99c,R3-d6e7183fbe7407d4e99c,unassessed
+R3-d6f0ebd947334caa6d2f,R3-d6e7183fbe7407d4e99c,R3-d6e7183fbe7407d4e99c,unassessed
+FreeMask-2-2,R3-e2d60da48dab55d609a6,R3-e2d60da48dab55d609a6,unassessed
+R3-2399b6d2c091aa0e5651,R3-e2d60da48dab55d609a6,R3-e2d60da48dab55d609a6,unassessed
+R3-2d052e8b7c8111734ecf,R3-e2d60da48dab55d609a6,R3-e2d60da48dab55d609a6,unassessed
+R3-2ee30d528abffc6a6482,R3-e2d60da48dab55d609a6,R3-e2d60da48dab55d609a6,unassessed
+R3-4ed9f861d78da8c034eb,R3-e2d60da48dab55d609a6,R3-e2d60da48dab55d609a6,unassessed
+R3-69906ebfaccdba8ac614,R3-e2d60da48dab55d609a6,R3-e2d60da48dab55d609a6,unassessed
+R3-87c1cfdfcabad8d489d5,R3-e2d60da48dab55d609a6,R3-e2d60da48dab55d609a6,unassessed
+R3-a8d39f8e632c5278901f,R3-e2d60da48dab55d609a6,R3-e2d60da48dab55d609a6,unassessed
+R3-b268026689848a27a73a,R3-e2d60da48dab55d609a6,R3-e2d60da48dab55d609a6,unassessed
+R3-c02938be10e33e7a1322,R3-e2d60da48dab55d609a6,R3-e2d60da48dab55d609a6,unassessed
+R3-c5320fb2960a16805ed7,R3-e2d60da48dab55d609a6,R3-e2d60da48dab55d609a6,unassessed
+R3-d9e6c7ca7b02afbf4285,R3-e2d60da48dab55d609a6,R3-e2d60da48dab55d609a6,unassessed
+R3-eb9bf5d2f746d30856f4,R3-e2d60da48dab55d609a6,R3-e2d60da48dab55d609a6,unassessed
+R3-efada3d2993818565d3e,R3-e2d60da48dab55d609a6,R3-e2d60da48dab55d609a6,unassessed
+R3-0255d76e6cf69c07c0de,R3-f85347859b727c199250,R3-f85347859b727c199250,shortfall
+R3-1bf938e6b565abd37ef8,R3-f85347859b727c199250,R3-f85347859b727c199250,shortfall
+R3-3bdac78b9672d5230071,R3-f85347859b727c199250,R3-f85347859b727c199250,shortfall
+R3-3d397c3dd8ae828d8d47,R3-f85347859b727c199250,R3-f85347859b727c199250,shortfall
+R3-55af4eaf620d27f7b47b,R3-f85347859b727c199250,R3-f85347859b727c199250,shortfall
+R3-56d51a090ba1b2df643b,R3-f85347859b727c199250,R3-f85347859b727c199250,shortfall
+R3-77fe046463471d566e60,R3-f85347859b727c199250,R3-f85347859b727c199250,shortfall
+R3-b5192d1fb9b2ffecfbe7,R3-f85347859b727c199250,R3-f85347859b727c199250,shortfall
+R3-e0b67a166af5a60a4b76,R3-f85347859b727c199250,R3-f85347859b727c199250,shortfall
+R3-f31a9ccf2fd3e68639f5,R3-f85347859b727c199250,R3-f85347859b727c199250,shortfall
+R3-fc0e18d26f4b55dbf32e,R3-f85347859b727c199250,R3-f85347859b727c199250,shortfall
+R3-fe1d07d936060788800b,R3-f85347859b727c199250,R3-f85347859b727c199250,shortfall
+Recipe-scratch-replace-F1,Recipe-scratch-replace,Recipe-scratch-replace,shortfall
+Recipe-scratch-replace-F2,Recipe-scratch-replace,Recipe-scratch-replace,shortfall
+Recipe-scratch-replace-F3,Recipe-scratch-replace,Recipe-scratch-replace,shortfall
+Recipe-scratch-replace-F4,Recipe-scratch-replace,Recipe-scratch-replace,shortfall
+Recipe-scratch-replace-F5,Recipe-scratch-replace,Recipe-scratch-replace,shortfall
+Recipe-transfer-replace-F1,Recipe-transfer-replace,Recipe-transfer-replace,shortfall
+Recipe-transfer-replace-F2,Recipe-transfer-replace,Recipe-transfer-replace,shortfall
+Recipe-transfer-replace-F3,Recipe-transfer-replace,Recipe-transfer-replace,shortfall
+Recipe-transfer-replace-F4,Recipe-transfer-replace,Recipe-transfer-replace,shortfall
+Recipe-transfer-replace-F5,Recipe-transfer-replace,Recipe-transfer-replace,shortfall
+Rein-UAVid-SkyScenes-FT-Building,Rein-UAVid-SkyScenes-FT,Rein-UAVid-SkyScenes-FT,shortfall
+Rein-UAVid-SkyScenes-FT-Clutter,Rein-UAVid-SkyScenes-FT,Rein-UAVid-SkyScenes-FT,shortfall
+Rein-UAVid-SkyScenes-FT-Human,Rein-UAVid-SkyScenes-FT,Rein-UAVid-SkyScenes-FT,shortfall
+Rein-UAVid-SkyScenes-FT-Low-vegetation,Rein-UAVid-SkyScenes-FT,Rein-UAVid-SkyScenes-FT,shortfall
+Rein-UAVid-SkyScenes-FT-Road,Rein-UAVid-SkyScenes-FT,Rein-UAVid-SkyScenes-FT,shortfall
+Rein-UAVid-SkyScenes-FT-Tree,Rein-UAVid-SkyScenes-FT,Rein-UAVid-SkyScenes-FT,shortfall
+Rein-UAVid-SkyScenes-FT-Vehicle,Rein-UAVid-SkyScenes-FT,Rein-UAVid-SkyScenes-FT,shortfall
+SkyScenes-3-2,Rein-UAVid-SkyScenes-FT,Rein-UAVid-SkyScenes-FT,shortfall
+Rein-UAVid-SkyScenes-JT-Building,Rein-UAVid-SkyScenes-JT,Rein-UAVid-SkyScenes-JT,shortfall
+Rein-UAVid-SkyScenes-JT-Clutter,Rein-UAVid-SkyScenes-JT,Rein-UAVid-SkyScenes-JT,shortfall
+Rein-UAVid-SkyScenes-JT-Human,Rein-UAVid-SkyScenes-JT,Rein-UAVid-SkyScenes-JT,shortfall
+Rein-UAVid-SkyScenes-JT-Low-vegetation,Rein-UAVid-SkyScenes-JT,Rein-UAVid-SkyScenes-JT,shortfall
+Rein-UAVid-SkyScenes-JT-Road,Rein-UAVid-SkyScenes-JT,Rein-UAVid-SkyScenes-JT,shortfall
+Rein-UAVid-SkyScenes-JT-Tree,Rein-UAVid-SkyScenes-JT,Rein-UAVid-SkyScenes-JT,shortfall
+Rein-UAVid-SkyScenes-JT-Vehicle,Rein-UAVid-SkyScenes-JT,Rein-UAVid-SkyScenes-JT,shortfall
+SkyScenes-3-1,Rein-UAVid-SkyScenes-JT,Rein-UAVid-SkyScenes-JT,shortfall
+SimCS-1-1,SimCS-both,SimCS-both,shortfall
+SimCS-2-1,SimCS-both,SimCS-both,shortfall
+SkyScenes-1-2,UAVid-SkyScenes-FT,UAVid-SkyScenes-FT,same
+UAVid-SkyScenes-FT-Building,UAVid-SkyScenes-FT,UAVid-SkyScenes-FT,same
+UAVid-SkyScenes-FT-Clutter,UAVid-SkyScenes-FT,UAVid-SkyScenes-FT,same
+UAVid-SkyScenes-FT-Human,UAVid-SkyScenes-FT,UAVid-SkyScenes-FT,same
+UAVid-SkyScenes-FT-Low-vegetation,UAVid-SkyScenes-FT,UAVid-SkyScenes-FT,same
+UAVid-SkyScenes-FT-Road,UAVid-SkyScenes-FT,UAVid-SkyScenes-FT,same
+UAVid-SkyScenes-FT-Tree,UAVid-SkyScenes-FT,UAVid-SkyScenes-FT,same
+UAVid-SkyScenes-FT-Vehicle,UAVid-SkyScenes-FT,UAVid-SkyScenes-FT,same
+SkyScenes-1-1,UAVid-SkyScenes-JT,UAVid-SkyScenes-JT,smaller
+UAVid-SkyScenes-JT-Building,UAVid-SkyScenes-JT,UAVid-SkyScenes-JT,smaller
+UAVid-SkyScenes-JT-Clutter,UAVid-SkyScenes-JT,UAVid-SkyScenes-JT,smaller
+UAVid-SkyScenes-JT-Human,UAVid-SkyScenes-JT,UAVid-SkyScenes-JT,smaller
+UAVid-SkyScenes-JT-Low-vegetation,UAVid-SkyScenes-JT,UAVid-SkyScenes-JT,smaller
+UAVid-SkyScenes-JT-Road,UAVid-SkyScenes-JT,UAVid-SkyScenes-JT,smaller
+UAVid-SkyScenes-JT-Tree,UAVid-SkyScenes-JT,UAVid-SkyScenes-JT,smaller
+UAVid-SkyScenes-JT-Vehicle,UAVid-SkyScenes-JT,UAVid-SkyScenes-JT,smaller
+UAVid-SynDrone-FT-Average,UAVid-SynDrone-FT,UAVid-SynDrone-FT,shortfall
+UAVid-SynDrone-FT-Building,UAVid-SynDrone-FT,UAVid-SynDrone-FT,shortfall
+UAVid-SynDrone-FT-Clutter,UAVid-SynDrone-FT,UAVid-SynDrone-FT,shortfall
+UAVid-SynDrone-FT-Human,UAVid-SynDrone-FT,UAVid-SynDrone-FT,shortfall
+UAVid-SynDrone-FT-Low-vegetation,UAVid-SynDrone-FT,UAVid-SynDrone-FT,shortfall
+UAVid-SynDrone-FT-Road,UAVid-SynDrone-FT,UAVid-SynDrone-FT,shortfall
+UAVid-SynDrone-FT-Tree,UAVid-SynDrone-FT,UAVid-SynDrone-FT,shortfall
+UAVid-SynDrone-FT-Vehicle,UAVid-SynDrone-FT,UAVid-SynDrone-FT,shortfall
+UAVid-SynDrone-JT-Average,UAVid-SynDrone-JT,UAVid-SynDrone-JT,shortfall
+UAVid-SynDrone-JT-Building,UAVid-SynDrone-JT,UAVid-SynDrone-JT,shortfall
+UAVid-SynDrone-JT-Clutter,UAVid-SynDrone-JT,UAVid-SynDrone-JT,shortfall
+UAVid-SynDrone-JT-Human,UAVid-SynDrone-JT,UAVid-SynDrone-JT,shortfall
+UAVid-SynDrone-JT-Low-vegetation,UAVid-SynDrone-JT,UAVid-SynDrone-JT,shortfall
+UAVid-SynDrone-JT-Road,UAVid-SynDrone-JT,UAVid-SynDrone-JT,shortfall
+UAVid-SynDrone-JT-Tree,UAVid-SynDrone-JT,UAVid-SynDrone-JT,shortfall
+UAVid-SynDrone-JT-Vehicle,UAVid-SynDrone-JT,UAVid-SynDrone-JT,shortfall
+P2-O-7515fa39a85b79d58a871e1a,anysynth-coco-acp,anysynth-coco-acp,shortfall
+P2-O-8f22619cda0c225d82d0d1a7,anysynth-coco-acp,anysynth-coco-acp,shortfall
+P2-O-ab4b156fc9dd82e648db9cc0,anysynth-coco-acp,anysynth-coco-acp,shortfall
+anysynth-coco-gligen-ap,anysynth-coco-gligen,anysynth-coco-gligen,same
+anysynth-coco-gligen-ap50,anysynth-coco-gligen,anysynth-coco-gligen,same
+anysynth-coco-gligen-ap75,anysynth-coco-gligen,anysynth-coco-gligen,same
+anysynth-coco-instdiff-ap,anysynth-coco-instdiff,anysynth-coco-instdiff,same
+anysynth-coco-instdiff-ap50,anysynth-coco-instdiff,anysynth-coco-instdiff,same
+anysynth-coco-instdiff-ap75,anysynth-coco-instdiff,anysynth-coco-instdiff,same
+anysynth-coco-llm-nofilter-ap,anysynth-coco-llm-nofilter,anysynth-coco-llm-nofilter,same
+anysynth-coco-llm-nofilter-ap50,anysynth-coco-llm-nofilter,anysynth-coco-llm-nofilter,same
+anysynth-coco-llm-nofilter-ap75,anysynth-coco-llm-nofilter,anysynth-coco-llm-nofilter,same
+anysynth-coco-llm-position-ap,anysynth-coco-llm-position,anysynth-coco-llm-position,same
+anysynth-coco-llm-position-ap50,anysynth-coco-llm-position,anysynth-coco-llm-position,same
+anysynth-coco-llm-position-ap75,anysynth-coco-llm-position,anysynth-coco-llm-position,same
+anysynth-coco-llm-quality-ap,anysynth-coco-llm-quality,anysynth-coco-llm-quality,same
+anysynth-coco-llm-quality-ap50,anysynth-coco-llm-quality,anysynth-coco-llm-quality,same
+anysynth-coco-llm-quality-ap75,anysynth-coco-llm-quality,anysynth-coco-llm-quality,same
+anysynth-coco-llm-raw-ap,anysynth-coco-llm-raw,anysynth-coco-llm-raw,shortfall
+anysynth-coco-llm-raw-ap50,anysynth-coco-llm-raw,anysynth-coco-llm-raw,shortfall
+anysynth-coco-llm-raw-ap75,anysynth-coco-llm-raw,anysynth-coco-llm-raw,shortfall
+P2-O-32d6f6d4f4d734fc4ca33008,anysynth-coco-ours,anysynth-coco-ours,same
+P2-O-5279a886c08f677fb9f1b9a0,anysynth-coco-ours,anysynth-coco-ours,same
+P2-O-5458a20f7af206e77d21442c,anysynth-coco-ours,anysynth-coco-ours,same
+anysynth-coco-random-ap,anysynth-coco-random,anysynth-coco-random,same
+anysynth-coco-random-ap50,anysynth-coco-random,anysynth-coco-random,same
+anysynth-coco-random-ap75,anysynth-coco-random,anysynth-coco-random,same
+Brightfield-16-1,cell-RT-DETR-l-fixed 5000 replacement,cell-RT-DETR-l-fixed 5000 replacement,shortfall
+Brightfield-17-1,cell-RT-DETR-l-fixed 5000 replacement,cell-RT-DETR-l-fixed 5000 replacement,shortfall
+Brightfield-18-1,cell-RT-DETR-l-fixed 5000 replacement,cell-RT-DETR-l-fixed 5000 replacement,shortfall
+Brightfield-19-1,cell-RT-DETR-x-fixed 5000 replacement,cell-RT-DETR-x-fixed 5000 replacement,shortfall
+Brightfield-20-1,cell-RT-DETR-x-fixed 5000 replacement,cell-RT-DETR-x-fixed 5000 replacement,shortfall
+Brightfield-21-1,cell-RT-DETR-x-fixed 5000 replacement,cell-RT-DETR-x-fixed 5000 replacement,shortfall
+Brightfield-4-1,cell-YOLOv8m-fixed 5000 replacement,cell-YOLOv8m-fixed 5000 replacement,shortfall
+Brightfield-5-1,cell-YOLOv8m-fixed 5000 replacement,cell-YOLOv8m-fixed 5000 replacement,shortfall
+Brightfield-6-1,cell-YOLOv8m-fixed 5000 replacement,cell-YOLOv8m-fixed 5000 replacement,shortfall
+Brightfield-1-1,cell-YOLOv8s-fixed 5000 replacement,cell-YOLOv8s-fixed 5000 replacement,shortfall
+Brightfield-2-1,cell-YOLOv8s-fixed 5000 replacement,cell-YOLOv8s-fixed 5000 replacement,shortfall
+Brightfield-3-1,cell-YOLOv8s-fixed 5000 replacement,cell-YOLOv8s-fixed 5000 replacement,shortfall
+Brightfield-7-1,cell-YOLOv8x-fixed 5000 replacement,cell-YOLOv8x-fixed 5000 replacement,shortfall
+Brightfield-8-1,cell-YOLOv8x-fixed 5000 replacement,cell-YOLOv8x-fixed 5000 replacement,shortfall
+Brightfield-9-1,cell-YOLOv8x-fixed 5000 replacement,cell-YOLOv8x-fixed 5000 replacement,shortfall
+Brightfield-10-1,cell-YOLOv9c-fixed 5000 replacement,cell-YOLOv9c-fixed 5000 replacement,shortfall
+Brightfield-11-1,cell-YOLOv9c-fixed 5000 replacement,cell-YOLOv9c-fixed 5000 replacement,shortfall
+Brightfield-12-1,cell-YOLOv9c-fixed 5000 replacement,cell-YOLOv9c-fixed 5000 replacement,shortfall
+Brightfield-13-1,cell-YOLOv9e-fixed 5000 replacement,cell-YOLOv9e-fixed 5000 replacement,shortfall
+Brightfield-14-1,cell-YOLOv9e-fixed 5000 replacement,cell-YOLOv9e-fixed 5000 replacement,shortfall
+Brightfield-15-1,cell-YOLOv9e-fixed 5000 replacement,cell-YOLOv9e-fixed 5000 replacement,shortfall
+P2-O-7d6ea66bc6c87f0d9ea685cd,fang-coco-dino,fang-coco-dino,shortfall
+fang-coco-dino-ap50,fang-coco-dino,fang-coco-dino,shortfall
+fang-coco-dino-ap75,fang-coco-dino,fang-coco-dino,shortfall
+P2-O-70d592ef08480f584c089edd,fang-coco-yolox,fang-coco-yolox,unassessed
+fang-coco-yolox-ap50,fang-coco-yolox,fang-coco-yolox,unassessed
+fang-coco-yolox-ap75,fang-coco-yolox,fang-coco-yolox,unassessed
+fang-coco-yolox-canny-ap50,fang-coco-yolox-canny,fang-coco-yolox-canny,shortfall
+fang-coco-yolox-canny-ap75,fang-coco-yolox-canny,fang-coco-yolox-canny,shortfall
+fang-coco-yolox-canny-map,fang-coco-yolox-canny,fang-coco-yolox-canny,shortfall
+fang-coco-yolox-pbe-ap50,fang-coco-yolox-pbe,fang-coco-yolox-pbe,shortfall
+fang-coco-yolox-pbe-ap75,fang-coco-yolox-pbe,fang-coco-yolox-pbe,shortfall
+fang-coco-yolox-pbe-map,fang-coco-yolox-pbe,fang-coco-yolox-pbe,shortfall
+fang-coco-yolox-scribble-ap50,fang-coco-yolox-scribble,fang-coco-yolox-scribble,shortfall
+fang-coco-yolox-scribble-ap75,fang-coco-yolox-scribble,fang-coco-yolox-scribble,shortfall
+fang-coco-yolox-scribble-map,fang-coco-yolox-scribble,fang-coco-yolox-scribble,shortfall
+fang-coco-yolox-sdinpaint-ap50,fang-coco-yolox-sdinpaint,fang-coco-yolox-sdinpaint,shortfall
+fang-coco-yolox-sdinpaint-ap75,fang-coco-yolox-sdinpaint,fang-coco-yolox-sdinpaint,shortfall
+fang-coco-yolox-sdinpaint-map,fang-coco-yolox-sdinpaint,fang-coco-yolox-sdinpaint,shortfall
+fang-coco-yolox-uniformer-ap50,fang-coco-yolox-uniformer,fang-coco-yolox-uniformer,shortfall
+fang-coco-yolox-uniformer-ap75,fang-coco-yolox-uniformer,fang-coco-yolox-uniformer,shortfall
+fang-coco-yolox-uniformer-map,fang-coco-yolox-uniformer,fang-coco-yolox-uniformer,shortfall
+P2-O-5afbc3062d55f6bb7a2949ef,li_tt100k_copy_paste_hard,li_tt100k_copy_paste_hard,same
+P2-O-a43b0807d3647353f1c20253,li_tt100k_copy_paste_hard,li_tt100k_copy_paste_hard,same
+P2-O-51c03892bcb71f47a9cbfb63,li_tt100k_copy_paste_poisson,li_tt100k_copy_paste_poisson,same
+P2-O-b51a127088f548596c11dc4b,li_tt100k_copy_paste_poisson,li_tt100k_copy_paste_poisson,same
+P2-O-86fee13c29fe420c3ad7c865,li_tt100k_diffusion,li_tt100k_diffusion,same
+P2-O-a65c32bddce32f2823cf4926,li_tt100k_diffusion,li_tt100k_diffusion,same
+NODE21-1-1,node-Baseline Faster R-CNN DB-G1 + GB,node-Baseline Faster R-CNN DB-G1 + GB,smaller
+NODE21-2-1,node-Baseline Faster R-CNN DB-G1 + GB,node-Baseline Faster R-CNN DB-G1 + GB,smaller
+NODE21-3-1,node-Baseline Faster R-CNN DB-G1 + GB,node-Baseline Faster R-CNN DB-G1 + GB,smaller
+NODE21-4-1,node-Baseline Faster R-CNN DB-G1 + GB,node-Baseline Faster R-CNN DB-G1 + GB,smaller
+NODE21-1-2,node-Baseline Faster R-CNN DB-G1 only,node-Baseline Faster R-CNN DB-G1 only,same
+NODE21-2-2,node-Baseline Faster R-CNN DB-G1 only,node-Baseline Faster R-CNN DB-G1 only,same
+NODE21-3-2,node-Baseline Faster R-CNN DB-G1 only,node-Baseline Faster R-CNN DB-G1 only,same
+NODE21-4-2,node-Baseline Faster R-CNN DB-G1 only,node-Baseline Faster R-CNN DB-G1 only,same
+NODE21-1-3,node-Baseline Faster R-CNN DB-GB only,node-Baseline Faster R-CNN DB-GB only,shortfall
+NODE21-2-3,node-Baseline Faster R-CNN DB-GB only,node-Baseline Faster R-CNN DB-GB only,shortfall
+NODE21-3-3,node-Baseline Faster R-CNN DB-GB only,node-Baseline Faster R-CNN DB-GB only,shortfall
+NODE21-4-3,node-Baseline Faster R-CNN DB-GB only,node-Baseline Faster R-CNN DB-GB only,shortfall
+nowruzi-BDD-7D-fine-tuning-car-precision,nowruzi-BDD-7D-fine-tuning-car,nowruzi-BDD-7D-fine-tuning-both,shortfall
+nowruzi-BDD-7D-fine-tuning-car-recall,nowruzi-BDD-7D-fine-tuning-car,nowruzi-BDD-7D-fine-tuning-both,shortfall
+nowruzi-BDD-7D-fine-tuning-person-precision,nowruzi-BDD-7D-fine-tuning-person,nowruzi-BDD-7D-fine-tuning-both,shortfall
+nowruzi-BDD-7D-fine-tuning-person-recall,nowruzi-BDD-7D-fine-tuning-person,nowruzi-BDD-7D-fine-tuning-both,shortfall
+nowruzi-BDD-7D-mixed-car-precision,nowruzi-BDD-7D-mixed-car,nowruzi-BDD-7D-mixed-both,shortfall
+nowruzi-BDD-7D-mixed-car-recall,nowruzi-BDD-7D-mixed-car,nowruzi-BDD-7D-mixed-both,shortfall
+nowruzi-BDD-7D-mixed-person-precision,nowruzi-BDD-7D-mixed-person,nowruzi-BDD-7D-mixed-both,shortfall
+nowruzi-BDD-7D-mixed-person-recall,nowruzi-BDD-7D-mixed-person,nowruzi-BDD-7D-mixed-both,shortfall
+nowruzi-BDD-CARLA-fine-tuning-car-precision,nowruzi-BDD-CARLA-fine-tuning-car,nowruzi-BDD-CARLA-fine-tuning-both,shortfall
+nowruzi-BDD-CARLA-fine-tuning-car-recall,nowruzi-BDD-CARLA-fine-tuning-car,nowruzi-BDD-CARLA-fine-tuning-both,shortfall
+nowruzi-BDD-CARLA-fine-tuning-person-precision,nowruzi-BDD-CARLA-fine-tuning-person,nowruzi-BDD-CARLA-fine-tuning-both,shortfall
+nowruzi-BDD-CARLA-fine-tuning-person-recall,nowruzi-BDD-CARLA-fine-tuning-person,nowruzi-BDD-CARLA-fine-tuning-both,shortfall
+nowruzi-BDD-CARLA-mixed-car-precision,nowruzi-BDD-CARLA-mixed-car,nowruzi-BDD-CARLA-mixed-both,shortfall
+nowruzi-BDD-CARLA-mixed-car-recall,nowruzi-BDD-CARLA-mixed-car,nowruzi-BDD-CARLA-mixed-both,shortfall
+nowruzi-BDD-CARLA-mixed-person-precision,nowruzi-BDD-CARLA-mixed-person,nowruzi-BDD-CARLA-mixed-both,shortfall
+nowruzi-BDD-CARLA-mixed-person-recall,nowruzi-BDD-CARLA-mixed-person,nowruzi-BDD-CARLA-mixed-both,shortfall
+nowruzi-BDD-P4B-fine-tuning-car-precision,nowruzi-BDD-P4B-fine-tuning-car,nowruzi-BDD-P4B-fine-tuning-both,shortfall
+nowruzi-BDD-P4B-fine-tuning-car-recall,nowruzi-BDD-P4B-fine-tuning-car,nowruzi-BDD-P4B-fine-tuning-both,shortfall
+nowruzi-BDD-P4B-fine-tuning-person-precision,nowruzi-BDD-P4B-fine-tuning-person,nowruzi-BDD-P4B-fine-tuning-both,shortfall
+nowruzi-BDD-P4B-fine-tuning-person-recall,nowruzi-BDD-P4B-fine-tuning-person,nowruzi-BDD-P4B-fine-tuning-both,shortfall
+nowruzi-BDD-P4B-mixed-car-precision,nowruzi-BDD-P4B-mixed-car,nowruzi-BDD-P4B-mixed-both,shortfall
+nowruzi-BDD-P4B-mixed-car-recall,nowruzi-BDD-P4B-mixed-car,nowruzi-BDD-P4B-mixed-both,shortfall
+nowruzi-BDD-P4B-mixed-person-precision,nowruzi-BDD-P4B-mixed-person,nowruzi-BDD-P4B-mixed-both,shortfall
+nowruzi-BDD-P4B-mixed-person-recall,nowruzi-BDD-P4B-mixed-person,nowruzi-BDD-P4B-mixed-both,shortfall
+nowruzi-KC-7D-fine-tuning-car-precision,nowruzi-KC-7D-fine-tuning-car,nowruzi-KC-7D-fine-tuning-both,shortfall
+nowruzi-KC-7D-fine-tuning-car-recall,nowruzi-KC-7D-fine-tuning-car,nowruzi-KC-7D-fine-tuning-both,shortfall
+nowruzi-KC-7D-fine-tuning-person-precision,nowruzi-KC-7D-fine-tuning-person,nowruzi-KC-7D-fine-tuning-both,shortfall
+nowruzi-KC-7D-fine-tuning-person-recall,nowruzi-KC-7D-fine-tuning-person,nowruzi-KC-7D-fine-tuning-both,shortfall
+nowruzi-KC-7D-mixed-car-precision,nowruzi-KC-7D-mixed-car,nowruzi-KC-7D-mixed-both,shortfall
+nowruzi-KC-7D-mixed-car-recall,nowruzi-KC-7D-mixed-car,nowruzi-KC-7D-mixed-both,shortfall
+nowruzi-KC-7D-mixed-person-precision,nowruzi-KC-7D-mixed-person,nowruzi-KC-7D-mixed-both,shortfall
+nowruzi-KC-7D-mixed-person-recall,nowruzi-KC-7D-mixed-person,nowruzi-KC-7D-mixed-both,shortfall
+nowruzi-KC-CARLA-fine-tuning-car-precision,nowruzi-KC-CARLA-fine-tuning-car,nowruzi-KC-CARLA-fine-tuning-both,shortfall
+nowruzi-KC-CARLA-fine-tuning-car-recall,nowruzi-KC-CARLA-fine-tuning-car,nowruzi-KC-CARLA-fine-tuning-both,shortfall
+nowruzi-KC-CARLA-fine-tuning-person-precision,nowruzi-KC-CARLA-fine-tuning-person,nowruzi-KC-CARLA-fine-tuning-both,shortfall
+nowruzi-KC-CARLA-fine-tuning-person-recall,nowruzi-KC-CARLA-fine-tuning-person,nowruzi-KC-CARLA-fine-tuning-both,shortfall
+nowruzi-KC-CARLA-mixed-car-precision,nowruzi-KC-CARLA-mixed-car,nowruzi-KC-CARLA-mixed-both,shortfall
+nowruzi-KC-CARLA-mixed-car-recall,nowruzi-KC-CARLA-mixed-car,nowruzi-KC-CARLA-mixed-both,shortfall
+nowruzi-KC-CARLA-mixed-person-precision,nowruzi-KC-CARLA-mixed-person,nowruzi-KC-CARLA-mixed-both,shortfall
+nowruzi-KC-CARLA-mixed-person-recall,nowruzi-KC-CARLA-mixed-person,nowruzi-KC-CARLA-mixed-both,shortfall
+nowruzi-KC-P4B-fine-tuning-car-precision,nowruzi-KC-P4B-fine-tuning-car,nowruzi-KC-P4B-fine-tuning-both,shortfall
+nowruzi-KC-P4B-fine-tuning-car-recall,nowruzi-KC-P4B-fine-tuning-car,nowruzi-KC-P4B-fine-tuning-both,shortfall
+nowruzi-KC-P4B-fine-tuning-person-precision,nowruzi-KC-P4B-fine-tuning-person,nowruzi-KC-P4B-fine-tuning-both,shortfall
+nowruzi-KC-P4B-fine-tuning-person-recall,nowruzi-KC-P4B-fine-tuning-person,nowruzi-KC-P4B-fine-tuning-both,shortfall
+nowruzi-KC-P4B-mixed-car-precision,nowruzi-KC-P4B-mixed-car,nowruzi-KC-P4B-mixed-both,shortfall
+nowruzi-KC-P4B-mixed-car-recall,nowruzi-KC-P4B-mixed-car,nowruzi-KC-P4B-mixed-both,shortfall
+nowruzi-KC-P4B-mixed-person-precision,nowruzi-KC-P4B-mixed-person,nowruzi-KC-P4B-mixed-both,shortfall
+nowruzi-KC-P4B-mixed-person-recall,nowruzi-KC-P4B-mixed-person,nowruzi-KC-P4B-mixed-both,shortfall
+nowruzi-NS-7D-fine-tuning-car-precision,nowruzi-NS-7D-fine-tuning-car,nowruzi-NS-7D-fine-tuning-both,shortfall
+nowruzi-NS-7D-fine-tuning-car-recall,nowruzi-NS-7D-fine-tuning-car,nowruzi-NS-7D-fine-tuning-both,shortfall
+nowruzi-NS-7D-fine-tuning-person-precision,nowruzi-NS-7D-fine-tuning-person,nowruzi-NS-7D-fine-tuning-both,shortfall
+nowruzi-NS-7D-fine-tuning-person-recall,nowruzi-NS-7D-fine-tuning-person,nowruzi-NS-7D-fine-tuning-both,shortfall
+nowruzi-NS-7D-mixed-car-precision,nowruzi-NS-7D-mixed-car,nowruzi-NS-7D-mixed-both,shortfall
+nowruzi-NS-7D-mixed-car-recall,nowruzi-NS-7D-mixed-car,nowruzi-NS-7D-mixed-both,shortfall
+nowruzi-NS-7D-mixed-person-precision,nowruzi-NS-7D-mixed-person,nowruzi-NS-7D-mixed-both,shortfall
+nowruzi-NS-7D-mixed-person-recall,nowruzi-NS-7D-mixed-person,nowruzi-NS-7D-mixed-both,shortfall
+nowruzi-NS-CARLA-fine-tuning-car-precision,nowruzi-NS-CARLA-fine-tuning-car,nowruzi-NS-CARLA-fine-tuning-both,shortfall
+nowruzi-NS-CARLA-fine-tuning-car-recall,nowruzi-NS-CARLA-fine-tuning-car,nowruzi-NS-CARLA-fine-tuning-both,shortfall
+nowruzi-NS-CARLA-fine-tuning-person-precision,nowruzi-NS-CARLA-fine-tuning-person,nowruzi-NS-CARLA-fine-tuning-both,shortfall
+nowruzi-NS-CARLA-fine-tuning-person-recall,nowruzi-NS-CARLA-fine-tuning-person,nowruzi-NS-CARLA-fine-tuning-both,shortfall
+nowruzi-NS-CARLA-mixed-car-precision,nowruzi-NS-CARLA-mixed-car,nowruzi-NS-CARLA-mixed-both,shortfall
+nowruzi-NS-CARLA-mixed-car-recall,nowruzi-NS-CARLA-mixed-car,nowruzi-NS-CARLA-mixed-both,shortfall
+nowruzi-NS-CARLA-mixed-person-precision,nowruzi-NS-CARLA-mixed-person,nowruzi-NS-CARLA-mixed-both,shortfall
+nowruzi-NS-CARLA-mixed-person-recall,nowruzi-NS-CARLA-mixed-person,nowruzi-NS-CARLA-mixed-both,shortfall
+nowruzi-NS-P4B-fine-tuning-car-precision,nowruzi-NS-P4B-fine-tuning-car,nowruzi-NS-P4B-fine-tuning-both,shortfall
+nowruzi-NS-P4B-fine-tuning-car-recall,nowruzi-NS-P4B-fine-tuning-car,nowruzi-NS-P4B-fine-tuning-both,shortfall
+nowruzi-NS-P4B-fine-tuning-person-precision,nowruzi-NS-P4B-fine-tuning-person,nowruzi-NS-P4B-fine-tuning-both,shortfall
+nowruzi-NS-P4B-fine-tuning-person-recall,nowruzi-NS-P4B-fine-tuning-person,nowruzi-NS-P4B-fine-tuning-both,shortfall
+nowruzi-NS-P4B-mixed-car-precision,nowruzi-NS-P4B-mixed-car,nowruzi-NS-P4B-mixed-both,shortfall
+nowruzi-NS-P4B-mixed-car-recall,nowruzi-NS-P4B-mixed-car,nowruzi-NS-P4B-mixed-both,shortfall
+nowruzi-NS-P4B-mixed-person-precision,nowruzi-NS-P4B-mixed-person,nowruzi-NS-P4B-mixed-both,shortfall
+nowruzi-NS-P4B-mixed-person-recall,nowruzi-NS-P4B-mixed-person,nowruzi-NS-P4B-mixed-both,shortfall
+Polyp-3-1,polyp-CVC-ClinicDB-10-Styled-Diff r=1,polyp-CVC-ClinicDB-10-Styled-Diff r=1,shortfall
+Polyp-4-1,polyp-CVC-ClinicDB-10-Styled-Diff r=1,polyp-CVC-ClinicDB-10-Styled-Diff r=1,shortfall
+Polyp-3-6,polyp-CVC-ClinicDB-10-Styled-Diff r=2,polyp-CVC-ClinicDB-10-Styled-Diff r=2,shortfall
+Polyp-4-6,polyp-CVC-ClinicDB-10-Styled-Diff r=2,polyp-CVC-ClinicDB-10-Styled-Diff r=2,shortfall
+Polyp-3-11,polyp-CVC-ClinicDB-10-Styled-Diff r=3,polyp-CVC-ClinicDB-10-Styled-Diff r=3,shortfall
+Polyp-4-11,polyp-CVC-ClinicDB-10-Styled-Diff r=3,polyp-CVC-ClinicDB-10-Styled-Diff r=3,shortfall
+Polyp-3-2,polyp-CVC-ClinicDB-20-Styled-Diff r=1,polyp-CVC-ClinicDB-20-Styled-Diff r=1,shortfall
+Polyp-4-2,polyp-CVC-ClinicDB-20-Styled-Diff r=1,polyp-CVC-ClinicDB-20-Styled-Diff r=1,shortfall
+Polyp-3-7,polyp-CVC-ClinicDB-20-Styled-Diff r=2,polyp-CVC-ClinicDB-20-Styled-Diff r=2,shortfall
+Polyp-4-7,polyp-CVC-ClinicDB-20-Styled-Diff r=2,polyp-CVC-ClinicDB-20-Styled-Diff r=2,shortfall
+Polyp-3-12,polyp-CVC-ClinicDB-20-Styled-Diff r=3,polyp-CVC-ClinicDB-20-Styled-Diff r=3,shortfall
+Polyp-4-12,polyp-CVC-ClinicDB-20-Styled-Diff r=3,polyp-CVC-ClinicDB-20-Styled-Diff r=3,shortfall
+Polyp-3-3,polyp-CVC-ClinicDB-30-Styled-Diff r=1,polyp-CVC-ClinicDB-30-Styled-Diff r=1,shortfall
+Polyp-4-3,polyp-CVC-ClinicDB-30-Styled-Diff r=1,polyp-CVC-ClinicDB-30-Styled-Diff r=1,shortfall
+Polyp-3-8,polyp-CVC-ClinicDB-30-Styled-Diff r=2,polyp-CVC-ClinicDB-30-Styled-Diff r=2,shortfall
+Polyp-4-8,polyp-CVC-ClinicDB-30-Styled-Diff r=2,polyp-CVC-ClinicDB-30-Styled-Diff r=2,shortfall
+Polyp-3-13,polyp-CVC-ClinicDB-30-Styled-Diff r=3,polyp-CVC-ClinicDB-30-Styled-Diff r=3,shortfall
+Polyp-4-13,polyp-CVC-ClinicDB-30-Styled-Diff r=3,polyp-CVC-ClinicDB-30-Styled-Diff r=3,shortfall
+Polyp-3-4,polyp-CVC-ClinicDB-40-Styled-Diff r=1,polyp-CVC-ClinicDB-40-Styled-Diff r=1,shortfall
+Polyp-4-4,polyp-CVC-ClinicDB-40-Styled-Diff r=1,polyp-CVC-ClinicDB-40-Styled-Diff r=1,shortfall
+Polyp-3-9,polyp-CVC-ClinicDB-40-Styled-Diff r=2,polyp-CVC-ClinicDB-40-Styled-Diff r=2,shortfall
+Polyp-4-9,polyp-CVC-ClinicDB-40-Styled-Diff r=2,polyp-CVC-ClinicDB-40-Styled-Diff r=2,shortfall
+Polyp-3-14,polyp-CVC-ClinicDB-40-Styled-Diff r=3,polyp-CVC-ClinicDB-40-Styled-Diff r=3,shortfall
+Polyp-4-14,polyp-CVC-ClinicDB-40-Styled-Diff r=3,polyp-CVC-ClinicDB-40-Styled-Diff r=3,shortfall
+Polyp-3-5,polyp-CVC-ClinicDB-GAN r=1,polyp-CVC-ClinicDB-GAN r=1,shortfall
+Polyp-4-5,polyp-CVC-ClinicDB-GAN r=1,polyp-CVC-ClinicDB-GAN r=1,shortfall
+Polyp-3-10,polyp-CVC-ClinicDB-GAN r=2,polyp-CVC-ClinicDB-GAN r=2,shortfall
+Polyp-4-10,polyp-CVC-ClinicDB-GAN r=2,polyp-CVC-ClinicDB-GAN r=2,shortfall
+Polyp-3-15,polyp-CVC-ClinicDB-GAN r=3,polyp-CVC-ClinicDB-GAN r=3,shortfall
+Polyp-4-15,polyp-CVC-ClinicDB-GAN r=3,polyp-CVC-ClinicDB-GAN r=3,shortfall
+Polyp-1-1,polyp-HyperKvasir-10-Styled-Diff r=1,polyp-HyperKvasir-10-Styled-Diff r=1,shortfall
+Polyp-2-1,polyp-HyperKvasir-10-Styled-Diff r=1,polyp-HyperKvasir-10-Styled-Diff r=1,shortfall
+Polyp-1-6,polyp-HyperKvasir-10-Styled-Diff r=2,polyp-HyperKvasir-10-Styled-Diff r=2,shortfall
+Polyp-2-6,polyp-HyperKvasir-10-Styled-Diff r=2,polyp-HyperKvasir-10-Styled-Diff r=2,shortfall
+Polyp-1-11,polyp-HyperKvasir-10-Styled-Diff r=3,polyp-HyperKvasir-10-Styled-Diff r=3,shortfall
+Polyp-2-11,polyp-HyperKvasir-10-Styled-Diff r=3,polyp-HyperKvasir-10-Styled-Diff r=3,shortfall
+Polyp-1-2,polyp-HyperKvasir-20-Styled-Diff r=1,polyp-HyperKvasir-20-Styled-Diff r=1,shortfall
+Polyp-2-2,polyp-HyperKvasir-20-Styled-Diff r=1,polyp-HyperKvasir-20-Styled-Diff r=1,shortfall
+Polyp-1-7,polyp-HyperKvasir-20-Styled-Diff r=2,polyp-HyperKvasir-20-Styled-Diff r=2,shortfall
+Polyp-2-7,polyp-HyperKvasir-20-Styled-Diff r=2,polyp-HyperKvasir-20-Styled-Diff r=2,shortfall
+Polyp-1-12,polyp-HyperKvasir-20-Styled-Diff r=3,polyp-HyperKvasir-20-Styled-Diff r=3,shortfall
+Polyp-2-12,polyp-HyperKvasir-20-Styled-Diff r=3,polyp-HyperKvasir-20-Styled-Diff r=3,shortfall
+Polyp-1-3,polyp-HyperKvasir-30-Styled-Diff r=1,polyp-HyperKvasir-30-Styled-Diff r=1,shortfall
+Polyp-2-3,polyp-HyperKvasir-30-Styled-Diff r=1,polyp-HyperKvasir-30-Styled-Diff r=1,shortfall
+Polyp-1-8,polyp-HyperKvasir-30-Styled-Diff r=2,polyp-HyperKvasir-30-Styled-Diff r=2,shortfall
+Polyp-2-8,polyp-HyperKvasir-30-Styled-Diff r=2,polyp-HyperKvasir-30-Styled-Diff r=2,shortfall
+Polyp-1-13,polyp-HyperKvasir-30-Styled-Diff r=3,polyp-HyperKvasir-30-Styled-Diff r=3,shortfall
+Polyp-2-13,polyp-HyperKvasir-30-Styled-Diff r=3,polyp-HyperKvasir-30-Styled-Diff r=3,shortfall
+Polyp-1-4,polyp-HyperKvasir-40-Styled-Diff r=1,polyp-HyperKvasir-40-Styled-Diff r=1,shortfall
+Polyp-2-4,polyp-HyperKvasir-40-Styled-Diff r=1,polyp-HyperKvasir-40-Styled-Diff r=1,shortfall
+Polyp-1-9,polyp-HyperKvasir-40-Styled-Diff r=2,polyp-HyperKvasir-40-Styled-Diff r=2,shortfall
+Polyp-2-9,polyp-HyperKvasir-40-Styled-Diff r=2,polyp-HyperKvasir-40-Styled-Diff r=2,shortfall
+Polyp-1-14,polyp-HyperKvasir-40-Styled-Diff r=3,polyp-HyperKvasir-40-Styled-Diff r=3,shortfall
+Polyp-2-14,polyp-HyperKvasir-40-Styled-Diff r=3,polyp-HyperKvasir-40-Styled-Diff r=3,shortfall
+Polyp-1-5,polyp-HyperKvasir-GAN r=1,polyp-HyperKvasir-GAN r=1,shortfall
+Polyp-2-5,polyp-HyperKvasir-GAN r=1,polyp-HyperKvasir-GAN r=1,shortfall
+Polyp-1-10,polyp-HyperKvasir-GAN r=2,polyp-HyperKvasir-GAN r=2,shortfall
+Polyp-2-10,polyp-HyperKvasir-GAN r=2,polyp-HyperKvasir-GAN r=2,shortfall
+Polyp-1-15,polyp-HyperKvasir-GAN r=3,polyp-HyperKvasir-GAN r=3,shortfall
+Polyp-2-15,polyp-HyperKvasir-GAN r=3,polyp-HyperKvasir-GAN r=3,shortfall
+Polyp-5-1,polyp-PolypGen-10-Styled-Diff r=1,polyp-PolypGen-10-Styled-Diff r=1,shortfall
+Polyp-6-1,polyp-PolypGen-10-Styled-Diff r=1,polyp-PolypGen-10-Styled-Diff r=1,shortfall
+Polyp-5-6,polyp-PolypGen-10-Styled-Diff r=2,polyp-PolypGen-10-Styled-Diff r=2,shortfall
+Polyp-6-6,polyp-PolypGen-10-Styled-Diff r=2,polyp-PolypGen-10-Styled-Diff r=2,shortfall
+Polyp-5-11,polyp-PolypGen-10-Styled-Diff r=3,polyp-PolypGen-10-Styled-Diff r=3,shortfall
+Polyp-6-11,polyp-PolypGen-10-Styled-Diff r=3,polyp-PolypGen-10-Styled-Diff r=3,shortfall
+Polyp-5-2,polyp-PolypGen-20-Styled-Diff r=1,polyp-PolypGen-20-Styled-Diff r=1,shortfall
+Polyp-6-2,polyp-PolypGen-20-Styled-Diff r=1,polyp-PolypGen-20-Styled-Diff r=1,shortfall
+Polyp-5-7,polyp-PolypGen-20-Styled-Diff r=2,polyp-PolypGen-20-Styled-Diff r=2,shortfall
+Polyp-6-7,polyp-PolypGen-20-Styled-Diff r=2,polyp-PolypGen-20-Styled-Diff r=2,shortfall
+Polyp-5-12,polyp-PolypGen-20-Styled-Diff r=3,polyp-PolypGen-20-Styled-Diff r=3,same
+Polyp-6-12,polyp-PolypGen-20-Styled-Diff r=3,polyp-PolypGen-20-Styled-Diff r=3,same
+Polyp-5-3,polyp-PolypGen-30-Styled-Diff r=1,polyp-PolypGen-30-Styled-Diff r=1,shortfall
+Polyp-6-3,polyp-PolypGen-30-Styled-Diff r=1,polyp-PolypGen-30-Styled-Diff r=1,shortfall
+Polyp-5-8,polyp-PolypGen-30-Styled-Diff r=2,polyp-PolypGen-30-Styled-Diff r=2,shortfall
+Polyp-6-8,polyp-PolypGen-30-Styled-Diff r=2,polyp-PolypGen-30-Styled-Diff r=2,shortfall
+Polyp-5-13,polyp-PolypGen-30-Styled-Diff r=3,polyp-PolypGen-30-Styled-Diff r=3,shortfall
+Polyp-6-13,polyp-PolypGen-30-Styled-Diff r=3,polyp-PolypGen-30-Styled-Diff r=3,shortfall
+Polyp-5-4,polyp-PolypGen-40-Styled-Diff r=1,polyp-PolypGen-40-Styled-Diff r=1,shortfall
+Polyp-6-4,polyp-PolypGen-40-Styled-Diff r=1,polyp-PolypGen-40-Styled-Diff r=1,shortfall
+Polyp-5-9,polyp-PolypGen-40-Styled-Diff r=2,polyp-PolypGen-40-Styled-Diff r=2,shortfall
+Polyp-6-9,polyp-PolypGen-40-Styled-Diff r=2,polyp-PolypGen-40-Styled-Diff r=2,shortfall
+Polyp-5-14,polyp-PolypGen-40-Styled-Diff r=3,polyp-PolypGen-40-Styled-Diff r=3,shortfall
+Polyp-6-14,polyp-PolypGen-40-Styled-Diff r=3,polyp-PolypGen-40-Styled-Diff r=3,shortfall
+Polyp-5-5,polyp-PolypGen-GAN r=1,polyp-PolypGen-GAN r=1,shortfall
+Polyp-6-5,polyp-PolypGen-GAN r=1,polyp-PolypGen-GAN r=1,shortfall
+Polyp-5-10,polyp-PolypGen-GAN r=2,polyp-PolypGen-GAN r=2,shortfall
+Polyp-6-10,polyp-PolypGen-GAN r=2,polyp-PolypGen-GAN r=2,shortfall
+Polyp-5-15,polyp-PolypGen-GAN r=3,polyp-PolypGen-GAN r=3,shortfall
+Polyp-6-15,polyp-PolypGen-GAN r=3,polyp-PolypGen-GAN r=3,shortfall
+pos-seg-ControlNet-DSC,pos-seg-ControlNet,pos-seg-ControlNet,shortfall
+pos-seg-ControlNet-Precision,pos-seg-ControlNet,pos-seg-ControlNet,shortfall
+pos-seg-ControlNet-Recall,pos-seg-ControlNet,pos-seg-ControlNet,shortfall
+pos-seg-ControlNet-mIoU,pos-seg-ControlNet,pos-seg-ControlNet,shortfall
+pos-seg-Pos4CHD-DSC,pos-seg-Pos4CHD,pos-seg-Pos4CHD,shortfall
+pos-seg-Pos4CHD-Precision,pos-seg-Pos4CHD,pos-seg-Pos4CHD,shortfall
+pos-seg-Pos4CHD-Recall,pos-seg-Pos4CHD,pos-seg-Pos4CHD,shortfall
+pos-seg-Pos4CHD-mIoU,pos-seg-Pos4CHD,pos-seg-Pos4CHD,shortfall
+Trash-10-1,trash-SeaClear domain B3-Copy-paste,trash-SeaClear domain B3-Copy-paste,shortfall
+Trash-9-1,trash-SeaClear domain B3-Copy-paste,trash-SeaClear domain B3-Copy-paste,shortfall
+Trash-10-3,trash-SeaClear domain B3-DALL-E,trash-SeaClear domain B3-DALL-E,shortfall
+Trash-9-3,trash-SeaClear domain B3-DALL-E,trash-SeaClear domain B3-DALL-E,shortfall
+Trash-10-2,trash-SeaClear domain B3-SD inpaint,trash-SeaClear domain B3-SD inpaint,shortfall
+Trash-9-2,trash-SeaClear domain B3-SD inpaint,trash-SeaClear domain B3-SD inpaint,shortfall
+Trash-1-1,trash-SeaClear domain J2-Copy-paste,trash-SeaClear domain J2-Copy-paste,shortfall
+Trash-2-1,trash-SeaClear domain J2-Copy-paste,trash-SeaClear domain J2-Copy-paste,shortfall
+Trash-1-3,trash-SeaClear domain J2-DALL-E,trash-SeaClear domain J2-DALL-E,smaller
+Trash-2-3,trash-SeaClear domain J2-DALL-E,trash-SeaClear domain J2-DALL-E,smaller
+Trash-1-2,trash-SeaClear domain J2-SD inpaint,trash-SeaClear domain J2-SD inpaint,shortfall
+Trash-2-2,trash-SeaClear domain J2-SD inpaint,trash-SeaClear domain J2-SD inpaint,shortfall
+Trash-5-1,trash-SeaClear domain L2-Copy-paste,trash-SeaClear domain L2-Copy-paste,shortfall
+Trash-6-1,trash-SeaClear domain L2-Copy-paste,trash-SeaClear domain L2-Copy-paste,shortfall
+Trash-5-3,trash-SeaClear domain L2-DALL-E,trash-SeaClear domain L2-DALL-E,smaller
+Trash-6-3,trash-SeaClear domain L2-DALL-E,trash-SeaClear domain L2-DALL-E,smaller
+Trash-5-2,trash-SeaClear domain L2-SD inpaint,trash-SeaClear domain L2-SD inpaint,shortfall
+Trash-6-2,trash-SeaClear domain L2-SD inpaint,trash-SeaClear domain L2-SD inpaint,shortfall
+Trash-7-1,trash-SeaClear domain S1-Copy-paste,trash-SeaClear domain S1-Copy-paste,shortfall
+Trash-8-1,trash-SeaClear domain S1-Copy-paste,trash-SeaClear domain S1-Copy-paste,shortfall
+Trash-7-3,trash-SeaClear domain S1-DALL-E,trash-SeaClear domain S1-DALL-E,smaller
+Trash-8-3,trash-SeaClear domain S1-DALL-E,trash-SeaClear domain S1-DALL-E,smaller
+Trash-7-2,trash-SeaClear domain S1-SD inpaint,trash-SeaClear domain S1-SD inpaint,shortfall
+Trash-8-2,trash-SeaClear domain S1-SD inpaint,trash-SeaClear domain S1-SD inpaint,shortfall
+Trash-3-1,trash-SeaClear domain S2-Copy-paste,trash-SeaClear domain S2-Copy-paste,shortfall
+Trash-4-1,trash-SeaClear domain S2-Copy-paste,trash-SeaClear domain S2-Copy-paste,shortfall
+Trash-3-3,trash-SeaClear domain S2-DALL-E,trash-SeaClear domain S2-DALL-E,smaller
+Trash-4-3,trash-SeaClear domain S2-DALL-E,trash-SeaClear domain S2-DALL-E,smaller
+Trash-3-2,trash-SeaClear domain S2-SD inpaint,trash-SeaClear domain S2-SD inpaint,shortfall
+Trash-4-2,trash-SeaClear domain S2-SD inpaint,trash-SeaClear domain S2-SD inpaint,shortfall

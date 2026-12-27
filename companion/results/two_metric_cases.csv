@@ -1,0 +1,6 @@
+policy,keys,target_cells,real_min,assisted_min,result,scope,source
+fang-coco-yolox-filter-off,fang-coco-yolox-filter-off-map|fang-coco-yolox-filter-off-ap50,arm-9f79ee5b90a50fec|arm-9f79ee5b90a50fec-ap50,30,,shortfall,retrospective mAP and AP50,Fang Table 3 p. 1261
+fang-coco-yolox-filter-50,fang-coco-yolox-filter-50-map|fang-coco-yolox-filter-50-ap50,arm-9f79ee5b90a50fec|arm-9f79ee5b90a50fec-ap50,30,30,same,retrospective mAP and AP50,Fang Table 3 p. 1261
+fang-coco-yolox-filter-20,fang-coco-yolox-filter-20-map|fang-coco-yolox-filter-20-ap50,arm-9f79ee5b90a50fec|arm-9f79ee5b90a50fec-ap50,30,30,same,retrospective mAP and AP50,Fang Table 3 p. 1261
+fang-coco-yolox-filter-10,fang-coco-yolox-filter-10-map|fang-coco-yolox-filter-10-ap50,arm-9f79ee5b90a50fec|arm-9f79ee5b90a50fec-ap50,30,30,same,retrospective mAP and AP50,Fang Table 3 p. 1261
+MPAD-COCO,MPAD-COCO-synthesis-nAP50|MPAD-COCO-synthesis-nAP75,MPAD-COCO-nAP50-5-R|MPAD-COCO-nAP75-5-R,5,1,smaller,retrospective AP50 and AP75,Nguyen Vu Table 2

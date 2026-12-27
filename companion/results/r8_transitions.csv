@@ -1,0 +1,8 @@
+mode,n,families,smaller,same,larger,shortfall,lost,gained,lost_sky,lost_anysynth
+edges,112,13,16,96,0,0,27,0,25,2
+middle,112,13,29,83,0,0,14,0,12,2
+penultimate,112,13,41,71,0,0,2,0,2,0
+full,112,13,43,69,0,0,0,0,0,0
+reference,112,13,43,69,0,0,0,0,0,0
+half,112,13,47,65,0,0,3,7,2,1
+one,112,13,58,54,0,0,2,17,1,1

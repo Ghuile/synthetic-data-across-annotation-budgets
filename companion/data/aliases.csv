@@ -1,0 +1,119 @@
+extracted_id,canonical_id,reason
+arm-efef441339a01503,arm-91acc387e20bf27e,DiffuMask repeated result in point and ladder extraction
+arm-b36523e1be81948d,arm-7ae719e4034f3e3c,DiffuMask repeated result in point and ladder extraction
+arm-e2bdf1360e06a04d,arm-abcd953b00f1148d,DiffuMask repeated result in point and ladder extraction
+arm-71f16d32b20e9a2c,arm-7ae719e4034f3e3c,DiffuMask repeated result in point and ladder extraction
+arm-9320bd3ecc6fb09b,arm-8a22bed44ab331f6,DiffuMask repeated result in point and ladder extraction
+arm-1de1d47a3901c635,arm-2eae13b8132a2a29,DiffuMask repeated result in point and ladder extraction
+arm-ecbfe4f6d9a28113,arm-e63ac6386038398a,DiffuMask repeated result in point and ladder extraction
+arm-b39c903013ee9f7a,arm-2eae13b8132a2a29,DiffuMask repeated result in point and ladder extraction
+RPT-S-e3b2222d6b0b95f8e4a3-C004-A02,RPT-S-e3b2222d6b0b95f8e4a3-C001-A05,Table 2 repeated for full supervision comparison
+RPT-S-e3b2222d6b0b95f8e4a3-C004-A03,RPT-S-e3b2222d6b0b95f8e4a3-C002-A05,Table 2 repeated for full supervision comparison
+RPT-S-e3b2222d6b0b95f8e4a3-C004-A04,RPT-S-e3b2222d6b0b95f8e4a3-C003-A05,Table 2 repeated for full supervision comparison
+arm-e96f8bb3ecda00fb,arm-30892f8f41ec687b,"SynSur same Table 3, 4 or 5 reference used across dose policies"
+arm-6b65b31495853517,arm-30892f8f41ec687b,"SynSur same Table 3, 4 or 5 reference used across dose policies"
+arm-22becad60dcd8518,arm-c166bbb6123da564,"SynSur same Table 3, 4 or 5 reference used across dose policies"
+arm-0257b9b2335f7c4d,arm-c166bbb6123da564,"SynSur same Table 3, 4 or 5 reference used across dose policies"
+arm-b90e7f71fa7b98a3,arm-5f65bd2fa0ffa9b0,"SynSur same Table 3, 4 or 5 reference used across dose policies"
+arm-8e6baa66ee2ee800,arm-5f65bd2fa0ffa9b0,"SynSur same Table 3, 4 or 5 reference used across dose policies"
+RPT-S-28f7597b905dbb49ff13-C015-A01,RPT-S-28f7597b905dbb49ff13-C014-A01,Repeated all-shot ImageNet control in Table II
+RPT-S-28f7597b905dbb49ff13-C021-A01,RPT-S-28f7597b905dbb49ff13-C020-A01,Repeated all-shot ImageNet control in Table II
+RPT-S-28f7597b905dbb49ff13-C027-A01,RPT-S-28f7597b905dbb49ff13-C026-A01,Repeated all-shot ImageNet control in Table II
+RPT-S-434a4e6c83a01f772613-C009-A02,RPT-S-434a4e6c83a01f772613-C001-A01,Repeated real-only point in industrial control series
+RPT-S-434a4e6c83a01f772613-C009-A03,RPT-S-434a4e6c83a01f772613-C002-A01,Repeated real-only point in industrial control series
+RPT-S-434a4e6c83a01f772613-C009-A04,RPT-S-434a4e6c83a01f772613-C003-A01,Repeated real-only point in industrial control series
+RPT-S-434a4e6c83a01f772613-C009-A05,RPT-S-434a4e6c83a01f772613-C004-A01,Repeated real-only point in industrial control series
+RPT-S-434a4e6c83a01f772613-C009-A06,RPT-S-434a4e6c83a01f772613-C005-A01,Repeated real-only point in industrial control series
+RPT-S-434a4e6c83a01f772613-C009-A07,RPT-S-434a4e6c83a01f772613-C006-A01,Repeated real-only point in industrial control series
+RPT-S-434a4e6c83a01f772613-C009-A08,RPT-S-434a4e6c83a01f772613-C007-A01,Repeated real-only point in industrial control series
+RPT-S-434a4e6c83a01f772613-C009-A09,RPT-S-434a4e6c83a01f772613-C008-A01,Repeated real-only point in industrial control series
+RPT-S-434a4e6c83a01f772613-C018-A02,RPT-S-434a4e6c83a01f772613-C010-A01,Repeated real-only point in industrial control series
+RPT-S-434a4e6c83a01f772613-C018-A03,RPT-S-434a4e6c83a01f772613-C011-A01,Repeated real-only point in industrial control series
+RPT-S-434a4e6c83a01f772613-C018-A04,RPT-S-434a4e6c83a01f772613-C012-A01,Repeated real-only point in industrial control series
+RPT-S-434a4e6c83a01f772613-C018-A05,RPT-S-434a4e6c83a01f772613-C013-A01,Repeated real-only point in industrial control series
+RPT-S-434a4e6c83a01f772613-C018-A06,RPT-S-434a4e6c83a01f772613-C014-A01,Repeated real-only point in industrial control series
+RPT-S-434a4e6c83a01f772613-C018-A07,RPT-S-434a4e6c83a01f772613-C015-A01,Repeated real-only point in industrial control series
+RPT-S-434a4e6c83a01f772613-C018-A08,RPT-S-434a4e6c83a01f772613-C016-A01,Repeated real-only point in industrial control series
+RPT-S-434a4e6c83a01f772613-C018-A09,RPT-S-434a4e6c83a01f772613-C017-A01,Repeated real-only point in industrial control series
+arm-d9d1f6d63b12e813,arm-38e9e09df97b6025,"CamVid Table 2, repeated 367-image and fractional renderings of same row"
+arm-ef948498fa559a0e,arm-0b71207e879adc06,"CamVid Table 2, repeated 367-image and fractional renderings of same row"
+arm-65c33fde24f94347,arm-38e9e09df97b6025,"CamVid Table 2, repeated 367-image and fractional renderings of same row"
+arm-fa4c62b2efeec154,arm-98d5e98bbbf134df,"CamVid Table 2, repeated 367-image and fractional renderings of same row"
+RPT-S-0a349a6521acfab11b41-C009-A01,RPT-S-0a349a6521acfab11b41-C002-A01,Tables 1–4 report the full SBCA-enabled UniTriGen with a 1:1 synthetic dose. 342 real triplets are 5% of SemanticRT.
+RPT-S-0a349a6521acfab11b41-C009-A02,RPT-S-0a349a6521acfab11b41-C002-A03,Tables 1–4 report the full SBCA-enabled UniTriGen with a 1:1 synthetic dose. 342 real triplets are 5% of SemanticRT.
+RPT-S-0a349a6521acfab11b41-C010-A01,RPT-S-0a349a6521acfab11b41-C002-A01,Tables 1–4 report the full SBCA-enabled UniTriGen with a 1:1 synthetic dose. 342 real triplets are 5% of SemanticRT.
+RPT-S-0a349a6521acfab11b41-C010-A02,RPT-S-0a349a6521acfab11b41-C002-A03,Tables 1–4 report the full SBCA-enabled UniTriGen with a 1:1 synthetic dose. 342 real triplets are 5% of SemanticRT.
+RPT-S-0a349a6521acfab11b41-C011-A01,RPT-S-0a349a6521acfab11b41-C006-A01,Tables 1–4 report the full SBCA-enabled UniTriGen with a 1:1 synthetic dose. 299 real triplets are 50% of PST900.
+RPT-S-0a349a6521acfab11b41-C011-A02,RPT-S-0a349a6521acfab11b41-C006-A03,Tables 1–4 report the full SBCA-enabled UniTriGen with a 1:1 synthetic dose. 299 real triplets are 50% of PST900.
+RPT-S-0a349a6521acfab11b41-C012-A01,RPT-S-0a349a6521acfab11b41-C006-A01,Tables 1–4 report the full SBCA-enabled UniTriGen with a 1:1 synthetic dose. 299 real triplets are 50% of PST900.
+RPT-S-0a349a6521acfab11b41-C012-A02,RPT-S-0a349a6521acfab11b41-C006-A03,Tables 1–4 report the full SBCA-enabled UniTriGen with a 1:1 synthetic dose. 299 real triplets are 50% of PST900.
+arm-9cf49748ad848b1f,arm-6fd953224aa98061,Table 6(a) control from Table 5
+RPT-S-c19ebdaca826198bffee-C001-A02,RPT-S-ed3566ce57a7cfdf7ff7-C003-A02,FLORA Table 2 comparator coincides with ODGEN. No separate run provenance for these 30 cells.
+RPT-S-c19ebdaca826198bffee-C001-A03,RPT-S-ed3566ce57a7cfdf7ff7-C003-A03,FLORA Table 2 comparator coincides with ODGEN. No separate run provenance for these 30 cells.
+RPT-S-c19ebdaca826198bffee-C001-A04,RPT-S-ed3566ce57a7cfdf7ff7-C003-A04,FLORA Table 2 comparator coincides with ODGEN. No separate run provenance for these 30 cells.
+RPT-S-c19ebdaca826198bffee-C001-A05,RPT-S-ed3566ce57a7cfdf7ff7-C003-A05,FLORA Table 2 comparator coincides with ODGEN. No separate run provenance for these 30 cells.
+RPT-S-c19ebdaca826198bffee-C001-A06,RPT-S-ed3566ce57a7cfdf7ff7-C003-A06,FLORA Table 2 comparator coincides with ODGEN. No separate run provenance for these 30 cells.
+RPT-S-c19ebdaca826198bffee-C002-A02,RPT-S-ed3566ce57a7cfdf7ff7-C011-A02,FLORA Table 2 comparator coincides with ODGEN. No separate run provenance for these 30 cells.
+RPT-S-c19ebdaca826198bffee-C002-A03,RPT-S-ed3566ce57a7cfdf7ff7-C011-A03,FLORA Table 2 comparator coincides with ODGEN. No separate run provenance for these 30 cells.
+RPT-S-c19ebdaca826198bffee-C002-A04,RPT-S-ed3566ce57a7cfdf7ff7-C011-A04,FLORA Table 2 comparator coincides with ODGEN. No separate run provenance for these 30 cells.
+RPT-S-c19ebdaca826198bffee-C002-A05,RPT-S-ed3566ce57a7cfdf7ff7-C011-A05,FLORA Table 2 comparator coincides with ODGEN. No separate run provenance for these 30 cells.
+RPT-S-c19ebdaca826198bffee-C002-A06,RPT-S-ed3566ce57a7cfdf7ff7-C011-A06,FLORA Table 2 comparator coincides with ODGEN. No separate run provenance for these 30 cells.
+RPT-S-c19ebdaca826198bffee-C003-A02,RPT-S-ed3566ce57a7cfdf7ff7-C014-A02,FLORA Table 2 comparator coincides with ODGEN. No separate run provenance for these 30 cells.
+RPT-S-c19ebdaca826198bffee-C003-A03,RPT-S-ed3566ce57a7cfdf7ff7-C014-A03,FLORA Table 2 comparator coincides with ODGEN. No separate run provenance for these 30 cells.
+RPT-S-c19ebdaca826198bffee-C003-A04,RPT-S-ed3566ce57a7cfdf7ff7-C014-A04,FLORA Table 2 comparator coincides with ODGEN. No separate run provenance for these 30 cells.
+RPT-S-c19ebdaca826198bffee-C003-A05,RPT-S-ed3566ce57a7cfdf7ff7-C014-A05,FLORA Table 2 comparator coincides with ODGEN. No separate run provenance for these 30 cells.
+RPT-S-c19ebdaca826198bffee-C003-A06,RPT-S-ed3566ce57a7cfdf7ff7-C014-A06,FLORA Table 2 comparator coincides with ODGEN. No separate run provenance for these 30 cells.
+RPT-S-c19ebdaca826198bffee-C004-A02,RPT-S-ed3566ce57a7cfdf7ff7-C017-A02,FLORA Table 2 comparator coincides with ODGEN. No separate run provenance for these 30 cells.
+RPT-S-c19ebdaca826198bffee-C004-A03,RPT-S-ed3566ce57a7cfdf7ff7-C017-A03,FLORA Table 2 comparator coincides with ODGEN. No separate run provenance for these 30 cells.
+RPT-S-c19ebdaca826198bffee-C004-A04,RPT-S-ed3566ce57a7cfdf7ff7-C017-A04,FLORA Table 2 comparator coincides with ODGEN. No separate run provenance for these 30 cells.
+RPT-S-c19ebdaca826198bffee-C004-A05,RPT-S-ed3566ce57a7cfdf7ff7-C017-A05,FLORA Table 2 comparator coincides with ODGEN. No separate run provenance for these 30 cells.
+RPT-S-c19ebdaca826198bffee-C004-A06,RPT-S-ed3566ce57a7cfdf7ff7-C017-A06,FLORA Table 2 comparator coincides with ODGEN. No separate run provenance for these 30 cells.
+RPT-S-c19ebdaca826198bffee-C005-A02,RPT-S-ed3566ce57a7cfdf7ff7-C007-A02,FLORA Table 2 comparator coincides with ODGEN. No separate run provenance for these 30 cells.
+RPT-S-c19ebdaca826198bffee-C005-A03,RPT-S-ed3566ce57a7cfdf7ff7-C007-A03,FLORA Table 2 comparator coincides with ODGEN. No separate run provenance for these 30 cells.
+RPT-S-c19ebdaca826198bffee-C005-A04,RPT-S-ed3566ce57a7cfdf7ff7-C007-A04,FLORA Table 2 comparator coincides with ODGEN. No separate run provenance for these 30 cells.
+RPT-S-c19ebdaca826198bffee-C005-A05,RPT-S-ed3566ce57a7cfdf7ff7-C007-A05,FLORA Table 2 comparator coincides with ODGEN. No separate run provenance for these 30 cells.
+RPT-S-c19ebdaca826198bffee-C005-A06,RPT-S-ed3566ce57a7cfdf7ff7-C007-A06,FLORA Table 2 comparator coincides with ODGEN. No separate run provenance for these 30 cells.
+RPT-S-c19ebdaca826198bffee-C006-A02,RPT-S-ed3566ce57a7cfdf7ff7-C020-A02,FLORA Table 2 comparator coincides with ODGEN. No separate run provenance for these 30 cells.
+RPT-S-c19ebdaca826198bffee-C006-A03,RPT-S-ed3566ce57a7cfdf7ff7-C020-A03,FLORA Table 2 comparator coincides with ODGEN. No separate run provenance for these 30 cells.
+RPT-S-c19ebdaca826198bffee-C006-A04,RPT-S-ed3566ce57a7cfdf7ff7-C020-A04,FLORA Table 2 comparator coincides with ODGEN. No separate run provenance for these 30 cells.
+RPT-S-c19ebdaca826198bffee-C006-A05,RPT-S-ed3566ce57a7cfdf7ff7-C020-A05,FLORA Table 2 comparator coincides with ODGEN. No separate run provenance for these 30 cells.
+RPT-S-c19ebdaca826198bffee-C006-A06,RPT-S-ed3566ce57a7cfdf7ff7-C020-A06,FLORA Table 2 comparator coincides with ODGEN. No separate run provenance for these 30 cells.
+arm-bb63f6af356d86a9,arm-960e6600ed25bb25,"Common real source arm within the matched design. §4.2.2 and Table 3 (p. 7), Appendix A Table 8 (p.14); fixed full generator exposure for each detector budget."
+arm-eb7662348785bad9,arm-99077766d2e9ca88,"Common real source arm within the matched design. §4.2.2 and Table 3 (p. 7), Appendix A Table 8 (p.14); fixed full generator exposure for each detector budget."
+arm-27c0214fc54e0168,arm-a1cf16451f73a66d,"Common real source arm within the matched design. §4.2.2 and Table 3 (p. 7), Appendix A Table 8 (p.14); fixed full generator exposure for each detector budget."
+arm-bc54a6613726b8bd,arm-17d0fa66db90b7e5,"Common real source arm within the matched design. §4.2.2 and Table 3 (p. 7), Appendix A Table 8 (p.14); fixed full generator exposure for each detector budget."
+arm-a26580d75546c129,arm-069382476249459a,"Common real source arm within the matched design. §4.2.2 and Table 3 (p. 7), Appendix A Table 8 (p.14); fixed full generator exposure for each detector budget."
+arm-cb055df4bfefccf7,arm-1463f664defae3ed,"Common real source arm within the matched design. Table 5, PDF p. 8; §4.1 for dataset, generator and budget settings"
+arm-de7a401d066f930d,arm-2bb0e57780bb8733,"Common real source arm within the matched design. Table 5, PDF p. 8; §4.1 for dataset, generator and budget settings"
+arm-364b0590adec7a48,arm-5e123ade1cb11295,"Common real source arm within the matched design. Table 5, PDF p. 8; §4.1 for dataset, generator and budget settings"
+arm-032ab942c29daf79,arm-55ed0d9ae41151f9,"Common real source arm within the matched design. Table 5, PDF p. 8; §4.1 for dataset, generator and budget settings"
+arm-4f9b677fcaad8780,arm-2bb0e57780bb8733,"Common real source arm within the matched design. Table 7, PDF p. 10; §4.1 for dataset, generator and budget settings"
+arm-cc5dea4008345539,arm-729e50606ac53dd5,"Common real source arm within the matched design. Corrected Table 4; original methods §§2.3, 2.6–2.7"
+arm-ed70cd4f97bb0e9c,arm-4241d7e22d3b66d7,"Common real source arm within the matched design. Corrected Table 4; original methods §§2.3, 2.6–2.7"
+arm-8e1189a2a891ff4c,arm-ccae4ed338a1a5be,"Common real source arm within the matched design. Corrected Table 4; original methods §§2.3, 2.6–2.7"
+arm-e241fdf3cdc3967b,arm-4e214d6bf25fb49a,"Common real source arm within the matched design. Corrected Table 4; original methods §§2.3, 2.6–2.7"
+arm-a9f7d81a05848302,arm-3bcad27f7fc89c3a,"Common real source arm within the matched design. Corrected Table 4; original methods §§2.3, 2.6–2.7"
+arm-9e2f9f3b6e304568,arm-291adf16d2ab97d1,"Common real source arm within the matched design. Corrected Table 4; original methods §§2.3, 2.6–2.7"
+RPT-23d504536879054d9e9e-C002-A01,RPT-23d504536879054d9e9e-C001-A01,Common real source arm within the matched design. Table 2
+RPT-S-15e3b3b05b4a59b5e072-C001-A01,RPT-S-15e3b3b05b4a59b5e072-C007-A11,"Common real source arm within the matched design. Section 3.2.1, Table 2"
+RPT-S-15e3b3b05b4a59b5e072-C004-A01,RPT-S-15e3b3b05b4a59b5e072-C007-A11,"Common real source arm within the matched design. Section 3.2.1, Table 3"
+RPT-S-15e3b3b05b4a59b5e072-C005-A01,RPT-S-15e3b3b05b4a59b5e072-C002-A01,"Common real source arm within the matched design. Section 3.2.1, Table 3"
+RPT-S-15e3b3b05b4a59b5e072-C006-A01,RPT-S-15e3b3b05b4a59b5e072-C003-A01,"Common real source arm within the matched design. Section 3.2.1, Table 3"
+RPT-S-b8e1633259e7dd2d2db6-C011-A01,RPT-S-b8e1633259e7dd2d2db6-C009-A01,"Common real source arm within the matched design. Section III-D, Table VI"
+arm-a136f42d1372d68c,arm-b574eab2e707280e,"Common assisted source arm within the matched design. §4.2.2 and Table 3 (p. 7), Appendix A Table 8 (p.14); fixed full generator exposure for each detector budget."
+RPT-168c6dabfac7bcc193c8-C013-A06,RPT-168c6dabfac7bcc193c8-C012-A06,Common assisted source arm within the matched design. Table 5
+RPT-168c6dabfac7bcc193c8-C013-A07,RPT-168c6dabfac7bcc193c8-C012-A07,Common assisted source arm within the matched design. Table 5
+RPT-168c6dabfac7bcc193c8-C013-A08,RPT-168c6dabfac7bcc193c8-C012-A08,Common assisted source arm within the matched design. Table 5
+RPT-168c6dabfac7bcc193c8-C013-A09,RPT-168c6dabfac7bcc193c8-C012-A09,Common assisted source arm within the matched design. Table 5
+RPT-168c6dabfac7bcc193c8-C013-A10,RPT-168c6dabfac7bcc193c8-C012-A10,Common assisted source arm within the matched design. Table 5
+arm-13411ea1d4b54761,arm-15d44e1eead4bc07,"Common assisted source arm within the matched design. Table 8, PDF p. 10; §4.1 for dataset, generator and budget settings"
+arm-f114b987352ae7d1,arm-46d598a433f35c91,"Common assisted source arm within the matched design. Table 8, PDF p. 10; §4.1 for dataset, generator and budget settings"
+arm-4c7330eb92862b94,arm-f7ca66479da677fa,"Common assisted source arm within the matched design. Table 8, PDF p. 10; §4.1 for dataset, generator and budget settings"
+RPT-S-b8e1633259e7dd2d2db6-C011-A05,RPT-S-b8e1633259e7dd2d2db6-C009-A03,"Common assisted source arm within the matched design. Section III-D, Table VI"
+RPT-S-a89dd8a5e81b765d45f5-C005-A08,RPT-S-a89dd8a5e81b765d45f5-C001-A01,Same 1:0 or 1:1 allocation as Table 3. Higher displayed precision in Table 3. Table 5 header displacement confirmed by matching columns and Figure 5.
+RPT-S-a89dd8a5e81b765d45f5-C005-A12,RPT-S-a89dd8a5e81b765d45f5-C001-A02,Same 1:0 or 1:1 allocation as Table 3. Higher displayed precision in Table 3. Table 5 header displacement confirmed by matching columns and Figure 5.
+RPT-S-a89dd8a5e81b765d45f5-C006-A08,RPT-S-a89dd8a5e81b765d45f5-C002-A01,Same 1:0 or 1:1 allocation as Table 3. Higher displayed precision in Table 3. Table 5 header displacement confirmed by matching columns and Figure 5.
+RPT-S-a89dd8a5e81b765d45f5-C006-A12,RPT-S-a89dd8a5e81b765d45f5-C002-A02,Same 1:0 or 1:1 allocation as Table 3. Higher displayed precision in Table 3. Table 5 header displacement confirmed by matching columns and Figure 5.
+arm-0257b9b2335f7c4d,arm-22becad60dcd8518,Table 4 AP 100/0 shared control across union doses.
+arm-6b65b31495853517,arm-e96f8bb3ecda00fb,Table 3 AP 100/0 shared control across union doses.
+arm-8e6baa66ee2ee800,arm-b90e7f71fa7b98a3,Table 5 AP 100/0 shared control across union doses.

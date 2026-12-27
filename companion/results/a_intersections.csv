@@ -1,0 +1,8 @@
+population,design,subset,n,reports,families,smaller,same,larger,shortfall
+comparable,A,primary,244,18,18,65,93,1,85
+comparable,A,access_absent,12,2,2,0,8,0,4
+comparable,A,access_unresolved,232,16,16,65,85,1,81
+comparable,A,historical_mpad,5,1,1,5,0,0,0
+comparable,A,without_mpad,239,17,17,60,93,1,85
+comparable,A,archival,159,12,12,52,55,1,51
+comparable,A,archival_without_mpad,154,11,11,47,55,1,51

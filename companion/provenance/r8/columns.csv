@@ -1,0 +1,154 @@
+file,field,type,use
+alias_cells.csv,appearance,text,Do not count the alternative appearance as a new result.
+alias_cells.csv,canonical_id,identifier,Do not count the alternative appearance as a new result.
+alias_cells.csv,rule,text,Do not count the alternative appearance as a new result.
+alias_cells.csv,reason,text,Do not count the alternative appearance as a new result.
+conditional_grid.csv,key,identifier,Nonprimary Lin comparisons. Same columns as grid_observations. Hypothetical only.
+conditional_grid.csv,joint,text,Nonprimary Lin comparisons. Same columns as grid_observations. Hypothetical only.
+conditional_grid.csv,report_id,identifier,Nonprimary Lin comparisons. Same columns as grid_observations. Hypothetical only.
+conditional_grid.csv,task,text,Nonprimary Lin comparisons. Same columns as grid_observations. Hypothetical only.
+conditional_grid.csv,benchmark,text,Nonprimary Lin comparisons. Same columns as grid_observations. Hypothetical only.
+conditional_grid.csv,split,text,Nonprimary Lin comparisons. Same columns as grid_observations. Hypothetical only.
+conditional_grid.csv,classes,text,Nonprimary Lin comparisons. Same columns as grid_observations. Hypothetical only.
+conditional_grid.csv,model,text,Nonprimary Lin comparisons. Same columns as grid_observations. Hypothetical only.
+conditional_grid.csv,cohort,text,Nonprimary Lin comparisons. Same columns as grid_observations. Hypothetical only.
+conditional_grid.csv,variant,text,Nonprimary Lin comparisons. Same columns as grid_observations. Hypothetical only.
+conditional_grid.csv,regime,text,Nonprimary Lin comparisons. Same columns as grid_observations. Hypothetical only.
+conditional_grid.csv,metric,text,Nonprimary Lin comparisons. Same columns as grid_observations. Hypothetical only.
+conditional_grid.csv,scale,decimal in stated units,Nonprimary Lin comparisons. Same columns as grid_observations. Hypothetical only.
+conditional_grid.csv,orientation,text,Nonprimary Lin comparisons. Same columns as grid_observations. Hypothetical only.
+conditional_grid.csv,unit,text,Nonprimary Lin comparisons. Same columns as grid_observations. Hypothetical only.
+conditional_grid.csv,archive,text,Nonprimary Lin comparisons. Same columns as grid_observations. Hypothetical only.
+conditional_grid.csv,exposure_basis,text,Nonprimary Lin comparisons. Same columns as grid_observations. Hypothetical only.
+conditional_grid.csv,exposure,text,Nonprimary Lin comparisons. Same columns as grid_observations. Hypothetical only.
+conditional_grid.csv,reason,text,Nonprimary Lin comparisons. Same columns as grid_observations. Hypothetical only.
+conditional_grid.csv,detail,text,Nonprimary Lin comparisons. Same columns as grid_observations. Hypothetical only.
+conditional_grid.csv,architecture,text,Nonprimary Lin comparisons. Same columns as grid_observations. Hypothetical only.
+conditional_grid.csv,initialization,text,Nonprimary Lin comparisons. Same columns as grid_observations. Hypothetical only.
+conditional_grid.csv,optimization,text,Nonprimary Lin comparisons. Same columns as grid_observations. Hypothetical only.
+conditional_grid.csv,access,text,Nonprimary Lin comparisons. Same columns as grid_observations. Hypothetical only.
+conditional_grid.csv,evaluation,text,Nonprimary Lin comparisons. Same columns as grid_observations. Hypothetical only.
+conditional_grid.csv,budget,decimal in stated units,Nonprimary Lin comparisons. Same columns as grid_observations. Hypothetical only.
+conditional_grid.csv,url,text,Nonprimary Lin comparisons. Same columns as grid_observations. Hypothetical only.
+conditional_grid.csv,locator,text,Nonprimary Lin comparisons. Same columns as grid_observations. Hypothetical only.
+conditional_grid.csv,real,decimal in stated units,Nonprimary Lin comparisons. Same columns as grid_observations. Hypothetical only.
+conditional_grid.csv,real_id,identifier,Nonprimary Lin comparisons. Same columns as grid_observations. Hypothetical only.
+conditional_grid.csv,digits_real,text,Nonprimary Lin comparisons. Same columns as grid_observations. Hypothetical only.
+conditional_grid.csv,assisted,decimal in stated units,Nonprimary Lin comparisons. Same columns as grid_observations. Hypothetical only.
+conditional_grid.csv,assisted_id,identifier,Nonprimary Lin comparisons. Same columns as grid_observations. Hypothetical only.
+conditional_grid.csv,digits_assisted,text,Nonprimary Lin comparisons. Same columns as grid_observations. Hypothetical only.
+conditional_grid.csv,dose,text,Nonprimary Lin comparisons. Same columns as grid_observations. Hypothetical only.
+conditional_grid.csv,family,identifier,Nonprimary Lin comparisons. Same columns as grid_observations. Hypothetical only.
+conditional_grid.csv,domain,text,Nonprimary Lin comparisons. Same columns as grid_observations. Hypothetical only.
+conditional_grid.csv,generator,text,Nonprimary Lin comparisons. Same columns as grid_observations. Hypothetical only.
+conditional_grid.csv,conflict,text,Nonprimary Lin comparisons. Same columns as grid_observations. Hypothetical only.
+control_sources.csv,id,text,Bibliographic locators for control reviews. Separate historical and current byte hashes.
+control_sources.csv,date,text,Bibliographic locators for control reviews. Separate historical and current byte hashes.
+control_sources.csv,url,text,Bibliographic locators for control reviews. Separate historical and current byte hashes.
+control_sources.csv,locator,text,Bibliographic locators for control reviews. Separate historical and current byte hashes.
+control_sources.csv,sha256,text,Bibliographic locators for control reviews. Separate historical and current byte hashes.
+control_sources.csv,status,text,Bibliographic locators for control reviews. Separate historical and current byte hashes.
+control_sources.csv,historical_pdf_digest,text,Bibliographic locators for control reviews. Separate historical and current byte hashes.
+controls.csv,key,identifier,R8 local pair decisions by key. C is the proposed tier and direction is for verification only.
+controls.csv,report_id,identifier,R8 local pair decisions by key. C is the proposed tier and direction is for verification only.
+controls.csv,source,text,R8 local pair decisions by key. C is the proposed tier and direction is for verification only.
+controls.csv,model,text,R8 local pair decisions by key. C is the proposed tier and direction is for verification only.
+controls.csv,split,text,R8 local pair decisions by key. C is the proposed tier and direction is for verification only.
+controls.csv,classes,text,R8 local pair decisions by key. C is the proposed tier and direction is for verification only.
+controls.csv,metric,text,R8 local pair decisions by key. C is the proposed tier and direction is for verification only.
+controls.csv,budget,decimal in stated units,R8 local pair decisions by key. C is the proposed tier and direction is for verification only.
+controls.csv,unit,text,R8 local pair decisions by key. C is the proposed tier and direction is for verification only.
+controls.csv,architecture,text,R8 local pair decisions by key. C is the proposed tier and direction is for verification only.
+controls.csv,initialization,text,R8 local pair decisions by key. C is the proposed tier and direction is for verification only.
+controls.csv,optimization,text,R8 local pair decisions by key. C is the proposed tier and direction is for verification only.
+controls.csv,exposure,text,R8 local pair decisions by key. C is the proposed tier and direction is for verification only.
+controls.csv,access,text,R8 local pair decisions by key. C is the proposed tier and direction is for verification only.
+controls.csv,evaluation,text,R8 local pair decisions by key. C is the proposed tier and direction is for verification only.
+controls.csv,history,text,R8 local pair decisions by key. C is the proposed tier and direction is for verification only.
+controls.csv,resource_evidence,text,R8 local pair decisions by key. C is the proposed tier and direction is for verification only.
+controls.csv,real_id,identifier,R8 local pair decisions by key. C is the proposed tier and direction is for verification only.
+controls.csv,assisted_id,identifier,R8 local pair decisions by key. C is the proposed tier and direction is for verification only.
+controls.csv,real,decimal in stated units,R8 local pair decisions by key. C is the proposed tier and direction is for verification only.
+controls.csv,assisted,decimal in stated units,R8 local pair decisions by key. C is the proposed tier and direction is for verification only.
+controls.csv,rule,text,R8 local pair decisions by key. C is the proposed tier and direction is for verification only.
+controls.csv,C,text,R8 local pair decisions by key. C is the proposed tier and direction is for verification only.
+controls.csv,direction,text,R8 local pair decisions by key. C is the proposed tier and direction is for verification only.
+controls.csv,A_B,text,R8 local pair decisions by key. C is the proposed tier and direction is for verification only.
+controls.csv,reuse,text,R8 local pair decisions by key. C is the proposed tier and direction is for verification only.
+controls.csv,prior_control,text,R8 local pair decisions by key. C is the proposed tier and direction is for verification only.
+controls.csv,adjudication,text,R8 local pair decisions by key. C is the proposed tier and direction is for verification only.
+controls.csv,sensitivity,text,R8 local pair decisions by key. C is the proposed tier and direction is for verification only.
+flow_edges.csv,stage,text,Historical records and the three additional leads. Reopenings transfer existing candidate IDs.
+flow_edges.csv,source_id,identifier,Historical records and the three additional leads. Reopenings transfer existing candidate IDs.
+flow_edges.csv,query_id,identifier,Historical records and the three additional leads. Reopenings transfer existing candidate IDs.
+flow_edges.csv,route,text,Historical records and the three additional leads. Reopenings transfer existing candidate IDs.
+flow_edges.csv,source_date,text,Historical records and the three additional leads. Reopenings transfer existing candidate IDs.
+flow_edges.csv,selection_report_id,identifier,Historical records and the three additional leads. Reopenings transfer existing candidate IDs.
+flow_edges.csv,discovery_return,text,Historical records and the three additional leads. Reopenings transfer existing candidate IDs.
+flow_edges.csv,adds_id,identifier,Historical records and the three additional leads. Reopenings transfer existing candidate IDs.
+flow_edges.csv,effect,text,Historical records and the three additional leads. Reopenings transfer existing candidate IDs.
+flow_edges.csv,record_type,text,Historical records and the three additional leads. Reopenings transfer existing candidate IDs.
+leads.csv,record_id,identifier,Retrospective discovery outside the historical search count.
+leads.csv,query_id,identifier,Retrospective discovery outside the historical search count.
+leads.csv,route,text,Retrospective discovery outside the historical search count.
+leads.csv,date,text,Retrospective discovery outside the historical search count.
+leads.csv,title,text,Retrospective discovery outside the historical search count.
+leads.csv,url,text,Retrospective discovery outside the historical search count.
+leads.csv,doi,text,Retrospective discovery outside the historical search count.
+leads.csv,arxiv_id,identifier,Retrospective discovery outside the historical search count.
+leads.csv,report_id,identifier,Retrospective discovery outside the historical search count.
+leads.csv,rank,text,Retrospective discovery outside the historical search count.
+leads.csv,archive_line,text,Retrospective discovery outside the historical search count.
+leads.csv,record_type,text,Retrospective discovery outside the historical search count.
+leads.csv,in_discovery,text,Retrospective discovery outside the historical search count.
+leads.csv,index_first_publication_date,text,Retrospective discovery outside the historical search count.
+policy_decisions.csv,id,text,Control rationale with opposing interpretation. See control_sources for locators.
+policy_decisions.csv,source_id,identifier,Control rationale with opposing interpretation. See control_sources for locators.
+policy_decisions.csv,rule,text,Control rationale with opposing interpretation. See control_sources for locators.
+policy_decisions.csv,decision,text,Control rationale with opposing interpretation. See control_sources for locators.
+policy_decisions.csv,evidence,text,Control rationale with opposing interpretation. See control_sources for locators.
+policy_decisions.csv,strongest_alternative,text,Control rationale with opposing interpretation. See control_sources for locators.
+policy_decisions.csv,effect_or_check,text,Control rationale with opposing interpretation. See control_sources for locators.
+rein_alternatives.csv,key,identifier,Official main value compared with official supplement. Native score units.
+rein_alternatives.csv,budget,decimal in stated units,Official main value compared with official supplement. Native score units.
+rein_alternatives.csv,arm,text,Official main value compared with official supplement. Native score units.
+rein_alternatives.csv,cell_id,identifier,Official main value compared with official supplement. Native score units.
+rein_alternatives.csv,main,text,Official main value compared with official supplement. Native score units.
+rein_alternatives.csv,alternative,text,Official main value compared with official supplement. Native score units.
+rein_alternatives.csv,locator,text,Official main value compared with official supplement. Native score units.
+roster.csv,roster_id,identifier,Historical roster group to family mapping. Rows need not have scores.
+roster.csv,family_id,identifier,Historical roster group to family mapping. Rows need not have scores.
+screen.csv,candidate,identifier,Adjudicated transfers keyed by candidate. Empty retained means excluded. Empty digest means web-only edition.
+screen.csv,arxiv,text,Adjudicated transfers keyed by candidate. Empty retained means excluded. Empty digest means web-only edition.
+screen.csv,label,text,Adjudicated transfers keyed by candidate. Empty retained means excluded. Empty digest means web-only edition.
+screen.csv,title,text,Adjudicated transfers keyed by candidate. Empty retained means excluded. Empty digest means web-only edition.
+screen.csv,doi,text,Adjudicated transfers keyed by candidate. Empty retained means excluded. Empty digest means web-only edition.
+screen.csv,prior,text,Adjudicated transfers keyed by candidate. Empty retained means excluded. Empty digest means web-only edition.
+screen.csv,decision,text,Adjudicated transfers keyed by candidate. Empty retained means excluded. Empty digest means web-only edition.
+screen.csv,retained,identifier,Adjudicated transfers keyed by candidate. Empty retained means excluded. Empty digest means web-only edition.
+screen.csv,family,identifier,Adjudicated transfers keyed by candidate. Empty retained means excluded. Empty digest means web-only edition.
+screen.csv,reason,text,Adjudicated transfers keyed by candidate. Empty retained means excluded. Empty digest means web-only edition.
+screen.csv,category,text,Adjudicated transfers keyed by candidate. Empty retained means excluded. Empty digest means web-only edition.
+screen.csv,source,text,Adjudicated transfers keyed by candidate. Empty retained means excluded. Empty digest means web-only edition.
+screen.csv,locator,text,Adjudicated transfers keyed by candidate. Empty retained means excluded. Empty digest means web-only edition.
+screen.csv,source_sha256,text,Adjudicated transfers keyed by candidate. Empty retained means excluded. Empty digest means web-only edition.
+screen.csv,edition,text,Adjudicated transfers keyed by candidate. Empty retained means excluded. Empty digest means web-only edition.
+screen.csv,source_date,text,Adjudicated transfers keyed by candidate. Empty retained means excluded. Empty digest means web-only edition.
+screen.csv,checked,text,Adjudicated transfers keyed by candidate. Empty retained means excluded. Empty digest means web-only edition.
+screen.csv,route,text,Adjudicated transfers keyed by candidate. Empty retained means excluded. Empty digest means web-only edition.
+screen.csv,records,text,Adjudicated transfers keyed by candidate. Empty retained means excluded. Empty digest means web-only edition.
+screen.csv,queries,text,Adjudicated transfers keyed by candidate. Empty retained means excluded. Empty digest means web-only edition.
+sensitivity_flags.csv,key,identifier,Predefined C restrictions by key. Token lists separated by vertical bars. Blank means no such flag.
+sensitivity_flags.csv,report_id,identifier,Predefined C restrictions by key. Token lists separated by vertical bars. Blank means no such flag.
+sensitivity_flags.csv,real_id,identifier,Predefined C restrictions by key. Token lists separated by vertical bars. Blank means no such flag.
+sensitivity_flags.csv,assisted_id,identifier,Predefined C restrictions by key. Token lists separated by vertical bars. Blank means no such flag.
+sensitivity_flags.csv,practical_only,text,Predefined C restrictions by key. Token lists separated by vertical bars. Blank means no such flag.
+sensitivity_flags.csv,direction,text,Predefined C restrictions by key. Token lists separated by vertical bars. Blank means no such flag.
+sensitivity_flags.csv,sensitivity,text,Predefined C restrictions by key. Token lists separated by vertical bars. Blank means no such flag.
+sensitivity_flags.csv,risk,text,Predefined C restrictions by key. Token lists separated by vertical bars. Blank means no such flag.
+shared_controls.csv,report_id,identifier,"Canonical reuse across reports. The origin family identifies the historical ledger assignment, not priority of publication."
+shared_controls.csv,key,identifier,"Canonical reuse across reports. The origin family identifies the historical ledger assignment, not priority of publication."
+shared_controls.csv,cell_id,identifier,"Canonical reuse across reports. The origin family identifies the historical ledger assignment, not priority of publication."
+shared_controls.csv,origin_family,text,"Canonical reuse across reports. The origin family identifies the historical ledger assignment, not priority of publication."
+shared_controls.csv,source_report,text,"Canonical reuse across reports. The origin family identifies the historical ledger assignment, not priority of publication."
+shared_controls.csv,evidence,text,"Canonical reuse across reports. The origin family identifies the historical ledger assignment, not priority of publication."

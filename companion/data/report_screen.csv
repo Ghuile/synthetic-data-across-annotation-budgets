@@ -1,0 +1,301 @@
+report_id,positive_levels,raw_arms,raw_controls,raw_assisted,broad_blocks,residual_keys,scope,notes
+SEG-DATASETDM2023,100|10600,6,3,2,1,,"Configurations screened using split, class, model, training and dose. See arm dispositions and explicit grids.",
+DET-KEM2024,477,4,2,0,1,,No positive real-only and assisted combination across this report.,
+dwibedi2017,10|40|70|100,12,5,5,2,,"Configurations screened using split, class, model, training and dose. See arm dispositions and explicit grids.",
+tremblay2018,100|1000|6000,7,3,3,1,,Real test scores used for stopping.,Real test scores used for stopping.
+kar2019,100,4,1,1,1,,One positive real budget across extracted arms.,
+shermeyer2021,10|100,6,2,2,2,,"Configurations screened using split, class, model, training and dose. See arm dispositions and explicit grids.",
+feng2024,10|25|50|75|100,10,5,5,1,,"Configurations screened using split, class, model, training and dose. See arm dispositions and explicit grids.",
+fang2024,5|10|30,12,6,6,1,,"Configurations screened using split, class, model, training and dose. See arm dispositions and explicit grids.",
+Zhang2025GenSeg,9|40|50|175|500,6,3,3,3,,"Configurations screened using split, class, model, training and dose. See arm dispositions and explicit grids.",
+Go2024Fundus,359,6,3,2,2,,One positive real budget across extracted arms.,
+Andreini2022TwoStageGAN,20,6,3,1,2,,One positive real budget across extracted arms.,Real supervision and validation contributions cannot be attributed to generation alone.
+Nazir2025DiffAug,488,4,2,2,1,,One positive real budget across extracted arms.,
+Li2025Steel,80,8,4,4,1,,One positive real budget across extracted arms.,
+SEG-RIC2016,0.25|0.33|0.3333333333333333|0.5|1|100|367,12,4,7,2,,"Table 2 repeated operating point, including an absolute rather than fractional representation.","Table 2 repeated operating point, including an absolute rather than fractional representation."
+SEG-ROS2016,200|300,32,16,16,8,,Different benchmarks or endpoints across the reported positive budget levels.,
+SEG-WU2023,1500|3000|5000|11500,16,8,6,2,,"Configurations screened using split, class, model, training and dose. See arm dispositions and explicit grids.",
+SEG-NGU2023,11500|118000,6,3,0,3,,No positive real-only and assisted combination across this report.,
+nowruzi2019,2.5|5|10|100,14,8,6,2,,"Configurations screened using split, class, model, training and dose. See arm dispositions and explicit grids.",
+xu2022,25|50|100|150,14,6,6,2,,The xView evaluation informs selection. No clean held-out endpoint for this comparison.,
+li2024,1|5|10,12,6,6,2,,Masks require supervision beyond boxes. Unlabelled target acquisition and training recipe cannot be isolated from the extra treatment in the applicable extracts.,Masks require supervision beyond boxes. Unlabelled target acquisition and training recipe cannot be isolated from the extra treatment in the applicable extracts.
+Menten2022OCTASim,32,4,2,0,1,,No positive real-only and assisted combination across this report.,
+Aranya2026SRASeg,28|56,4,2,2,1,,FIVES SRA and BCP have different semi-supervised methods and added unlabelled data.,FIVES SRA and BCP have different semi-supervised methods and added unlabelled data.
+DET-FAB2021,,48,0,0,0,,No extracted positive real budget.,
+DET-HIN2019,1200|2000|3000|4000|5000,24,15,0,3,,No positive real-only and assisted combination across this report.,
+DET-GEO2017,1|10|50|100,32,16,16,2,,"Configurations screened using split, class, model, training and dose. See arm dispositions and explicit grids.",
+SEG-KEL2024,2048|4096,6,3,1,1,,Other points concern different pretraining and rendering comparisons.,Other points concern different pretraining and rendering comparisons.
+SEG-VAR2017,,8,0,0,0,,No extracted positive real budget.,
+SEG-NEF2018,135|2575,12,6,4,2,,Different benchmarks or endpoints across the reported positive budget levels.,
+SEG-GEOSIM2021,,4,0,0,0,,No extracted positive real budget.,
+SEG-SHA2016,367|2975,4,2,2,2,,Different benchmarks or endpoints across the reported positive budget levels.,
+freemask2023,20210|118287,52,26,22,2,,Different benchmarks or endpoints across the reported positive budget levels.,
+geodiffusion2024,10|25|50|75|100,22,11,11,2,,"Configurations screened using split, class, model, training and dose. See arm dispositions and explicit grids.",
+quattrocchi2023ppe,10|25|50|75|100,30,15,15,1,,"Configurations screened using split, class, model, training and dose. See arm dispositions and explicit grids.",
+synsur2026,25|50|75|100,32,10,18,3,,"Configurations screened using split, class, model, training and dose. See arm dispositions and explicit grids.",
+SEG-FLOTZINGER2025,100,14,7,7,1,,One positive real budget across extracted arms.,"Real validation, ancillary input and endpoint alignment unresolved."
+peng-active-synthesis-2021-2024,1|2|5|10|20|50|75|100,44,22,22,3,,"Configurations screened using split, class, model, training and dose. See arm dispositions and explicit grids.",
+DET-TANG2025,,15,0,0,0,,No extracted positive real budget.,Synthetic amount varies on the affected axis. No verified common real-budget series (E9-S03).
+SEG-YE2024,1000|20210,10,5,5,1,,"Configurations screened using split, class, model, training and dose. See arm dispositions and explicit grids.",
+SEG-ROE2026,0.05|0.1|0.33|1|2975,20,6,14,1,scan-bd90f167ef54b9a,Repeated Table 4 point or distinct Table 5 experiment. Additional rounds have separate learning-rate restarts.,Repeated Table 4 point or distinct Table 5 experiment. Additional rounds have separate learning-rate restarts.
+SEG-COO2026,30,28,14,12,6,,One positive real budget across extracted arms.,
+RPT-0340d6424564d84b7d66,,18,0,0,0,,No extracted positive real budget.,
+RPT-034a4c710d2985bcd239,,98,0,0,0,,No extracted positive real budget.,
+RPT-058187d05c4bf09bcd11,,5,0,0,0,,No extracted positive real budget.,
+RPT-065ac8adef54b80c8b69,,200,0,0,0,,No extracted positive real budget.,
+RPT-067b3460691e6710aa27,25,6,2,2,1,,One positive real budget across extracted arms.,
+RPT-06b4496693c4e18afd9d,,0,0,0,0,,No exact scored pair extracted. §4–5 Figure 4 has graph-only budget-level mAP50 and validation data are used for model selection; no exact table located. Retain descriptively.,
+RPT-08ed126e8dd2ea31513c,400,3,1,1,1,,One positive real budget across extracted arms.,Shared capture sources across training and testing remain unresolved.
+RPT-0907382c68acbee69a28,,6,0,0,0,,No extracted positive real budget.,
+RPT-09fcfc1807016600ab45,,0,0,0,0,,"No exact scored pair extracted. §§2.2 and 3.2 and Figures 1/5 compare the same segmentation model with and without composition on original photographs and naturally occluded real held-out images, for RGB and hyperspectral. Eligible Dice and normalized surface Dice values are plot-only. Reported aggregate percent ranges span transformed stress tests and cannot substitute for real-test arm scores.",
+RPT-0b4ce3f10a012a7feffa,,63,0,0,0,,No extracted positive real budget.,
+RPT-0ed35f78b652df6e8b30,,72,0,0,0,,No extracted positive real budget.,
+RPT-0eeb59be6721927bff9e,,6,0,0,0,,No extracted positive real budget.,
+RPT-0f2127059df96be1fefd,1|2|5|10|20|30|40|50|60|80|100,22,11,11,1,,Unsupervised or unresolved full-real target and budget linkage.,Unsupervised or unresolved full-real target and budget linkage.
+RPT-11b3cad0b5be33736d7c,,98,0,0,0,,No extracted positive real budget.,
+RPT-138e7c1d92607ae86953,10,64,16,32,4,,One positive real budget across extracted arms.,
+RPT-14578092262d5321f595,,7,0,0,0,,No extracted positive real budget.,
+RPT-168c6dabfac7bcc193c8,1|5|10|50|100|10582,75,54,21,9,,"Configurations screened using split, class, model, training and dose. See arm dispositions and explicit grids.",
+RPT-1d27542bfffa8df7060f,506,3,1,0,1,,No positive real-only and assisted combination across this report.,
+RPT-1e302513fda0da8f0576,,15,0,0,0,,No extracted positive real budget.,
+RPT-1e6723a6b619d38fa8fc,,12,0,0,0,,No extracted positive real budget.,
+RPT-1ed9cd0293b6da5167c4,,16,0,0,0,,No extracted positive real budget.,
+RPT-1efe21bdd9f157298922,,42,0,0,0,,No extracted positive real budget.,
+RPT-1f3b29ca42aa0e025da0,10000,12,4,4,1,,One positive real budget across extracted arms.,
+RPT-1f4ef5e05ec557779fbb,,98,0,0,0,,No extracted positive real budget.,
+RPT-1fa5bbf754dd95b42e34,,16,0,0,0,,No extracted positive real budget.,
+RPT-21053065d9d1d758a46f,2.2|5|40|100,21,0,9,1,,No positive real-only and assisted combination across this report.,Adaptation controls lack a matched real-only branch.
+RPT-23d504536879054d9e9e,1000,15,3,9,1,,One positive real budget across extracted arms.,
+RPT-23d5af6f74e381419f98,,34,0,0,0,,No extracted positive real budget.,
+RPT-2450b41f3b74504e2879,11500,53,1,0,1,,No positive real-only and assisted combination across this report.,
+RPT-2480ee26fe86f1ce64b9,25|100,70,10,30,10,,Synthetic-only branch uses zero downstream real labels.,Synthetic-only branch uses zero downstream real labels.
+RPT-24ab404b9b236135ee10,,16,0,0,0,,No extracted positive real budget.,
+RPT-25556d894a074a767aed,,152,0,0,0,,No extracted positive real budget.,
+RPT-2725352b54688ba4d012,6471|24143,39,15,24,12,,Different benchmarks or endpoints across the reported positive budget levels.,
+RPT-27371be5fee8d24e018e,,16,0,0,0,,No extracted positive real budget.,
+RPT-2d9d1ee1b7716edc1206,,0,0,0,0,,"No exact scored pair extracted. Primary corrected conference report Figure 3 plots DSC yields for each source with exact baseline means only. Section 3 gives ranges of relative improvement across conditions, without exact matched arm scores for individual real splits. Baseline original results are RGB 0.83 (SD 0.10) and HSI 0.86 (SD 0.10). Verified appropriate endpoints in the open MICCAI chapter.",
+RPT-305650fade25edd4fb0a,,28,0,0,0,,No extracted positive real budget.,
+RPT-34c8cdbf6374a0ffbeb7,,12,0,0,0,,No extracted positive real budget.,
+RPT-367f20921a424cde2b3d,,15,0,0,0,,No extracted positive real budget.,
+RPT-374b77734463a91b8efe,,12,0,0,0,,No extracted positive real budget.,
+RPT-37855b804b9bff3049f3,,30,0,0,0,,No extracted positive real budget.,
+RPT-3812396f8261f39495d5,3000|4040,272,40,208,24,,Different benchmarks or endpoints across the reported positive budget levels.,
+RPT-382d8ac2c9f1085970ee,,0,0,0,0,,"No exact scored pair extracted. Sections 6.1–6.2, Figures 4–5 report curves without exact per-arm values. Body text gives approximate gaps and qualitative equivalence, which cannot encode exact paired scores.",
+RPT-39bc69ea5577a8177582,,8,0,0,0,,No extracted positive real budget.,
+RPT-3b2e0d09da8f6031b210,10|20|50|100,32,8,24,2,,"Configurations screened using split, class, model, training and dose. See arm dispositions and explicit grids.",
+RPT-3b6f8403437afd50cc17,536,60,30,0,3,,No positive real-only and assisted combination across this report.,
+RPT-3c76962348a76f1ac260,,48,0,0,0,,No extracted positive real budget.,
+RPT-3fddc52cdec149b01288,200|1600,40,10,15,2,scan-23fb24a897c6d7b|scan-41d67a1df4c9db4|scan-58c889ed4c9333d|scan-075e5ecb324b563|scan-6d79b362291caa0|scan-ce5ab3a7cce3013|scan-ec06cda6734a220|scan-29cc4276d4ff90e|scan-d72727d25dc58cf|scan-e2422ff95d37659|scan-28337e6f040263e|scan-119d8507f8ca83e|scan-47a86ee241b00c4|scan-0fcdc44f789f51c|scan-b8267a8b29877a6,Different capture protocols and annotated object sets across CL and RO. Evaluation/control compatibility not established in appraisal.,Different capture protocols and annotated object sets across CL and RO. Evaluation/control compatibility not established in appraisal.
+RPT-3feb02d25b4e991dd701,6471|10000,39,2,0,2,,No positive real-only and assisted combination across this report.,
+RPT-4565011ff4a3c88fb726,,55,0,0,0,,No extracted positive real budget.,
+RPT-475632c8a75e62888a28,307,3,1,2,1,,One positive real budget across extracted arms.,Different stage of labelled exposure without confirmed matched downstream labels.
+RPT-4832bc3716d7b283da17,,27,0,0,0,,No extracted positive real budget.,
+RPT-4cc6f219b23001262750,2975,8,4,0,2,,No positive real-only and assisted combination across this report.,
+RPT-4e0dc35b4ad5daefa5ed,,16,0,0,0,,No extracted positive real budget.,
+RPT-53639b3a27ab991ad728,,138,0,0,0,,No extracted positive real budget.,
+RPT-548bde7d6ddbc206b6b6,,25,0,0,0,,No extracted positive real budget.,
+RPT-548d2abbdbd2a6f1018d,,12,0,0,0,,No extracted positive real budget.,
+RPT-5600055429943b697cff,,60,0,0,0,,No extracted positive real budget.,
+RPT-574ddaef9b3874697c93,,0,0,0,0,,No exact scored pair extracted. §4.2 and Figure 9 are the box detection evidence. F1 values appear as graphical bars without exact text values in the accessible paper; the numerical F1 Table 2 is from a different weakly supervised task.,
+RPT-57be21d877988872596d,46|93|186|372|2975,40,3,27,2,scan-f620811a4e5b5a1|scan-707c747eb4518dd|scan-e5a1009922ebb0f|scan-541a785ab953bc3|scan-164742be4068e69|scan-183fb04f84ffe43|scan-81330a349d420f0,Adaptation-specific information and incompatible budget routing (E9-S04).,Adaptation-specific information and incompatible budget routing (E9-S04).
+RPT-5805e5638c30b4d65643,,12,0,0,0,,No extracted positive real budget.,
+RPT-58f1ec3803cdf1bd595f,,36,0,0,0,,No extracted positive real budget.,
+RPT-5dd21b5e1de636e50915,2975,94,34,0,2,,No positive real-only and assisted combination across this report.,
+RPT-61d1c67877e2ae98bbbb,,6,0,0,0,,No extracted positive real budget.,
+RPT-61edf802dea25228387a,,6,0,0,0,,No extracted positive real budget.,
+RPT-62f5d2014bbd1e3ebc7d,100,42,7,0,2,,No positive real-only and assisted combination across this report.,
+RPT-636b45624c0d915df6c9,8793,20,4,12,4,,One positive real budget across extracted arms.,"Additional defects, adaptation and training unit conflicts unresolved."
+RPT-66257fc7e933f22bd951,1|3|5|10|30,68,26,42,4,,COCO unfiltered variants retained. VOC variants conditional.,Lin Table 4 VOC training choices are conditional. Section 4.4.2 links the prompt and synthetic count to the reported VOC evaluation without a documented separate test. The matched VOC prediction filter is a separate scenario. No matched COCO filter-only control.
+RPT-6886242c2549fffd394c,10000|50000|100000,36,12,12,2,scan-496c960888dfc0d|scan-a3414fd02f3430a,"Table 5 changes unlabeled ImageNet pretraining pool, not the real downstream VOC label budget. Remove scale-miscoded fixed contrasts.","Table 5 changes unlabeled ImageNet pretraining pool, not the real downstream VOC label budget. Remove scale-miscoded fixed contrasts."
+RPT-6a18bcf60dd890b5ed17,8|60|600|6000,34,4,13,3,scan-85aeb9f79138db7|scan-a4844302294546c,Source and target training exposure differ across adaptation conditions.,Source and target training exposure differ across adaptation conditions.
+RPT-6b4abd97e334ca12871c,2975,100,50,0,5,,No positive real-only and assisted combination across this report.,
+RPT-6b8713682bb6aacfd530,,59,0,0,0,,No extracted positive real budget.,
+RPT-6ba12fdb383fbdf91c95,853|2479,132,60,72,6,,Different benchmarks or endpoints across the reported positive budget levels.,
+RPT-6c81f93ba73aab0dc9cf,,20,0,0,0,,No extracted positive real budget.,
+RPT-6d1169c396a41acac098,450,15,3,12,3,,One positive real budget across extracted arms.,
+RPT-6ffce6e94d7d2380f4be,,50,0,0,0,,No extracted positive real budget.,
+RPT-74a01bb783cff093cb7c,20,2,1,0,1,,No positive real-only and assisted combination across this report.,
+RPT-74ebfe170bf299aef0e5,,4,0,0,0,,No extracted positive real budget.,
+RPT-75a86c0c863357d93b77,,142,0,0,0,,No extracted positive real budget.,
+RPT-779ce0b320d1b51e5850,,8,0,0,0,,No extracted positive real budget.,
+RPT-78b2d7ad0427b25bd421,16|32|64|128|256|512|1024|2048|4096|8192,96,10,76,1,scan-fb5db022ceb11fc|scan-8b1dead802392fd|scan-de0a8f46ee40718|scan-20c612c83f46921|scan-eab8e5fa6292ded|scan-12a8d5e638c7c76|scan-ddf65bede0d379f|scan-7616510a6bede15|scan-97e9eb461c2b5a9|scan-8f34af1d9570613,Reported validation endpoint also used for early stopping.,Reported validation endpoint also used for early stopping.
+RPT-7b0beebde0410dbb7f9a,,15,0,0,0,,No extracted positive real budget.,
+RPT-7b0eefa9e3dcf328a3af,,44,0,0,0,,No extracted positive real budget.,
+RPT-7b1b0ed3fe4e28f632a6,,18,0,0,0,,No extracted positive real budget.,
+RPT-7c0d29a9f477017da9bc,10,32,0,0,1,,No positive real-only and assisted combination across this report.,
+RPT-817a3f6ef3293b2fd8f5,,60,0,0,0,,No extracted positive real budget.,
+RPT-84a439a1daf0751cad52,43|86,17,2,14,1,,Raw assets without confirmed synthesis or mismatched replication. See Campus study notes.,Raw assets without confirmed synthesis or mismatched replication. See Campus study notes.
+RPT-8bbbf87d2b3b520be10b,0.5|1|100,30,18,0,6,,No positive real-only and assisted combination across this report.,
+RPT-8bd1e5b8be3d68ef41c1,100000|150000|300000,17,0,6,2,,Historical raw screening covered the external asset count. Downstream labels are held at the full LVIS or COCO training split.,Four standalone LVIS Copy-Paste contrasts admitted. Other 42 LVIS contrasts conditional. Seven COCO contrasts retained.
+RPT-8ca925f3c4d955053ec9,,80,0,0,0,,No extracted positive real budget.,
+RPT-903eb752436c642bd6d6,28|30|39|43|45|54|59,23,7,0,1,,No positive real-only and assisted combination across this report.,
+RPT-90493012624ff0a0bdd6,20,16,0,8,8,,No positive real-only and assisted combination across this report.,
+RPT-9443f2621618443e1b0c,,4,0,0,0,,No extracted positive real budget.,
+RPT-991fdc08a53b22d30f69,2975|20210|118287,42,18,24,3,,Different benchmarks or endpoints across the reported positive budget levels.,
+RPT-9a185dd61d3dcc1d624a,,17,0,0,0,,No extracted positive real budget.,
+RPT-9a45232a65d14ea2e540,1450,24,4,0,2,,No positive real-only and assisted combination across this report.,
+RPT-9aaaf0ab9db79cc737e8,,40,0,0,0,,No extracted positive real budget.,
+RPT-9fd10dd3938f5ee657be,20|50|100|200|400|788,77,23,46,5,,"Configurations screened using split, class, model, training and dose. See arm dispositions and explicit grids.",
+RPT-S-00bff12a82454d9287e2,1775,40,7,0,1,,No positive real-only and assisted combination across this report.,
+RPT-S-03b57df77bc691ce5322,5215,50,20,30,1,,One positive real budget across extracted arms.,
+RPT-S-06bdb2c89fac9b5dd72f,,6,0,0,0,,No extracted positive real budget.,
+RPT-S-0849aaab1f90c7c5e3a7,10|20|30|40|50|60|70|80|90|100,48,16,30,6,,Test A selected checkpoints. Test B informed the reported mixture choice (E9-S12).,Test A selected checkpoints. Test B informed the reported mixture choice (E9-S12).
+RPT-S-0a349a6521acfab11b41,5|10|25|50|75|100|299|342,44,16,20,2,,Identical test frames across ratios not verified. Keep within-ratio evidence only.,Identical test frames across ratios not verified. Keep within-ratio evidence only.
+RPT-S-0a6b6c49d60e31cddd94,1|5|10|490,66,24,18,3,,Damage and panel labels do not establish an aligned assisted branch (E9-S05).,Damage and panel labels do not establish an aligned assisted branch (E9-S05).
+RPT-S-0bbd282c2ac04559546a,1|3|5|10,20,0,16,4,,No positive real-only and assisted combination across this report.,No matching real-only positive grid available for the series.
+RPT-S-0dda1ce1018ae690a8ba,1500|3000,6,1,4,1,,Rail training with zero real downstream inputs belongs to context.,Rail training with zero real downstream inputs belongs to context.
+RPT-S-0e5b508f99407c938444,2975,15,2,0,1,,No positive real-only and assisted combination across this report.,
+RPT-S-0e824d981f427bbdafe3,300,45,9,27,3,,One positive real budget across extracted arms.,
+RPT-S-10db266e373a3ac71e29,10|25|50|100|150|200,42,18,23,1,scan-7939778660a5ae6|scan-9695470a2392ca3|scan-20f3c7fb51c7f96|scan-040ee8f27a9a1cc,Validation images used for checkpoint selection. No untouched operating-point evaluation confirmed.,Validation images used for checkpoint selection. No untouched operating-point evaluation confirmed.
+RPT-S-11d09ad572ed0842e004,5|10|20|40|80,14,2,10,1,,Numerical coordinates unavailable. Do not infer scores from training budgets.,Numerical coordinates unavailable. Do not infer scores from training budgets.
+RPT-S-134267e137ced775126a,,84,0,0,0,,No extracted positive real budget.,
+RPT-S-13a211c54f0fa76d9431,1|5|100,5,1,2,1,,Active domain adaptation is a different intervention.,Active domain adaptation is a different intervention.
+RPT-S-142a653c9867d52d5d9f,2975,12,1,0,1,,No positive real-only and assisted combination across this report.,
+RPT-S-14c6b17ee0e0ebab4e7e,1000,30,6,0,6,,No positive real-only and assisted combination across this report.,
+RPT-S-14f7d740ac292a0c2715,,12,0,0,0,,No extracted positive real budget.,
+RPT-S-157139c8e5b8682ad82d,,55,0,0,0,,No extracted positive real budget.,
+RPT-S-15e3b3b05b4a59b5e072,256|512|1024|2048|4096|15517,48,12,36,3,,Fixed dose comparisons from Tables 2–3 cannot be extended to the distinct three-tip series in Figure 11. Use only matched budgets.,Fixed dose comparisons from Tables 2–3 cannot be extended to the distinct three-tip series in Figure 11. Use only matched budgets.
+RPT-S-17e7aa968e9c7acee556,20,30,6,12,1,,One positive real budget across extracted arms.,Incompatible or missing real downstream doses outside the 20% labelled branch.
+RPT-S-1b0ed45a61860128507a,,12,0,0,0,,No extracted positive real budget.,
+RPT-S-1c8a9a24711c0a5c984d,10553,225,200,0,25,,No positive real-only and assisted combination across this report.,
+RPT-S-1ed804afc096321f4736,200,28,8,20,4,,One positive real budget across extracted arms.,Translation or adaptation adds unbalanced target exposure.
+RPT-S-1f1693b67d59be421d7a,10582,6,4,2,1,,One positive real budget across extracted arms.,
+RPT-S-20c04682496846951e31,,110,0,0,0,,No extracted positive real budget.,
+RPT-S-213aa3440ba4cb3085d9,80000,11,7,1,1,,One positive real budget across extracted arms.,
+RPT-S-25a6515102345d1dfc17,,30,0,0,0,,No extracted positive real budget.,
+RPT-S-27246959a703bcc14c80,1|2|3|5|10,30,15,15,1,,"Configurations screened using split, class, model, training and dose. See arm dispositions and explicit grids.",
+RPT-S-2799834c536b863c5625,27|92|129|130|183|209|366|732|1464|5000,92,29,58,11,scan-d2d38bf8ee9c2a7|scan-8ed180d1c42e6c8,Additional historical pretraining and VOC pool baselines cannot be linked across papers. BDD and VOC protocols differ.,Additional historical pretraining and VOC pool baselines cannot be linked across papers. BDD and VOC protocols differ.
+RPT-S-289d961fb4277ca7de65,,150,0,0,0,,No extracted positive real budget.,
+RPT-S-28f7597b905dbb49ff13,1|5|50|200|1000|1200,61,19,20,3,,Table III target and source adaptation budgets concern different classes and real training domains. Table II analysed separately.,Table III target and source adaptation budgets concern different classes and real training domains. Table II analysed separately.
+RPT-S-292936a037324a2a1691,1|2|3|4|5,33,0,30,2,,No positive real-only and assisted combination across this report.,Fine-tuning label does not identify a compatible real-only branch (E9-S06).
+RPT-S-2b0a9f7ea75c965039fb,1|2|3|5|10|20,46,23,23,7,,Do not extend retrieval contrasts to other support splits or unverified gallery overlaps.,Do not extend retrieval contrasts to other support splits or unverified gallery overlaps.
+RPT-S-2b8ec1894516ab6668f2,5,36,12,24,1,,One positive real budget across extracted arms.,
+RPT-S-3500d6f007b779ef5a89,,0,0,0,0,,No exact scored pair extracted. Retained as bibliographic evidence of a reported synthetic-assisted versus real-only comparison on held-out data. The scope of this extraction is limited to the generic evidence design.,
+RPT-S-36552b5a0cd23cf802bf,,16,0,0,0,,No extracted positive real budget.,
+RPT-S-37c082a1b7c423c4ece8,,24,0,0,0,,No extracted positive real budget.,
+RPT-S-3a8e068d6738a8265834,1777|2975|14716,37,0,7,3,,No positive real-only and assisted combination across this report.,Adaptation without a matched positive supervised real-only reference.
+RPT-S-3b37350ecf149252dc6b,,8,0,0,0,,No extracted positive real budget.,
+RPT-S-3d47db2cc587c76e755a,,52,0,0,0,,No extracted positive real budget.,
+RPT-S-434a4e6c83a01f772613,25|50|75|100|125|150|175|200,50,32,16,2,,"Configurations screened using split, class, model, training and dose. See arm dispositions and explicit grids.",
+RPT-S-468d575acde0d6e819c1,10582,10,3,7,1,,One positive real budget across extracted arms.,
+RPT-S-4a39ab81230cefac01b0,1848,3,1,2,1,,One positive real budget across extracted arms.,
+RPT-S-4bdb86c2f96d3604e860,200,60,12,48,3,,One positive real budget across extracted arms.,
+RPT-S-4c5ce4877a52ca4c3704,,12,0,0,0,,No extracted positive real budget.,
+RPT-S-4d7b33903d251919f99a,10|25|50|100,9,4,4,1,,Hand-only detection retained. Interaction or paired object prediction is outside scope.,Hand-only detection retained. Interaction or paired object prediction is outside scope.
+RPT-S-4d8c481020c3acb190db,275|300|900|1450|2594,360,48,292,20,,"Non-generative comparison, unmatched baseline or ambiguous copy-paste scope. Keep source-specific appraisal.","Non-generative comparison, unmatched baseline or ambiguous copy-paste scope. Keep source-specific appraisal."
+RPT-S-50aa7c27cbb06adaa65a,,9,0,0,0,,No extracted positive real budget.,
+RPT-S-51e1c554bfa04e08a2e3,,492,0,0,0,,No extracted positive real budget.,
+RPT-S-54e02e65a3ad18a72f4c,1|5|10|30,154,26,24,5,,"Separate architecture, unquantified real-label dose, unmatched conventional control or unmatched test variant.","Separate architecture, unquantified real-label dose, unmatched conventional control or unmatched test variant."
+RPT-S-5baf7d58132535c4b00e,,36,0,0,0,,No extracted positive real budget.,
+RPT-S-6612b3f4d6957d23b7c2,2975,10,2,8,2,,One positive real budget across extracted arms.,"Domain adaptation, meta weighting or another target-access intervention."
+RPT-S-6889959f6fc2b2a88457,,0,0,0,0,,No exact scored pair extracted. Title is Improving Semantic Segmentation Models through Synthetic Data Generation via Diffusion Models (listed ICLR workshop display title was retained as the exact source-queue identity). Numerical per-arm mIoU unavailable without digitizing Figures 1–4; no estimates assigned.,
+RPT-S-783e13962ee5964bca4a,1500|3000|5000|10600,20,6,4,2,scan-9e13b29bce8699a,Repeated DiffuMask comparator or no compatible positive real-assisted point in the extracted design.,Repeated DiffuMask comparator or no compatible positive real-assisted point in the extracted design.
+RPT-S-78be76a553caeea964c4,10|25|50|100,9,4,4,1,,"Configurations screened using split, class, model, training and dose. See arm dispositions and explicit grids.",
+RPT-S-7b61f71e8a36332b4a1f,,80,0,0,0,,No extracted positive real budget.,
+RPT-S-850bc8a486ffe4b83dd3,,23,0,0,0,,No extracted positive real budget.,
+RPT-S-8a5578562889527846c3,,4,0,0,0,,No extracted positive real budget.,
+RPT-S-8ac55abe2e69150aca24,,3,0,0,0,,No extracted positive real budget.,
+RPT-S-91585ad9837fe194bd7a,,48,0,0,0,,No extracted positive real budget.,
+RPT-S-948851b770fad922089e,179|358|717|1434|1912|2868|3278|3824|4589|5736|7648|11473|22946,48,13,13,1,,"Configurations screened using split, class, model, training and dose. See arm dispositions and explicit grids.",
+RPT-S-96fa2d05a4b866307fe8,2975,78,30,42,2,,One positive real budget across extracted arms.,Different predictor or update objective outside the eligible configurations.
+RPT-S-98d3756a2be94c8cd079,,158,0,0,0,,No extracted positive real budget.,
+RPT-S-9b125b1ca7e3438ecfc7,,78,0,0,0,,No extracted positive real budget.,
+RPT-S-9b7d650cf1a4d08bda2a,1|19,60,12,36,12,,"Original, rotated and previously exposed frame counts are incompatible (E9-S09).","Original, rotated and previously exposed frame counts are incompatible (E9-S09)."
+RPT-S-9e18d68843863d7d20f9,20|30|50|100,16,7,9,3,scan-2705e0b4c4b9f73|scan-7d5c461ffb24e0e|scan-e3616bd6a73e265,Extra weak or unlabelled supervision is a separate semi-supervised treatment.,Extra weak or unlabelled supervision is a separate semi-supervised treatment.
+RPT-S-a06d2a7b3708b72ff4cd,16|50,20,10,10,4,scan-3865e00ccadeb1b|scan-fe40320cb6e1bc2|scan-4a1097cdbefdeb8|scan-e5f0ba9cce24771|scan-cf6498f87f46d13|scan-83b444674c6e6c2|scan-e5fe92d64109a82|scan-e156c8e95886632|scan-8689afbc32b809f|scan-2ad04ccf6ebff72,"Units count inputs to distinct supervision stages, without an aligned downstream denominator.","Units count inputs to distinct supervision stages, without an aligned downstream denominator."
+RPT-S-a0c25f7b96f62dd2cf0a,11500|118000,24,5,0,2,,No positive real-only and assisted combination across this report.,
+RPT-S-a33f40d6de67c6a3b88a,3101|3354|8760,130,28,100,6,,Additional distillation or teacher treatment cannot be attributed to the generation intervention alone.,Additional distillation or teacher treatment cannot be attributed to the generation intervention alone.
+RPT-S-a5ca6156d4a42a75031d,,96,0,0,0,,No extracted positive real budget.,
+RPT-S-a66bec77c208d0a25e31,6000,14,4,8,2,,One positive real budget across extracted arms.,
+RPT-S-a89dd8a5e81b765d45f5,0.05|0.1|0.2|0.25|0.5|0.75|1,36,6,28,2,,"Configurations screened using split, class, model, training and dose. See arm dispositions and explicit grids.",
+RPT-S-a97680ee36de80ffa21e,1|5,128,24,32,3,scan-a245fb948320d6f|scan-2b0e8a9b8c1e908|scan-d8b99aac727c6df|scan-9fd26ac26049424|scan-c9d1e2e6d4a660b|scan-1c7754e067b36cd|scan-3a3353bc03407c3|scan-b4b939fb9080c36|scan-957e1e8179e3bfa|scan-e1f27148409a79b,Only support-set augmentation at evaluation (E2-SCOPE-01).,Only support-set augmentation at evaluation (E2-SCOPE-01).
+RPT-S-abb883c69586dea77406,,30,0,0,0,,No extracted positive real budget.,
+RPT-S-ac32ed5c60f3d0df21fc,,8,0,0,0,,No extracted positive real budget.,
+RPT-S-b8e1633259e7dd2d2db6,402|2975|6471,38,12,13,3,,Different benchmarks or endpoints across the reported positive budget levels.,
+RPT-S-c0067a85cb6c88dc615f,5000|11500,12,3,6,1,,"Configurations screened using split, class, model, training and dose. See arm dispositions and explicit grids.",
+RPT-S-c19ebdaca826198bffee,200,42,6,36,6,,One positive real budget across extracted arms.,
+RPT-S-c25a1f0ef80330d1414b,10|25|50|75|100,31,13,13,3,,"Configurations screened using split, class, model, training and dose. See arm dispositions and explicit grids.",
+RPT-S-c4b529aaa385aeaf7d53,100|1000|1732,21,8,13,7,scan-532fd9b50f94be6,Additional translated labelled RGB scenes outside the matched RAW pool. Camera-specific test populations must remain distinct.,Additional translated labelled RGB scenes outside the matched RAW pool. Camera-specific test populations must remain distinct.
+RPT-S-c524bd96f63b39e1b80c,22000|120000|160000,11,0,0,1,,No positive real-only and assisted combination across this report.,Distillation controls and differing training data sources.
+RPT-S-c660d783f7b1912491be,,9,0,0,0,,No extracted positive real budget.,
+RPT-S-c79cab0580d73a356ce0,140|560,12,4,8,2,,"Configurations screened using split, class, model, training and dose. See arm dispositions and explicit grids.",
+RPT-S-c9675aa7d60c090ca0ac,,17,0,0,0,,No extracted positive real budget.,
+RPT-S-c9ab23ce00772bea6649,,44,0,0,0,,No extracted positive real budget.,
+RPT-S-cb87bb3d4d33c7b0036d,,26,0,0,0,,No extracted positive real budget.,
+RPT-S-cfba036a28af5a260c90,10|25,40,2,8,1,,Pre-optimisation or synthetic-only settings do not establish a comparable detector training budget.,Pre-optimisation or synthetic-only settings do not establish a comparable detector training budget.
+RPT-S-d24bbd5eac4432249324,44000|149000,10,4,6,1,scan-1e2ee9be545baab|scan-ee8259cef6a7701|scan-f2e76cb339704fe|scan-143dfb265a3fc25,Extra real tissue and domain-adaptation procedure exceed the matched synthesis contrast.,Extra real tissue and domain-adaptation procedure exceed the matched synthesis contrast.
+RPT-S-d98e7677d2ad093f9605,15|50|100,39,3,3,1,,"Configurations screened using split, class, model, training and dose. See arm dispositions and explicit grids.",
+RPT-S-d9a29ba93927ac93e2e7,1500|3000|5000|10600,152,37,44,3,scan-6cafe9f23b9eac0|scan-0def07bd6533c8c|scan-afedebf46682065|scan-ff198ecbabc5f08|scan-3713f9cce33e138|scan-9766134769f8e4a|scan-5ddc6ce8fd5f82c|scan-8010bf08730e9f4|scan-680bc4b4603ca0a|scan-09583511f7364d7|scan-145e87422a97b67,DiffuMask values credited to earlier work. Do not count reprinted baselines as fresh experiments. Only distinct SeeDiff rows used.,DiffuMask values credited to earlier work. Do not count reprinted baselines as fresh experiments. Only distinct SeeDiff rows used.
+RPT-S-dc3c888119c7cccf1a83,,12,0,0,0,,No extracted positive real budget.,
+RPT-S-dea73af4743a49041204,,10,0,0,0,,No extracted positive real budget.,
+RPT-S-df2117484c88d587cc62,,20,0,0,0,,No extracted positive real budget.,
+RPT-S-e0beded56dd94b7d9e41,92|183|200|232|366|463|732|925|1849,27,9,9,3,,"Configurations screened using split, class, model, training and dose. See arm dispositions and explicit grids.",
+RPT-S-e18780cf14ed6310e3f1,1|2|3|5|10|30,64,21,27,4,,"Configurations screened using split, class, model, training and dose. See arm dispositions and explicit grids.",
+RPT-S-e194a55d4e420c304038,2685,36,18,18,2,,One positive real budget across extracted arms.,
+RPT-S-e3b2222d6b0b95f8e4a3,10|20|50|2075,19,7,12,1,,Conventional random augmentation is not a synthetic treatment. Compare all generation variants to the unaugmented supervised branch.,Conventional random augmentation is not a synthetic treatment. Compare all generation variants to the unaugmented supervised branch.
+RPT-S-e74608c18b61eb8aa03f,577,18,6,6,2,,One positive real budget across extracted arms.,
+RPT-S-e7f4e10db2b78ec4aca4,3000,65,20,41,2,,One positive real budget across extracted arms.,Translation and domain adaptation alter target access.
+RPT-S-ea91a0917ebfe2705d10,,8,0,0,0,,No extracted positive real budget.,
+RPT-S-ed3566ce57a7cfdf7ff7,200|1000|10000|80000,200,32,148,13,,"Configurations screened using split, class, model, training and dose. See arm dispositions and explicit grids.",
+RPT-S-eefa4be0c4418cf725e7,1|5|10,37,12,16,1,scan-74e7deaf0472f0e|scan-a22ceb3c51984fb|scan-645505fc3a7ae1d|scan-689163b8d8e5c18,Missing reference at largest shot count or additional one-off arm without a scored reference. No anchor substitution.,Missing reference at largest shot count or additional one-off arm without a scored reference. No anchor substitution.
+RPT-S-f01b36563e21a4e58f0f,2500|3500|4500|5000,147,21,126,3,,"Replacement and addition are distinct, with replacement grouped across ratios.","Replacement and addition are distinct, with replacement grouped across ratios."
+RPT-S-f2c9f387b8f14711ce8f,5288|13917,10,4,6,2,,"Configurations screened using split, class, model, training and dose. See arm dispositions and explicit grids.",
+RPT-S-fb5ed042316bbd655a44,,31,0,0,0,,No extracted positive real budget.,
+RPT-S-feeb289d4590d1957af1,10|20|50|100|200,87,15,30,1,,"Configurations screened using split, class, model, training and dose. See arm dispositions and explicit grids.",
+RPT-a00533cba66a5085db64,8,22,0,6,2,,No positive real-only and assisted combination across this report.,
+RPT-a27e232df019a268b85f,10000,75,2,0,2,,No positive real-only and assisted combination across this report.,
+RPT-a4f6f371574647d4fe7e,150,10,2,4,2,,One positive real budget across extracted arms.,
+RPT-a7d96a48cb7e63ee3021,,19,0,0,0,,No extracted positive real budget.,
+RPT-abe5866dd61022dd0880,100,4,2,2,2,,One positive real budget across extracted arms.,Control recipe and extra source data not adequately separated.
+RPT-ac9f3195c8839c91fd04,1586,5,1,0,1,,No positive real-only and assisted combination across this report.,
+RPT-ae8439c7fdf772e55519,,3,0,0,0,,No extracted positive real budget.,
+RPT-b00c28c5677595da8ae5,1|2.5|5|100,7,1,3,1,,Active learning and domain adaptation cannot isolate synthetic training.,Active learning and domain adaptation cannot isolate synthetic training.
+RPT-b0aa14b602dd89c76b96,,42,0,0,0,,No extracted positive real budget.,
+RPT-b2daa0bcd262e3f4e585,,20,0,0,0,,No extracted positive real budget.,
+RPT-b3afc910c82db3b3596b,200|500|1000|2000|5000|10000,63,6,0,1,,No positive real-only and assisted combination across this report.,
+RPT-b85cc15917685ffdb4fc,,42,0,0,0,,No extracted positive real budget.,
+RPT-b86c39cf8b0573d0d336,,0,0,0,0,,"No exact scored pair extracted. Figure 3a–b, CAMUS real test cohort of 50 participants. It reports mean Dice over 88% at 20 network function evaluations for EDM-L64 and the best variant at 100 evaluations. The real reference and tested latent-size/sampling variants are chart-only; no exact arm pair was digitized. Binary diagnosis is out of scope.",
+RPT-ba7742b5267ce2298128,,32,0,0,0,,No extracted positive real budget.,
+RPT-ba9a713e205b22b25b05,,15,0,0,0,,No extracted positive real budget.,
+RPT-bae5525beddb445b5e38,,33,0,0,0,,No extracted positive real budget.,
+RPT-bb659c62d5939d9c8766,800|1600,18,6,10,4,,Different benchmarks or endpoints across the reported positive budget levels.,
+RPT-c07d4334b03c053d45b3,20,6,3,0,3,,No positive real-only and assisted combination across this report.,
+RPT-c1f0cc77aadaaf0f538d,1,64,24,0,8,,No positive real-only and assisted combination across this report.,
+RPT-c3bc66ec520fce8b775b,50,32,20,12,4,,One positive real budget across extracted arms.,
+RPT-c43768bdd5d8fd04bcd4,30,20,1,3,1,,One positive real budget across extracted arms.,
+RPT-c7d89643d02a2131a77d,140|2000|6000|10000,12,0,4,2,,No positive real-only and assisted combination across this report.,No compatible positive real-only reference across source domains.
+RPT-c9c86730f6db7c23f529,795|5825,258,86,86,6,,Different benchmarks or endpoints across the reported positive budget levels.,
+RPT-cb0dfbea173c3e844fe3,,64,0,0,0,,No extracted positive real budget.,
+RPT-cc3857cb6c44cd4979a6,,0,0,0,0,,"No exact scored pair extracted. §5, Figure 7 shows validation Dice for model selection; separate held-out test reports qualitative scores per strategy and proportion (Figures 8–10), not exact task-score table. Test sets vary when training fraction is changed. Retain descriptive evidence without plot approximations.",
+RPT-ccd6f7611375a18fa078,,90,0,0,0,,No extracted positive real budget.,
+RPT-d06e11dd9213632ad48f,80182,72,12,36,2,,One positive real budget across extracted arms.,
+RPT-d07629ffad9dbde187e3,,14,0,0,0,,No extracted positive real budget.,
+RPT-d2b4da4d23f2962a9860,8,36,4,20,4,,One positive real budget across extracted arms.,
+RPT-d51bafdc0faac020962d,,16,0,0,0,,No extracted positive real budget.,
+RPT-d6489fd4af9f38ecc853,16|32|64|128,588,24,360,6,,"Configurations screened using split, class, model, training and dose. See arm dispositions and explicit grids.",
+RPT-d69cedada491924b5ac7,2975|7000,18,4,0,2,,No positive real-only and assisted combination across this report.,
+RPT-d8f6d0c4de6e48406cdf,3000|6000,7,2,3,1,,"Day/night adaptation control. Different input channels across tables, mixed synthetic/real testing in Table 3.",
+RPT-d91a787fd51aa6992490,,8,0,0,0,,No extracted positive real budget.,
+RPT-db21c75b2623a71b75f7,,27,0,0,0,,No extracted positive real budget.,
+RPT-dcb5459a60e2dd34dfd1,,14,0,0,0,,No extracted positive real budget.,
+RPT-e391c321bf1c65d821b1,7616,24,3,3,1,,One positive real budget across extracted arms.,
+RPT-e6e0f9b901d6b31306a2,,134,0,0,0,,No extracted positive real budget.,
+RPT-e9007ee76cb214fef5a2,300|3000,8,2,2,1,,"Configurations screened using split, class, model, training and dose. See arm dispositions and explicit grids.",
+RPT-f061347eb15faa9c2e26,,3,0,0,0,,No extracted positive real budget.,
+RPT-f0b94dbf21409f80f764,,116,0,0,0,,No extracted positive real budget.,
+RPT-f4687dc3bf65d135b232,20|80|200|1464,38,8,20,4,,"Configurations screened using split, class, model, training and dose. See arm dispositions and explicit grids.",
+RPT-f6089dc479bf0ac278ca,488|976|2441|3661|4882,96,32,64,4,,"Configurations screened using split, class, model, training and dose. See arm dispositions and explicit grids.",
+RPT-f62eedf0e51eaf9fa3fa,,92,0,0,0,,No extracted positive real budget.,
+RPT-f83545d0632ac62759fa,10582,14,6,6,1,,One positive real budget across extracted arms.,
+RPT-f91eac2b35b4b65d82d6,67279|70000,20,4,16,2,,Different benchmarks or endpoints across the reported positive budget levels.,
+RPT-fb7c8b4310220a6e7480,,2,0,0,0,,No extracted positive real budget.,
+RPT-febc36d9d43d33a130bc,,18,0,0,0,,No extracted positive real budget.,
+RPT-ff71c697aa4ef4c4a1fe,10,15,3,12,3,,One positive real budget across extracted arms.,
+R8-Burdorf,,0,0,0,0,,R8 contextual only,"Real reference exists in plots only. Table I compares two assisted policies. Tables II–IV invert fitted power laws, including 778 versus 2,727. No exact observed real-only score for A, B or C."
+R8-CUPS,,0,0,0,0,,R8 contextual only,Semantic accuracy and mIoU appear with a supervised upper bound against an unlabelled pipeline. Positive label and copy-paste comparisons give panoptic quality. Supervised reference augmentation unclear. No common positive-budget semantic comparison.
+R8-EM-Paste,,0,0,0,0,,R8 contextual only,"VOC detection is present. Wetectron and CASD use VGG16, EM-Paste uses R50. Predictor mismatch blocks numerical comparison. AP75 controls absent."
+R8-FreeSeg,100,14,3,11,11,,R8 identified score cells only,APb is explicit detection. Compare uncalibrated pipelines with corresponding RFS controls once. MosaicOS is itself assisted. Additional fine-tuning and external images limit attribution.
+R8-Ghiasi,100,15,7,8,8,,R8 identified score cells only,COCO test-dev and VOC test separate evaluation from validation stopping. Retain LVIS under the specific fixed schedule with a stopping-risk omission check. No exact independent fractional ladder.
+R8-InsMix,16|4,17,7,10,10,,R8 identified score cells only,"Pixel Dice measures nucleus foreground, separate from object AJI. Same specified split or fold regime. Comparator provenance and exact fold alignment remain uncertain."
+R8-MosaicFusion,100,18,8,10,10,,R8 identified score cells only,Separable box AP on LVIS and V3Det. Include distinct reruns. Omit Co-DETR because the base recipe already uses copy-paste. Same-split mask sweep creates selection risk.
+R8-TMI,100,40,4,36,36,,R8 raw screening includes all 36 identified contrasts and four shared controls.,Only 12 Table 2 pairs have explicit backbones. Keep 24 inferred-backbone contrasts conditional. No change in downstream annotation budget.

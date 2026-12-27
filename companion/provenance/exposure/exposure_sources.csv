@@ -1,0 +1,39 @@
+source_key,report_id,url,format,sha256,doi,source_scope,checked
+Domain,RPT-S-2b0a9f7ea75c965039fb,https://proceedings.neurips.cc/paper_files/paper/2025/file/d8af9a23bf25dedfb32433597c462045-Paper-Conference.pdf,pdf,c9f44172c722af75a2f7f1df9771672a8611d60e8be0f1518e5956db9b928f19,10.52202/085713-4935,audit source,2026-12-12
+Domain-Supplemental,RPT-S-2b0a9f7ea75c965039fb,https://proceedings.neurips.cc/paper_files/paper/2025/file/d8af9a23bf25dedfb32433597c462045-Supplemental-Conference.zip,zip,684ba97428c27afddd95e986c98ff68dcb4f89702dfe8e77e02664d549d068a0,10.52202/085713-4935,supplement,2026-12-12
+Karam,RPT-S-c79cab0580d73a356ce0,https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2022.813050/pdf,pdf,030f7df24a43c167b18a02fa2294c495a2a7628a9fb0f87ba790f30d1d198b4e,10.3389/fpls.2022.813050,audit source,2026-12-12
+Recipe,RPT-S-a89dd8a5e81b765d45f5,https://www.mdpi.com/2076-3417/15/1/354/pdf,pdf,6b1195264aac0a0e1e18ff22e0f50676ac398a2dc38445ba4a399853631be8cb,10.3390/app15010354,audit source,2026-12-12
+ODGEN,RPT-S-ed3566ce57a7cfdf7ff7,https://proceedings.neurips.cc/paper_files/paper/2024/file/743771397cef2aa0ef497c428c3a46b7-Paper-Conference.pdf,pdf,29b3fbe0d3cbe53da418246b3969e713ec661d277d8312a5711c90c5d1b777e4,10.52202/079017-2031,audit source,2026-12-12
+2504.17076,RPT-f91eac2b35b4b65d82d6,https://arxiv.org/pdf/2504.17076,pdf,4e552caa857db3516596fd3ae2b7694d054ce51c8e23b8a841287b00c0c26c63,,audit source,2026-12-12
+2607.19535,RPT-84a439a1daf0751cad52,https://arxiv.org/pdf/2607.19535,pdf,a066c259e6154b03761531b5056ea87b64692892581b45925c251eed1185cbef,,audit source,2026-12-12
+2503.09803v1,RPT-S-a66bec77c208d0a25e31,https://arxiv.org/pdf/2503.09803v1,pdf,4263f1d8909e14c98a811903d336df7389948a68b3a35ae090a8260edc713b28,,audit source,2026-12-12
+2506.05872v2,RPT-S-2b0a9f7ea75c965039fb,https://arxiv.org/pdf/2506.05872v2,pdf,085cb45a79cb822a86ea877886882bb55df54391e04eca69d30d0be582401bee,10.52202/085713-4935,secondary version checked,2026-12-12
+2405.15199v2,RPT-S-ed3566ce57a7cfdf7ff7,https://arxiv.org/pdf/2405.15199v2,pdf,69ca514f9c1424dd0fd8518a3de0c0a334ca14e4d7c018e39d33c3c7c336f9f5,10.52202/079017-2031,secondary version checked,2026-12-12
+SynSur,synsur2026,https://arxiv.org/pdf/2604.26633v1,pdf,d634a4cb237b0675d271fef14cd6f0b8b5c8ac7999f507705752d6a97bcac11a,,audit source,2026-12-12
+SYNTHIA,SEG-ROS2016,https://openaccess.thecvf.com/content_cvpr_2016/papers/Ros_The_SYNTHIA_Dataset_CVPR_2016_paper.pdf,pdf,ddeca6b9c31f44b7b742e7e9e6c59a6d5a899ae3385d5218dd2d5f4e3b2bd680,,audit source,2026-12-12
+HazardNet,RPT-1f3b29ca42aa0e025da0,https://arxiv.org/pdf/2303.07547,pdf,6cff256052e9d0e63970974c961edf3035ffbf05e31b20444fca61b92b5f2f60,,audit source,2026-12-12
+SENSE,RPT-991fdc08a53b22d30f69,https://arxiv.org/pdf/2605.19289v1,pdf,fad3747e5fa2db50c2a9311976f57a4aea1ba27424cee08f0e55d13b6d7d7454,,audit source,2026-12-12
+Tip,RPT-S-15e3b3b05b4a59b5e072,https://www.mdpi.com/2075-4418/15/15/1926/pdf,pdf,1bc710c4e56b554315b96e18f99f3a0c96a27bf4a242c3dcfde7215760672033,10.3390/diagnostics15151926,audit source,2026-12-12
+SNIDA,RPT-S-27246959a703bcc14c80,https://openaccess.thecvf.com/content/CVPR2024/papers/Wang_SNIDA_Unlocking_Few-Shot_Object_Detection_with_Non-linear_Semantic_Decoupling_Augmentation_CVPR_2024_paper.pdf,pdf,c50cfd1db3c7d950def1f53c511d4a89bcdbfe9848d8687f3657b18ca873c18d,,audit source,2026-12-12
+Industrial,RPT-S-434a4e6c83a01f772613,https://arxiv.org/pdf/2204.07069,pdf,23bbb7f2325539e051b587220f065b2f4af241d4de2518b91b33df3eaea7331b,,audit source,2026-12-12
+Ego,RPT-S-78be76a553caeea964c4,https://arxiv.org/pdf/2204.07061v1,pdf,ad8ad4fff8629450941bcf47f65f4b11dacce1a0b695a4367274dd29917ad751,,audit source,2026-12-12
+Unbiasing,RPT-S-948851b770fad922089e,https://arxiv.org/pdf/1809.03676,pdf,aefec0b6a08df5ceb607c8a383edc292d8f6a0ad75672b579af8984f575db76c,,audit source,2026-12-12
+AdverseAlt,RPT-S-96fa2d05a4b866307fe8,https://arxiv.org/pdf/2210.05626,pdf,58d084f749b46c4c875618f21231e2a6f8b9f1f69333ee8b856b9fdfc498a91d,,audit source,2026-12-12
+Oil,RPT-S-a33f40d6de67c6a3b88a,https://arxiv.org/pdf/2412.08116v2,pdf,c9758567d9b8220402cedf2d617d5153ba9b5253756a3fc802c86301c6841b76,,audit source,2026-12-12
+DASGAN,RPT-S-d24bbd5eac4432249324,https://arxiv.org/pdf/1906.11118,pdf,4ace44510331f12bc6889461a940d772f3545112a2acacb592110c796648b23f,,audit source,2026-12-12
+Cowpea,RPT-S-eefa4be0c4418cf725e7,https://arxiv.org/pdf/2607.28796,pdf,62847e5f5aeff24d767aa02f05d1d02a0793c7fdd619fbdbb62ec17f753de22d,,audit source,2026-12-12
+CDA,RPT-f83545d0632ac62759fa,https://arxiv.org/pdf/2103.01795,pdf,80feae4600df2c1c8da167794c2f80d295e0016a5ef7353cff8fc166f6202a8a,,audit source,2026-12-12
+Richter,SEG-RIC2016,https://vladlen.info/papers/playing-for-data.pdf,pdf,a2aec0a77fe188da615d7c2e5693b23e6470f0c7da98128e71aeb9027846ffe4,,audit source,2026-12-12
+DiffuMask,SEG-WU2023,https://openaccess.thecvf.com/content/ICCV2023/papers/Wu_DiffuMask_Synthesizing_Images_with_Pixel-level_Annotations_for_Semantic_Segmentation_Using_ICCV_2023_paper.pdf,pdf,47ae6e71e949c36a46946cf91d5589d0ac5f53d8f53ab09cb5f19e873032eee1,,audit source,2026-12-12
+SegGen,SEG-YE2024,https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/01317.pdf,pdf,16df36109aec8669b4f8c51bdbfe5575bfd960be1f5495bce35db5a4d7d91324,,audit source,2026-12-12
+GenSeg-PMC,Zhang2025GenSeg,https://pmc-oa-opendata.s3.amazonaws.com/PMC12260076.1/PMC12260076.1.xml,xml,b32be529e331e53328ac3b538df73261627e16825f08d95081eda1553c644144,10.1038/s41467-025-61754-6,audit source,2026-12-12
+MetaSim,kar2019,https://openaccess.thecvf.com/content_ICCV_2019/papers/Kar_Meta-Sim_Learning_to_Generate_Synthetic_Datasets_ICCV_2019_paper.pdf,pdf,2ab1427d191517908fbbdf025f64c921c58dfe039f0815a338a24c567a92a8f2,,audit source,2026-12-12
+RarePlanes,shermeyer2021,https://openaccess.thecvf.com/content/WACV2021/papers/Shermeyer_RarePlanes_Synthetic_Data_Takes_Flight_WACV_2021_paper.pdf,pdf,9b46298927711ccf1edbef6d516278cb02ef7ebd1b9d87903c3b446b74d3b631,,audit source,2026-12-12
+EarlyStop,RPT-3fddc52cdec149b01288,https://arxiv.org/pdf/2301.01441v1,pdf,24422a132d77a0fdaa8b82676a117f3bbb2681b34d89dd2c928ecd7729153586,,audit source,2026-12-12
+Node21,RPT-f6089dc479bf0ac278ca,https://pure.uva.nl/ws/files/233416363/Nodule_Detection_and_Generation_on_Chest_X-Rays_NODE21_Challenge.pdf,pdf,f59bf2bbaf418fdcea4d0e0e161945985faed0b2c47b3653caae8931f3c74144,,audit source,2026-12-12
+FreeMask,freemask2023,https://papers.neurips.cc/paper_files/paper/2023/file/3ba7560b4c3e66d760fbdd472cf4a5a9-Paper-Conference.pdf,pdf,3b8bfafc8761a470aeae9bbaee083ad3d6b5cab7c2af5ed528f81bab7d774347,,audit source,2026-12-12
+Scenario,RPT-S-51e1c554bfa04e08a2e3,https://pmc-oa-opendata.s3.amazonaws.com/PMC13259172.1/PMC13259172.1.xml,xml,f809d3b468851c74ef90f1610151949776a18bbc8c992f9eb38d9f7e5d057387,,audit source,2026-12-12
+Roe,SEG-ROE2026,https://arxiv.org/pdf/2606.31603,pdf,93db996ffde75c91180a8f9479f96ccd9e6a8b41fdd6d2a1aa3f19334955bc03,,audit source,2026-12-12
+MetaWeight,RPT-S-6612b3f4d6957d23b7c2,https://arxiv.org/pdf/2110.01777,pdf,d6576cecab8d911a55a0ce2edbd322c1a4aa9172f105a63d069708f8c6c39df2,,audit source,2026-12-12
+Staged,RPT-b3afc910c82db3b3596b,https://arxiv.org/pdf/2511.23450v1,pdf,306b4893f3b4100fe539b8f6d3a99d2f06fa51f5a7185f6f6bd7e674e708fe09,,audit source,2026-12-12
+Baseline,RPT-S-28f7597b905dbb49ff13,https://arxiv.org/pdf/2009.10292v2,pdf,bce858a1e91ddc857e22140a4bbf7455993dcfa63bcf37a103c489cbacf55f7f,,audit source,2026-12-12

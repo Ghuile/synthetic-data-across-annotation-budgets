@@ -1,0 +1,24 @@
+{
+  "release": "ICLAMP-R8-20261227-B",
+  "cutoff": "2026-12-09",
+  "updated": "2026-12-27",
+  "target": "largest_positive_real_budget",
+  "relax_pp": [
+    "0.5",
+    "1"
+  ],
+  "stress_pp": [
+    "0",
+    "0.05",
+    "0.10",
+    "0.15",
+    "0.25",
+    "0.50",
+    "1.00"
+  ],
+  "filter_scenario": "lin-VOC-1111",
+  "input": "data/grid_observations.csv",
+  "edition": "1.0.0-rc.10",
+  "repository": "https://github.com/Ghuile/synthetic-data-and-real-annotation-budgets",
+  "title": "Synthetic Data Across Annotation Budgets"
+}

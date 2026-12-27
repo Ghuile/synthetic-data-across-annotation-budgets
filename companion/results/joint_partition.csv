@@ -1,0 +1,245 @@
+key,report_id,family,endpoint,result,original,status,bundle_result
+AeroScapes-SkyScenes-JT-Average,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,mIoU,smaller,AeroScapes-SkyScenes-JT,assessed,smaller
+AeroScapes-SkyScenes-JT-Background,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,smaller,AeroScapes-SkyScenes-JT,assessed,smaller
+AeroScapes-SkyScenes-JT-Bicycle,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,smaller,AeroScapes-SkyScenes-JT,assessed,smaller
+AeroScapes-SkyScenes-JT-Building,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,smaller,AeroScapes-SkyScenes-JT,assessed,smaller
+AeroScapes-SkyScenes-JT-Person,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,smaller,AeroScapes-SkyScenes-JT,assessed,smaller
+AeroScapes-SkyScenes-JT-Road,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,smaller,AeroScapes-SkyScenes-JT,assessed,smaller
+AeroScapes-SkyScenes-JT-Sky,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,smaller,AeroScapes-SkyScenes-JT,assessed,smaller
+AeroScapes-SkyScenes-JT-Vegetation,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,smaller,AeroScapes-SkyScenes-JT,assessed,smaller
+AeroScapes-SkyScenes-JT-Vehicle,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,smaller,AeroScapes-SkyScenes-JT,assessed,smaller
+AeroScapes-SynDrone-JT-Average,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,mIoU,smaller,AeroScapes-SynDrone-JT,assessed,smaller
+AeroScapes-SynDrone-JT-Background,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,smaller,AeroScapes-SynDrone-JT,assessed,smaller
+AeroScapes-SynDrone-JT-Bicycle,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,smaller,AeroScapes-SynDrone-JT,assessed,smaller
+AeroScapes-SynDrone-JT-Building,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,smaller,AeroScapes-SynDrone-JT,assessed,smaller
+AeroScapes-SynDrone-JT-Person,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,smaller,AeroScapes-SynDrone-JT,assessed,smaller
+AeroScapes-SynDrone-JT-Road,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,smaller,AeroScapes-SynDrone-JT,assessed,smaller
+AeroScapes-SynDrone-JT-Sky,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,smaller,AeroScapes-SynDrone-JT,assessed,smaller
+AeroScapes-SynDrone-JT-Vegetation,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,smaller,AeroScapes-SynDrone-JT,assessed,smaller
+AeroScapes-SynDrone-JT-Vehicle,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,smaller,AeroScapes-SynDrone-JT,assessed,smaller
+DAFormer-AeroScapes-SkyScenes-JT-Average,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,mIoU,smaller,DAFormer-AeroScapes-SkyScenes-JT,assessed,same
+DAFormer-AeroScapes-SkyScenes-JT-Background,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,smaller,DAFormer-AeroScapes-SkyScenes-JT,assessed,same
+DAFormer-AeroScapes-SkyScenes-JT-Bicycle,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,same,DAFormer-AeroScapes-SkyScenes-JT,assessed,same
+DAFormer-AeroScapes-SkyScenes-JT-Building,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,same,DAFormer-AeroScapes-SkyScenes-JT,assessed,same
+DAFormer-AeroScapes-SkyScenes-JT-Person,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,same,DAFormer-AeroScapes-SkyScenes-JT,assessed,same
+DAFormer-AeroScapes-SkyScenes-JT-Road,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,smaller,DAFormer-AeroScapes-SkyScenes-JT,assessed,same
+DAFormer-AeroScapes-SkyScenes-JT-Sky,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,smaller,DAFormer-AeroScapes-SkyScenes-JT,assessed,same
+DAFormer-AeroScapes-SkyScenes-JT-Vegetation,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,same,DAFormer-AeroScapes-SkyScenes-JT,assessed,same
+DAFormer-AeroScapes-SkyScenes-JT-Vehicle,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,smaller,DAFormer-AeroScapes-SkyScenes-JT,assessed,same
+DAFormer-AeroScapes-SynDrone-JT-Average,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,mIoU,smaller,DAFormer-AeroScapes-SynDrone-JT,assessed,shortfall
+DAFormer-AeroScapes-SynDrone-JT-Background,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,smaller,DAFormer-AeroScapes-SynDrone-JT,assessed,shortfall
+DAFormer-AeroScapes-SynDrone-JT-Bicycle,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,smaller,DAFormer-AeroScapes-SynDrone-JT,assessed,shortfall
+DAFormer-AeroScapes-SynDrone-JT-Building,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,same,DAFormer-AeroScapes-SynDrone-JT,assessed,shortfall
+DAFormer-AeroScapes-SynDrone-JT-Person,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,same,DAFormer-AeroScapes-SynDrone-JT,assessed,shortfall
+DAFormer-AeroScapes-SynDrone-JT-Road,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,smaller,DAFormer-AeroScapes-SynDrone-JT,assessed,shortfall
+DAFormer-AeroScapes-SynDrone-JT-Sky,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,smaller,DAFormer-AeroScapes-SynDrone-JT,assessed,shortfall
+DAFormer-AeroScapes-SynDrone-JT-Vegetation,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,shortfall,DAFormer-AeroScapes-SynDrone-JT,assessed,shortfall
+DAFormer-AeroScapes-SynDrone-JT-Vehicle,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,smaller,DAFormer-AeroScapes-SynDrone-JT,assessed,shortfall
+DAFormer-UAVid-SkyScenes-JT-Building,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,shortfall,DAFormer-UAVid-SkyScenes-JT,assessed,shortfall
+DAFormer-UAVid-SkyScenes-JT-Clutter,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,smaller,DAFormer-UAVid-SkyScenes-JT,assessed,shortfall
+DAFormer-UAVid-SkyScenes-JT-Human,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,same,DAFormer-UAVid-SkyScenes-JT,assessed,shortfall
+DAFormer-UAVid-SkyScenes-JT-Low-vegetation,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,shortfall,DAFormer-UAVid-SkyScenes-JT,assessed,shortfall
+DAFormer-UAVid-SkyScenes-JT-Road,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,shortfall,DAFormer-UAVid-SkyScenes-JT,assessed,shortfall
+DAFormer-UAVid-SkyScenes-JT-Tree,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,shortfall,DAFormer-UAVid-SkyScenes-JT,assessed,shortfall
+DAFormer-UAVid-SkyScenes-JT-Vehicle,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,shortfall,DAFormer-UAVid-SkyScenes-JT,assessed,shortfall
+DAFormer-UAVid-SynDrone-JT-Average,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,mIoU,shortfall,DAFormer-UAVid-SynDrone-JT,assessed,shortfall
+DAFormer-UAVid-SynDrone-JT-Building,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,shortfall,DAFormer-UAVid-SynDrone-JT,assessed,shortfall
+DAFormer-UAVid-SynDrone-JT-Clutter,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,same,DAFormer-UAVid-SynDrone-JT,assessed,shortfall
+DAFormer-UAVid-SynDrone-JT-Human,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,larger,DAFormer-UAVid-SynDrone-JT,assessed,shortfall
+DAFormer-UAVid-SynDrone-JT-Low-vegetation,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,same,DAFormer-UAVid-SynDrone-JT,assessed,shortfall
+DAFormer-UAVid-SynDrone-JT-Road,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,shortfall,DAFormer-UAVid-SynDrone-JT,assessed,shortfall
+DAFormer-UAVid-SynDrone-JT-Tree,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,shortfall,DAFormer-UAVid-SynDrone-JT,assessed,shortfall
+DAFormer-UAVid-SynDrone-JT-Vehicle,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,shortfall,DAFormer-UAVid-SynDrone-JT,assessed,shortfall
+MPAD-COCO-synthesis-nAP50,RPT-S-134267e137ced775126a,RPT-S-134267e137ced775126a,nAP50,smaller,MPAD-COCO,practical_bundle,smaller
+MPAD-COCO-synthesis-nAP75,RPT-S-134267e137ced775126a,RPT-S-134267e137ced775126a,nAP75,smaller,MPAD-COCO,practical_bundle,smaller
+MPAD-VOC-Set-1-synthesis-nAP50,RPT-S-134267e137ced775126a,RPT-S-134267e137ced775126a,nAP50,smaller,,no_requirement,
+MPAD-VOC-Set-2-synthesis-nAP50,RPT-S-134267e137ced775126a,RPT-S-134267e137ced775126a,nAP50,smaller,,no_requirement,
+MPAD-VOC-Set-3-synthesis-nAP50,RPT-S-134267e137ced775126a,RPT-S-134267e137ced775126a,nAP50,smaller,,no_requirement,
+MatchMask-1-1,RPT-S-e0beded56dd94b7d9e41,RPT-S-e0beded56dd94b7d9e41,mIoU,same,,no_requirement,
+MatchMask-2-1,RPT-S-e0beded56dd94b7d9e41,RPT-S-e0beded56dd94b7d9e41,mIoU,same,,no_requirement,
+ODG-Underwater-YOLOv5s-GeoDiffusion-5000-50,RPT-S-ed3566ce57a7cfdf7ff7,RPT-S-ed3566ce57a7cfdf7ff7,mAP@.50,shortfall,ODG-Underwater-YOLOv5s-GeoDiffusion-5000,assessed,shortfall
+ODG-Underwater-YOLOv5s-GeoDiffusion-5000-5095,RPT-S-ed3566ce57a7cfdf7ff7,RPT-S-ed3566ce57a7cfdf7ff7,mAP@.50:.95,shortfall,ODG-Underwater-YOLOv5s-GeoDiffusion-5000,assessed,shortfall
+ODG-Underwater-YOLOv5s-ODGENunfiltered-5000-5095,RPT-S-ed3566ce57a7cfdf7ff7,RPT-S-ed3566ce57a7cfdf7ff7,mAP@.50:.95,same,ODG-Underwater-YOLOv5s-ODGENunfiltered-5000,unassessed,unassessed
+ODG-Underwater-YOLOv5s-ReCo-5000-50,RPT-S-ed3566ce57a7cfdf7ff7,RPT-S-ed3566ce57a7cfdf7ff7,mAP@.50,shortfall,ODG-Underwater-YOLOv5s-ReCo-5000,assessed,shortfall
+ODG-Underwater-YOLOv5s-ReCo-5000-5095,RPT-S-ed3566ce57a7cfdf7ff7,RPT-S-ed3566ce57a7cfdf7ff7,mAP@.50:.95,shortfall,ODG-Underwater-YOLOv5s-ReCo-5000,assessed,shortfall
+ODG-Underwater-YOLOv7-GeoDiffusion-5000-50,RPT-S-ed3566ce57a7cfdf7ff7,RPT-S-ed3566ce57a7cfdf7ff7,mAP@.50,same,ODG-Underwater-YOLOv7-GeoDiffusion-5000,assessed,same
+ODG-Underwater-YOLOv7-GeoDiffusion-5000-5095,RPT-S-ed3566ce57a7cfdf7ff7,RPT-S-ed3566ce57a7cfdf7ff7,mAP@.50:.95,same,ODG-Underwater-YOLOv7-GeoDiffusion-5000,assessed,same
+ODG-Underwater-YOLOv7-ODGENunfiltered-5000-5095,RPT-S-ed3566ce57a7cfdf7ff7,RPT-S-ed3566ce57a7cfdf7ff7,mAP@.50:.95,same,ODG-Underwater-YOLOv7-ODGENunfiltered-5000,unassessed,unassessed
+ODG-Underwater-YOLOv7-ReCo-5000-50,RPT-S-ed3566ce57a7cfdf7ff7,RPT-S-ed3566ce57a7cfdf7ff7,mAP@.50,same,ODG-Underwater-YOLOv7-ReCo-5000,assessed,same
+ODG-Underwater-YOLOv7-ReCo-5000-5095,RPT-S-ed3566ce57a7cfdf7ff7,RPT-S-ed3566ce57a7cfdf7ff7,mAP@.50:.95,same,ODG-Underwater-YOLOv7-ReCo-5000,assessed,same
+P129-R4-MM-FNR,RPT-8ca925f3c4d955053ec9,STU-db25a2743d1949e77141,FNR,smaller,P129-R4-MM,unassessed,unassessed
+P129-R4-MM-mAP50,RPT-8ca925f3c4d955053ec9,STU-db25a2743d1949e77141,mAP50,smaller,P129-R4-MM,unassessed,unassessed
+P2-O-0cd0eab7cb26c1fd71ce15cd,RPT-S-e18780cf14ed6310e3f1,RPT-S-e18780cf14ed6310e3f1,novel AP50,smaller,,no_requirement,
+P2-O-21d7a075f5ed94a8702d337a,RPT-S-2799834c536b863c5625,RPT-S-2799834c536b863c5625,mIoU,shortfall,,no_requirement,
+P2-O-2b67243099cd95de6c8a90c7,RPT-S-2799834c536b863c5625,RPT-S-2799834c536b863c5625,mIoU,same,,no_requirement,
+P2-O-32d6f6d4f4d734fc4ca33008,RPT-S-e18780cf14ed6310e3f1,RPT-S-e18780cf14ed6310e3f1,novel AP,same,anysynth-coco-ours,assessed,same
+P2-O-47ebd1b57a0948b993a9977b,feng2024,STU-833f1ccb8d627576b911,COCO detection AP averaged over IoU per benchmark,same,,no_requirement,
+P2-O-4b2eb6c274f77335a5498856,RPT-S-2799834c536b863c5625,RPT-S-2799834c536b863c5625,mIoU,same,,no_requirement,
+P2-O-51c03892bcb71f47a9cbfb63,RPT-3b2e0d09da8f6031b210,STU-5ba73ff86172217fcefd,rare pooled AP50,same,li_tt100k_copy_paste_poisson,assessed,same
+P2-O-5279a886c08f677fb9f1b9a0,RPT-S-e18780cf14ed6310e3f1,RPT-S-e18780cf14ed6310e3f1,novel AP75,same,anysynth-coco-ours,assessed,same
+P2-O-5458a20f7af206e77d21442c,RPT-S-e18780cf14ed6310e3f1,RPT-S-e18780cf14ed6310e3f1,novel AP50,same,anysynth-coco-ours,assessed,same
+P2-O-5a7932ba44d7a3e9bdd03d5a,RPT-S-e18780cf14ed6310e3f1,RPT-S-e18780cf14ed6310e3f1,novel AP50,same,,no_requirement,
+P2-O-5afbc3062d55f6bb7a2949ef,RPT-3b2e0d09da8f6031b210,STU-5ba73ff86172217fcefd,rare macro AP50,same,li_tt100k_copy_paste_hard,assessed,same
+P2-O-70d592ef08480f584c089edd,fang2024,STU-bf273625197e1986a916,Novel-class COCO mAP,same,fang-coco-yolox,unassessed,unassessed
+P2-O-7515fa39a85b79d58a871e1a,RPT-S-e18780cf14ed6310e3f1,RPT-S-e18780cf14ed6310e3f1,novel AP75,same,anysynth-coco-acp,assessed,shortfall
+P2-O-7d6ea66bc6c87f0d9ea685cd,fang2024,STU-bf273625197e1986a916,Novel-class COCO mAP,shortfall,fang-coco-dino,assessed,shortfall
+P2-O-8f22619cda0c225d82d0d1a7,RPT-S-e18780cf14ed6310e3f1,RPT-S-e18780cf14ed6310e3f1,novel AP50,shortfall,anysynth-coco-acp,assessed,shortfall
+P2-O-a43b0807d3647353f1c20253,RPT-3b2e0d09da8f6031b210,STU-5ba73ff86172217fcefd,rare pooled AP50,same,li_tt100k_copy_paste_hard,assessed,same
+P2-O-ab4b156fc9dd82e648db9cc0,RPT-S-e18780cf14ed6310e3f1,RPT-S-e18780cf14ed6310e3f1,novel AP,same,anysynth-coco-acp,assessed,shortfall
+P2-O-b51a127088f548596c11dc4b,RPT-3b2e0d09da8f6031b210,STU-5ba73ff86172217fcefd,rare macro AP50,same,li_tt100k_copy_paste_poisson,assessed,same
+P2-O-ecbce0870f1f70fb1fa8c9e2,RPT-S-2799834c536b863c5625,RPT-S-2799834c536b863c5625,mIoU,same,,no_requirement,
+P2-O-f08545694e24e91c24366592,RPT-S-2799834c536b863c5625,RPT-S-2799834c536b863c5625,mIoU,shortfall,,no_requirement,
+P2-O-f708c14b1170dff09e639a11,RPT-S-2799834c536b863c5625,RPT-S-2799834c536b863c5625,mIoU,same,,no_requirement,
+P2-O-f969dce92cd65f31a66ecd39,RPT-S-e18780cf14ed6310e3f1,RPT-S-e18780cf14ed6310e3f1,novel AP50,smaller,,no_requirement,
+P267-RareMask-AP-4plus4,RPT-cb0dfbea173c3e844fe3,STU-43993c210172c6a0dad2,box mAP,smaller,,no_requirement,
+PART-1-1,RPT-S-d98e7677d2ad093f9605,RPT-S-d98e7677d2ad093f9605,mIoU,same,,no_requirement,
+R7-P095-LD-APb,RPT-548bde7d6ddbc206b6b6,STU-cb3a01195356e5047948,box AP,same,,no_requirement,
+ReCon-1-1,RPT-S-54e02e65a3ad18a72f4c,RPT-S-54e02e65a3ad18a72f4c,mAP at IoU 0.50:0.95,same,,no_requirement,
+ReCon-1-2,RPT-S-54e02e65a3ad18a72f4c,RPT-S-54e02e65a3ad18a72f4c,mAP at IoU 0.50:0.95,same,,no_requirement,
+ReCon-1-3,RPT-S-54e02e65a3ad18a72f4c,RPT-S-54e02e65a3ad18a72f4c,mAP at IoU 0.50:0.95,same,,no_requirement,
+Recipe-scratch-replace-F1,RPT-S-a89dd8a5e81b765d45f5,RPT-S-a89dd8a5e81b765d45f5,Precision,shortfall,Recipe-scratch-replace,assessed,shortfall
+Recipe-scratch-replace-F2,RPT-S-a89dd8a5e81b765d45f5,RPT-S-a89dd8a5e81b765d45f5,Recall,shortfall,Recipe-scratch-replace,assessed,shortfall
+Recipe-scratch-replace-F3,RPT-S-a89dd8a5e81b765d45f5,RPT-S-a89dd8a5e81b765d45f5,Table 5 performance field 3 (apparent F1),shortfall,Recipe-scratch-replace,assessed,shortfall
+Recipe-scratch-replace-F4,RPT-S-a89dd8a5e81b765d45f5,RPT-S-a89dd8a5e81b765d45f5,Table 5 performance field 4 (apparent mAP50),shortfall,Recipe-scratch-replace,assessed,shortfall
+Recipe-scratch-replace-F5,RPT-S-a89dd8a5e81b765d45f5,RPT-S-a89dd8a5e81b765d45f5,Table 5 performance field 5 (apparent mAP50:95),shortfall,Recipe-scratch-replace,assessed,shortfall
+Recipe-transfer-replace-F1,RPT-S-a89dd8a5e81b765d45f5,RPT-S-a89dd8a5e81b765d45f5,Precision,shortfall,Recipe-transfer-replace,assessed,shortfall
+Recipe-transfer-replace-F2,RPT-S-a89dd8a5e81b765d45f5,RPT-S-a89dd8a5e81b765d45f5,Recall,shortfall,Recipe-transfer-replace,assessed,shortfall
+Recipe-transfer-replace-F3,RPT-S-a89dd8a5e81b765d45f5,RPT-S-a89dd8a5e81b765d45f5,Table 5 performance field 3 (apparent F1),shortfall,Recipe-transfer-replace,assessed,shortfall
+Recipe-transfer-replace-F4,RPT-S-a89dd8a5e81b765d45f5,RPT-S-a89dd8a5e81b765d45f5,Table 5 performance field 4 (apparent mAP50),shortfall,Recipe-transfer-replace,assessed,shortfall
+Recipe-transfer-replace-F5,RPT-S-a89dd8a5e81b765d45f5,RPT-S-a89dd8a5e81b765d45f5,Table 5 performance field 5 (apparent mAP50:95),shortfall,Recipe-transfer-replace,assessed,shortfall
+Rein-UAVid-SkyScenes-JT-Building,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,shortfall,Rein-UAVid-SkyScenes-JT,assessed,shortfall
+Rein-UAVid-SkyScenes-JT-Clutter,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,shortfall,Rein-UAVid-SkyScenes-JT,assessed,shortfall
+Rein-UAVid-SkyScenes-JT-Human,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,shortfall,Rein-UAVid-SkyScenes-JT,assessed,shortfall
+Rein-UAVid-SkyScenes-JT-Low-vegetation,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,same,Rein-UAVid-SkyScenes-JT,assessed,shortfall
+Rein-UAVid-SkyScenes-JT-Road,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,shortfall,Rein-UAVid-SkyScenes-JT,assessed,shortfall
+Rein-UAVid-SkyScenes-JT-Tree,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,shortfall,Rein-UAVid-SkyScenes-JT,assessed,shortfall
+Rein-UAVid-SkyScenes-JT-Vehicle,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,smaller,Rein-UAVid-SkyScenes-JT,assessed,shortfall
+SkyScenes-1-1,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,mIoU,smaller,UAVid-SkyScenes-JT,assessed,smaller
+SkyScenes-2-1,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,mIoU,shortfall,DAFormer-UAVid-SkyScenes-JT,assessed,shortfall
+SkyScenes-3-1,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,mIoU,shortfall,Rein-UAVid-SkyScenes-JT,assessed,shortfall
+UAVid-SkyScenes-JT-Building,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,smaller,UAVid-SkyScenes-JT,assessed,smaller
+UAVid-SkyScenes-JT-Clutter,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,smaller,UAVid-SkyScenes-JT,assessed,smaller
+UAVid-SkyScenes-JT-Human,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,smaller,UAVid-SkyScenes-JT,assessed,smaller
+UAVid-SkyScenes-JT-Low-vegetation,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,smaller,UAVid-SkyScenes-JT,assessed,smaller
+UAVid-SkyScenes-JT-Road,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,smaller,UAVid-SkyScenes-JT,assessed,smaller
+UAVid-SkyScenes-JT-Tree,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,smaller,UAVid-SkyScenes-JT,assessed,smaller
+UAVid-SkyScenes-JT-Vehicle,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,smaller,UAVid-SkyScenes-JT,assessed,smaller
+UAVid-SynDrone-JT-Average,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,mIoU,smaller,UAVid-SynDrone-JT,assessed,shortfall
+UAVid-SynDrone-JT-Building,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,shortfall,UAVid-SynDrone-JT,assessed,shortfall
+UAVid-SynDrone-JT-Clutter,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,smaller,UAVid-SynDrone-JT,assessed,shortfall
+UAVid-SynDrone-JT-Human,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,smaller,UAVid-SynDrone-JT,assessed,shortfall
+UAVid-SynDrone-JT-Low-vegetation,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,smaller,UAVid-SynDrone-JT,assessed,shortfall
+UAVid-SynDrone-JT-Road,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,same,UAVid-SynDrone-JT,assessed,shortfall
+UAVid-SynDrone-JT-Tree,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,same,UAVid-SynDrone-JT,assessed,shortfall
+UAVid-SynDrone-JT-Vehicle,RPT-S-feeb289d4590d1957af1,RPT-S-feeb289d4590d1957af1,class IoU,smaller,UAVid-SynDrone-JT,assessed,shortfall
+anysynth-coco-gligen-ap,RPT-S-e18780cf14ed6310e3f1,RPT-S-e18780cf14ed6310e3f1,novel AP,same,anysynth-coco-gligen,assessed,same
+anysynth-coco-gligen-ap50,RPT-S-e18780cf14ed6310e3f1,RPT-S-e18780cf14ed6310e3f1,novel AP50,same,anysynth-coco-gligen,assessed,same
+anysynth-coco-gligen-ap75,RPT-S-e18780cf14ed6310e3f1,RPT-S-e18780cf14ed6310e3f1,novel AP75,same,anysynth-coco-gligen,assessed,same
+anysynth-coco-instdiff-ap,RPT-S-e18780cf14ed6310e3f1,RPT-S-e18780cf14ed6310e3f1,novel AP,same,anysynth-coco-instdiff,assessed,same
+anysynth-coco-instdiff-ap50,RPT-S-e18780cf14ed6310e3f1,RPT-S-e18780cf14ed6310e3f1,novel AP50,same,anysynth-coco-instdiff,assessed,same
+anysynth-coco-instdiff-ap75,RPT-S-e18780cf14ed6310e3f1,RPT-S-e18780cf14ed6310e3f1,novel AP75,same,anysynth-coco-instdiff,assessed,same
+anysynth-coco-llm-nofilter-ap,RPT-S-e18780cf14ed6310e3f1,RPT-S-e18780cf14ed6310e3f1,novel AP,same,anysynth-coco-llm-nofilter,assessed,same
+anysynth-coco-llm-nofilter-ap50,RPT-S-e18780cf14ed6310e3f1,RPT-S-e18780cf14ed6310e3f1,novel AP50,same,anysynth-coco-llm-nofilter,assessed,same
+anysynth-coco-llm-nofilter-ap75,RPT-S-e18780cf14ed6310e3f1,RPT-S-e18780cf14ed6310e3f1,novel AP75,same,anysynth-coco-llm-nofilter,assessed,same
+anysynth-coco-llm-position-ap,RPT-S-e18780cf14ed6310e3f1,RPT-S-e18780cf14ed6310e3f1,novel AP,same,anysynth-coco-llm-position,assessed,same
+anysynth-coco-llm-position-ap50,RPT-S-e18780cf14ed6310e3f1,RPT-S-e18780cf14ed6310e3f1,novel AP50,same,anysynth-coco-llm-position,assessed,same
+anysynth-coco-llm-position-ap75,RPT-S-e18780cf14ed6310e3f1,RPT-S-e18780cf14ed6310e3f1,novel AP75,same,anysynth-coco-llm-position,assessed,same
+anysynth-coco-llm-quality-ap,RPT-S-e18780cf14ed6310e3f1,RPT-S-e18780cf14ed6310e3f1,novel AP,same,anysynth-coco-llm-quality,assessed,same
+anysynth-coco-llm-quality-ap50,RPT-S-e18780cf14ed6310e3f1,RPT-S-e18780cf14ed6310e3f1,novel AP50,same,anysynth-coco-llm-quality,assessed,same
+anysynth-coco-llm-quality-ap75,RPT-S-e18780cf14ed6310e3f1,RPT-S-e18780cf14ed6310e3f1,novel AP75,same,anysynth-coco-llm-quality,assessed,same
+anysynth-coco-llm-raw-ap,RPT-S-e18780cf14ed6310e3f1,RPT-S-e18780cf14ed6310e3f1,novel AP,shortfall,anysynth-coco-llm-raw,assessed,shortfall
+anysynth-coco-llm-raw-ap50,RPT-S-e18780cf14ed6310e3f1,RPT-S-e18780cf14ed6310e3f1,novel AP50,shortfall,anysynth-coco-llm-raw,assessed,shortfall
+anysynth-coco-llm-raw-ap75,RPT-S-e18780cf14ed6310e3f1,RPT-S-e18780cf14ed6310e3f1,novel AP75,shortfall,anysynth-coco-llm-raw,assessed,shortfall
+anysynth-coco-random-ap,RPT-S-e18780cf14ed6310e3f1,RPT-S-e18780cf14ed6310e3f1,novel AP,same,anysynth-coco-random,assessed,same
+anysynth-coco-random-ap50,RPT-S-e18780cf14ed6310e3f1,RPT-S-e18780cf14ed6310e3f1,novel AP50,same,anysynth-coco-random,assessed,same
+anysynth-coco-random-ap75,RPT-S-e18780cf14ed6310e3f1,RPT-S-e18780cf14ed6310e3f1,novel AP75,same,anysynth-coco-random,assessed,same
+cowpea-r3-1-3,RPT-S-eefa4be0c4418cf725e7,RPT-S-eefa4be0c4418cf725e7,mAP@50,same,,no_requirement,
+cowpea-r3-1-4,RPT-S-eefa4be0c4418cf725e7,RPT-S-eefa4be0c4418cf725e7,mAP@50,same,,no_requirement,
+cowpea-r3-3-2,RPT-S-eefa4be0c4418cf725e7,RPT-S-eefa4be0c4418cf725e7,mAP@50,shortfall,,no_requirement,
+cowpea-r3-3-3,RPT-S-eefa4be0c4418cf725e7,RPT-S-eefa4be0c4418cf725e7,mAP@50,same,,no_requirement,
+cowpea-r3-4-2,RPT-S-eefa4be0c4418cf725e7,RPT-S-eefa4be0c4418cf725e7,mAP@50,smaller,,no_requirement,
+cowpea-r3-4-3,RPT-S-eefa4be0c4418cf725e7,RPT-S-eefa4be0c4418cf725e7,mAP@50,same,,no_requirement,
+cowpea-r3-4-4,RPT-S-eefa4be0c4418cf725e7,RPT-S-eefa4be0c4418cf725e7,mAP@50,same,,no_requirement,
+cowpea-r3-4-5,RPT-S-eefa4be0c4418cf725e7,RPT-S-eefa4be0c4418cf725e7,mAP@50,smaller,,no_requirement,
+fang-coco-dino-ap50,fang2024,STU-bf273625197e1986a916,Novel-class AP50,shortfall,fang-coco-dino,assessed,shortfall
+fang-coco-dino-ap75,fang2024,STU-bf273625197e1986a916,Novel-class AP75,shortfall,fang-coco-dino,assessed,shortfall
+fang-coco-dino-large,fang2024,STU-bf273625197e1986a916,Novel-class AP large,same,,no_requirement,
+fang-coco-dino-medium,fang2024,STU-bf273625197e1986a916,Novel-class AP medium,shortfall,,no_requirement,
+fang-coco-dino-small,fang2024,STU-bf273625197e1986a916,Novel-class AP small,shortfall,,no_requirement,
+fang-coco-yolox-ap50,fang2024,STU-bf273625197e1986a916,Novel-class AP50,same,fang-coco-yolox,unassessed,unassessed
+fang-coco-yolox-canny-ap50,fang2024,STU-bf273625197e1986a916,Novel-class AP50,shortfall,fang-coco-yolox-canny,assessed,shortfall
+fang-coco-yolox-canny-ap75,fang2024,STU-bf273625197e1986a916,Novel-class AP75,shortfall,fang-coco-yolox-canny,assessed,shortfall
+fang-coco-yolox-canny-large,fang2024,STU-bf273625197e1986a916,Novel-class AP large,same,,no_requirement,
+fang-coco-yolox-canny-map,fang2024,STU-bf273625197e1986a916,Novel-class COCO mAP,shortfall,fang-coco-yolox-canny,assessed,shortfall
+fang-coco-yolox-canny-medium,fang2024,STU-bf273625197e1986a916,Novel-class AP medium,same,,no_requirement,
+fang-coco-yolox-canny-small,fang2024,STU-bf273625197e1986a916,Novel-class AP small,shortfall,,no_requirement,
+fang-coco-yolox-filter-10-ap50,fang2024,STU-bf273625197e1986a916,Novel-class AP50,same,,no_requirement,
+fang-coco-yolox-filter-10-map,fang2024,STU-bf273625197e1986a916,Novel-class COCO mAP,same,,no_requirement,
+fang-coco-yolox-filter-20-ap50,fang2024,STU-bf273625197e1986a916,Novel-class AP50,same,,no_requirement,
+fang-coco-yolox-filter-20-map,fang2024,STU-bf273625197e1986a916,Novel-class COCO mAP,same,,no_requirement,
+fang-coco-yolox-filter-50-ap50,fang2024,STU-bf273625197e1986a916,Novel-class AP50,same,,no_requirement,
+fang-coco-yolox-filter-50-map,fang2024,STU-bf273625197e1986a916,Novel-class COCO mAP,same,,no_requirement,
+fang-coco-yolox-filter-off-ap50,fang2024,STU-bf273625197e1986a916,Novel-class AP50,shortfall,,no_requirement,
+fang-coco-yolox-filter-off-map,fang2024,STU-bf273625197e1986a916,Novel-class COCO mAP,same,,no_requirement,
+fang-coco-yolox-pbe-ap50,fang2024,STU-bf273625197e1986a916,Novel-class AP50,shortfall,fang-coco-yolox-pbe,assessed,shortfall
+fang-coco-yolox-pbe-ap75,fang2024,STU-bf273625197e1986a916,Novel-class AP75,same,fang-coco-yolox-pbe,assessed,shortfall
+fang-coco-yolox-pbe-large,fang2024,STU-bf273625197e1986a916,Novel-class AP large,same,,no_requirement,
+fang-coco-yolox-pbe-map,fang2024,STU-bf273625197e1986a916,Novel-class COCO mAP,same,fang-coco-yolox-pbe,assessed,shortfall
+fang-coco-yolox-pbe-medium,fang2024,STU-bf273625197e1986a916,Novel-class AP medium,same,,no_requirement,
+fang-coco-yolox-pbe-small,fang2024,STU-bf273625197e1986a916,Novel-class AP small,same,,no_requirement,
+fang-coco-yolox-scribble-ap50,fang2024,STU-bf273625197e1986a916,Novel-class AP50,shortfall,fang-coco-yolox-scribble,assessed,shortfall
+fang-coco-yolox-scribble-ap75,fang2024,STU-bf273625197e1986a916,Novel-class AP75,same,fang-coco-yolox-scribble,assessed,shortfall
+fang-coco-yolox-scribble-large,fang2024,STU-bf273625197e1986a916,Novel-class AP large,same,,no_requirement,
+fang-coco-yolox-scribble-map,fang2024,STU-bf273625197e1986a916,Novel-class COCO mAP,shortfall,fang-coco-yolox-scribble,assessed,shortfall
+fang-coco-yolox-scribble-medium,fang2024,STU-bf273625197e1986a916,Novel-class AP medium,shortfall,,no_requirement,
+fang-coco-yolox-scribble-small,fang2024,STU-bf273625197e1986a916,Novel-class AP small,shortfall,,no_requirement,
+fang-coco-yolox-sdinpaint-ap50,fang2024,STU-bf273625197e1986a916,Novel-class AP50,shortfall,fang-coco-yolox-sdinpaint,assessed,shortfall
+fang-coco-yolox-sdinpaint-ap75,fang2024,STU-bf273625197e1986a916,Novel-class AP75,same,fang-coco-yolox-sdinpaint,assessed,shortfall
+fang-coco-yolox-sdinpaint-large,fang2024,STU-bf273625197e1986a916,Novel-class AP large,same,,no_requirement,
+fang-coco-yolox-sdinpaint-map,fang2024,STU-bf273625197e1986a916,Novel-class COCO mAP,same,fang-coco-yolox-sdinpaint,assessed,shortfall
+fang-coco-yolox-sdinpaint-medium,fang2024,STU-bf273625197e1986a916,Novel-class AP medium,same,,no_requirement,
+fang-coco-yolox-sdinpaint-small,fang2024,STU-bf273625197e1986a916,Novel-class AP small,same,,no_requirement,
+fang-coco-yolox-uniformer-ap50,fang2024,STU-bf273625197e1986a916,Novel-class AP50,shortfall,fang-coco-yolox-uniformer,assessed,shortfall
+fang-coco-yolox-uniformer-ap75,fang2024,STU-bf273625197e1986a916,Novel-class AP75,same,fang-coco-yolox-uniformer,assessed,shortfall
+fang-coco-yolox-uniformer-large,fang2024,STU-bf273625197e1986a916,Novel-class AP large,same,,no_requirement,
+fang-coco-yolox-uniformer-map,fang2024,STU-bf273625197e1986a916,Novel-class COCO mAP,same,fang-coco-yolox-uniformer,assessed,shortfall
+fang-coco-yolox-uniformer-medium,fang2024,STU-bf273625197e1986a916,Novel-class AP medium,shortfall,,no_requirement,
+fang-coco-yolox-uniformer-small,fang2024,STU-bf273625197e1986a916,Novel-class AP small,same,,no_requirement,
+lin-COCO-1100,RPT-66257fc7e933f22bd951,STU-ac8aafa33c0b87a1540e,AP50,same,lin-COCO-1100,singleton,
+lin-COCO-1110,RPT-66257fc7e933f22bd951,STU-ac8aafa33c0b87a1540e,AP50,same,lin-COCO-1110,singleton,
+nowruzi-BDD-7D-mixed-car-precision,nowruzi2019,STU-7a0bbcda520729c5dd6d,Threshold-averaged precision,shortfall,nowruzi-BDD-7D-mixed-car,assessed,shortfall
+nowruzi-BDD-7D-mixed-car-recall,nowruzi2019,STU-7a0bbcda520729c5dd6d,Threshold-averaged recall,shortfall,nowruzi-BDD-7D-mixed-car,assessed,shortfall
+nowruzi-BDD-7D-mixed-person-precision,nowruzi2019,STU-7a0bbcda520729c5dd6d,Threshold-averaged precision,smaller,nowruzi-BDD-7D-mixed-person,assessed,smaller
+nowruzi-BDD-7D-mixed-person-recall,nowruzi2019,STU-7a0bbcda520729c5dd6d,Threshold-averaged recall,smaller,nowruzi-BDD-7D-mixed-person,assessed,smaller
+nowruzi-BDD-CARLA-mixed-car-precision,nowruzi2019,STU-7a0bbcda520729c5dd6d,Threshold-averaged precision,shortfall,nowruzi-BDD-CARLA-mixed-car,assessed,shortfall
+nowruzi-BDD-CARLA-mixed-car-recall,nowruzi2019,STU-7a0bbcda520729c5dd6d,Threshold-averaged recall,shortfall,nowruzi-BDD-CARLA-mixed-car,assessed,shortfall
+nowruzi-BDD-CARLA-mixed-person-precision,nowruzi2019,STU-7a0bbcda520729c5dd6d,Threshold-averaged precision,shortfall,nowruzi-BDD-CARLA-mixed-person,assessed,shortfall
+nowruzi-BDD-CARLA-mixed-person-recall,nowruzi2019,STU-7a0bbcda520729c5dd6d,Threshold-averaged recall,shortfall,nowruzi-BDD-CARLA-mixed-person,assessed,shortfall
+nowruzi-BDD-P4B-mixed-car-precision,nowruzi2019,STU-7a0bbcda520729c5dd6d,Threshold-averaged precision,shortfall,nowruzi-BDD-P4B-mixed-car,assessed,shortfall
+nowruzi-BDD-P4B-mixed-car-recall,nowruzi2019,STU-7a0bbcda520729c5dd6d,Threshold-averaged recall,shortfall,nowruzi-BDD-P4B-mixed-car,assessed,shortfall
+nowruzi-BDD-P4B-mixed-person-precision,nowruzi2019,STU-7a0bbcda520729c5dd6d,Threshold-averaged precision,smaller,nowruzi-BDD-P4B-mixed-person,assessed,smaller
+nowruzi-BDD-P4B-mixed-person-recall,nowruzi2019,STU-7a0bbcda520729c5dd6d,Threshold-averaged recall,smaller,nowruzi-BDD-P4B-mixed-person,assessed,smaller
+nowruzi-KC-7D-mixed-car-precision,nowruzi2019,STU-7a0bbcda520729c5dd6d,Threshold-averaged precision,shortfall,nowruzi-KC-7D-mixed-car,assessed,shortfall
+nowruzi-KC-7D-mixed-car-recall,nowruzi2019,STU-7a0bbcda520729c5dd6d,Threshold-averaged recall,shortfall,nowruzi-KC-7D-mixed-car,assessed,shortfall
+nowruzi-KC-7D-mixed-person-precision,nowruzi2019,STU-7a0bbcda520729c5dd6d,Threshold-averaged precision,smaller,nowruzi-KC-7D-mixed-person,assessed,smaller
+nowruzi-KC-7D-mixed-person-recall,nowruzi2019,STU-7a0bbcda520729c5dd6d,Threshold-averaged recall,smaller,nowruzi-KC-7D-mixed-person,assessed,smaller
+nowruzi-KC-CARLA-mixed-car-precision,nowruzi2019,STU-7a0bbcda520729c5dd6d,Threshold-averaged precision,shortfall,nowruzi-KC-CARLA-mixed-car,assessed,shortfall
+nowruzi-KC-CARLA-mixed-car-recall,nowruzi2019,STU-7a0bbcda520729c5dd6d,Threshold-averaged recall,shortfall,nowruzi-KC-CARLA-mixed-car,assessed,shortfall
+nowruzi-KC-CARLA-mixed-person-precision,nowruzi2019,STU-7a0bbcda520729c5dd6d,Threshold-averaged precision,smaller,nowruzi-KC-CARLA-mixed-person,assessed,shortfall
+nowruzi-KC-CARLA-mixed-person-recall,nowruzi2019,STU-7a0bbcda520729c5dd6d,Threshold-averaged recall,shortfall,nowruzi-KC-CARLA-mixed-person,assessed,shortfall
+nowruzi-KC-P4B-mixed-car-precision,nowruzi2019,STU-7a0bbcda520729c5dd6d,Threshold-averaged precision,shortfall,nowruzi-KC-P4B-mixed-car,assessed,shortfall
+nowruzi-KC-P4B-mixed-car-recall,nowruzi2019,STU-7a0bbcda520729c5dd6d,Threshold-averaged recall,shortfall,nowruzi-KC-P4B-mixed-car,assessed,shortfall
+nowruzi-KC-P4B-mixed-person-precision,nowruzi2019,STU-7a0bbcda520729c5dd6d,Threshold-averaged precision,smaller,nowruzi-KC-P4B-mixed-person,assessed,shortfall
+nowruzi-KC-P4B-mixed-person-recall,nowruzi2019,STU-7a0bbcda520729c5dd6d,Threshold-averaged recall,shortfall,nowruzi-KC-P4B-mixed-person,assessed,shortfall
+nowruzi-NS-7D-mixed-car-precision,nowruzi2019,STU-7a0bbcda520729c5dd6d,Threshold-averaged precision,shortfall,nowruzi-NS-7D-mixed-car,assessed,shortfall
+nowruzi-NS-7D-mixed-car-recall,nowruzi2019,STU-7a0bbcda520729c5dd6d,Threshold-averaged recall,shortfall,nowruzi-NS-7D-mixed-car,assessed,shortfall
+nowruzi-NS-7D-mixed-person-precision,nowruzi2019,STU-7a0bbcda520729c5dd6d,Threshold-averaged precision,smaller,nowruzi-NS-7D-mixed-person,assessed,shortfall
+nowruzi-NS-7D-mixed-person-recall,nowruzi2019,STU-7a0bbcda520729c5dd6d,Threshold-averaged recall,shortfall,nowruzi-NS-7D-mixed-person,assessed,shortfall
+nowruzi-NS-CARLA-mixed-car-precision,nowruzi2019,STU-7a0bbcda520729c5dd6d,Threshold-averaged precision,shortfall,nowruzi-NS-CARLA-mixed-car,assessed,shortfall
+nowruzi-NS-CARLA-mixed-car-recall,nowruzi2019,STU-7a0bbcda520729c5dd6d,Threshold-averaged recall,shortfall,nowruzi-NS-CARLA-mixed-car,assessed,shortfall
+nowruzi-NS-CARLA-mixed-person-precision,nowruzi2019,STU-7a0bbcda520729c5dd6d,Threshold-averaged precision,shortfall,nowruzi-NS-CARLA-mixed-person,assessed,shortfall
+nowruzi-NS-CARLA-mixed-person-recall,nowruzi2019,STU-7a0bbcda520729c5dd6d,Threshold-averaged recall,shortfall,nowruzi-NS-CARLA-mixed-person,assessed,shortfall
+nowruzi-NS-P4B-mixed-car-precision,nowruzi2019,STU-7a0bbcda520729c5dd6d,Threshold-averaged precision,shortfall,nowruzi-NS-P4B-mixed-car,assessed,shortfall
+nowruzi-NS-P4B-mixed-car-recall,nowruzi2019,STU-7a0bbcda520729c5dd6d,Threshold-averaged recall,shortfall,nowruzi-NS-P4B-mixed-car,assessed,shortfall
+nowruzi-NS-P4B-mixed-person-precision,nowruzi2019,STU-7a0bbcda520729c5dd6d,Threshold-averaged precision,shortfall,nowruzi-NS-P4B-mixed-person,assessed,shortfall
+nowruzi-NS-P4B-mixed-person-recall,nowruzi2019,STU-7a0bbcda520729c5dd6d,Threshold-averaged recall,shortfall,nowruzi-NS-P4B-mixed-person,assessed,shortfall

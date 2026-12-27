@@ -1,0 +1,8 @@
+bundle,keys,original,six_endpoint,real_min,assisted_min
+fang-coco-yolox,P2-O-70d592ef08480f584c089edd|fang-coco-yolox-ap50|fang-coco-yolox-ap75|fang-coco-yolox-small|fang-coco-yolox-medium|fang-coco-yolox-large,unassessed,unassessed,,
+fang-coco-dino,P2-O-7d6ea66bc6c87f0d9ea685cd|fang-coco-dino-ap50|fang-coco-dino-ap75|fang-coco-dino-small|fang-coco-dino-medium|fang-coco-dino-large,shortfall,shortfall,30,
+fang-coco-yolox-sdinpaint,fang-coco-yolox-sdinpaint-ap50|fang-coco-yolox-sdinpaint-ap75|fang-coco-yolox-sdinpaint-map|fang-coco-yolox-sdinpaint-small|fang-coco-yolox-sdinpaint-medium|fang-coco-yolox-sdinpaint-large,shortfall,shortfall,30,
+fang-coco-yolox-pbe,fang-coco-yolox-pbe-ap50|fang-coco-yolox-pbe-ap75|fang-coco-yolox-pbe-map|fang-coco-yolox-pbe-small|fang-coco-yolox-pbe-medium|fang-coco-yolox-pbe-large,shortfall,shortfall,30,
+fang-coco-yolox-canny,fang-coco-yolox-canny-ap50|fang-coco-yolox-canny-ap75|fang-coco-yolox-canny-map|fang-coco-yolox-canny-small|fang-coco-yolox-canny-medium|fang-coco-yolox-canny-large,shortfall,shortfall,30,
+fang-coco-yolox-uniformer,fang-coco-yolox-uniformer-ap50|fang-coco-yolox-uniformer-ap75|fang-coco-yolox-uniformer-map|fang-coco-yolox-uniformer-small|fang-coco-yolox-uniformer-medium|fang-coco-yolox-uniformer-large,shortfall,shortfall,30,
+fang-coco-yolox-scribble,fang-coco-yolox-scribble-ap50|fang-coco-yolox-scribble-ap75|fang-coco-yolox-scribble-map|fang-coco-yolox-scribble-small|fang-coco-yolox-scribble-medium|fang-coco-yolox-scribble-large,shortfall,shortfall,30,

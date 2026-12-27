@@ -1,0 +1,17 @@
+cff-version: "1.2.0"
+message: "Cite the author, title, version and snapshot identifier. Cite the primary studies separately."
+type: software
+title: "Synthetic Data Across Annotation Budgets"
+version: "1.0.0-rc.10"
+authors:
+  - family-names: Nikolaou
+    given-names: Vasileios
+    affiliation: London South Bank University
+    orcid: "https://orcid.org/0009-0004-9436-2789"
+keywords:
+  - synthetic data
+  - annotation budgets
+  - object detection
+  - semantic segmentation
+  - evidence synthesis
+abstract: "Numerical analysis of performance and measured real annotation budgets in object detection and semantic segmentation."

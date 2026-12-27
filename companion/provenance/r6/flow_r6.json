@@ -1,0 +1,101 @@
+{
+  "R6_delta": {
+    "R5_contributors": 109,
+    "additional_C_pairs": 757,
+    "additional_grid_rows": 854,
+    "candidates": 0,
+    "complete": 7,
+    "current_contributors_before_other_exclusions": 129,
+    "current_families_before_other_exclusions": 128,
+    "departed": [
+      "RPT-S-f2c9f387b8f14711ce8f",
+      "SEG-ROE2026"
+    ],
+    "discovery": 0,
+    "entered": [
+      "Andreini2022TwoStageGAN",
+      "Aranya2026SRASeg",
+      "RPT-636b45624c0d915df6c9",
+      "RPT-8bd1e5b8be3d68ef41c1",
+      "RPT-903eb752436c642bd6d6",
+      "RPT-S-03b57df77bc691ce5322",
+      "RPT-S-0a6b6c49d60e31cddd94",
+      "RPT-S-134267e137ced775126a",
+      "RPT-S-3500d6f007b779ef5a89",
+      "RPT-S-a06d2a7b3708b72ff4cd",
+      "RPT-a4f6f371574647d4fe7e",
+      "RPT-c3bc66ec520fce8b775b",
+      "SEG-FLOTZINGER2025"
+    ],
+    "families": 0,
+    "historical_ids": 138,
+    "inaccessible": 0,
+    "new_quantitative_reports": 20,
+    "partial": 131,
+    "previous_contributors": 98,
+    "previously_prioritised": 56,
+    "recovered": 0,
+    "reports": 0,
+    "retrieval_rechecks": 5,
+    "unlinked_hits_outside_flow": 143,
+    "unlinked_requests": 8,
+    "verified_utc": "2026-12-22"
+  },
+  "candidate_path": {
+    "assessed": 498,
+    "duplicate_versions_early": 106,
+    "duplicate_versions_late": 5,
+    "excluded_early": 465,
+    "excluded_full": 201,
+    "families": 290,
+    "included_preparation": 297,
+    "reports": 292,
+    "sought": 503,
+    "unretrieved": 5
+  },
+  "detection_update": {
+    "added": 1,
+    "captured": 2,
+    "linked": 1,
+    "reclassified": 1
+  },
+  "families": 290,
+  "final_publication_cutoff": "2026-12-09",
+  "full_text_assessed": 498,
+  "full_text_primary_exclusion_crosswalk": {
+    "no common held-out real outcome": 11,
+    "no eligible comparator": 41,
+    "no eligible synthetic training intervention": 56,
+    "no primary experimental report": 5,
+    "task, modality or endpoint out of scope": 88
+  },
+  "human_independent_double_screening_recorded": false,
+  "original_candidates": 1071,
+  "original_date": "2026-12-09",
+  "original_discovery_records": 1260,
+  "original_screening": {
+    "duplicate_version": 106,
+    "full_text_excluded": 199,
+    "included": 297,
+    "report_not_retrieved": 6,
+    "title_abstract_excluded": 463
+  },
+  "preparation": {
+    "already_extracted": 40,
+    "descriptive_only": 19,
+    "duplicate_version": 5,
+    "extracted": 233
+  },
+  "reports": 292,
+  "unlinked_exact_title_retrievals": 15,
+  "update_date": "2026-12-12",
+  "updated_candidates": 1074,
+  "updated_discovery_records": 1264,
+  "updated_screening": {
+    "duplicate_version": 106,
+    "full_text_excluded": 201,
+    "included": 297,
+    "report_not_retrieved": 5,
+    "title_abstract_excluded": 465
+  }
+}

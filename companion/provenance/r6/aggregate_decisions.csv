@@ -1,0 +1,109 @@
+joint,population,requirement,scenario,real_min,assisted_min,result,decision_changed,minimum_changed
+AeroScapes-SkyScenes-FT,practical only,mean only,selected,50,25,smaller,0,0
+AeroScapes-SkyScenes-FT,practical only,mean only,alternative printed supplement means,50,25,smaller,0,0
+AeroScapes-SkyScenes-FT,practical only,mean only,diagnostic class means,50,25,smaller,0,0
+AeroScapes-SkyScenes-FT,practical only,all endpoints,selected,100,50,smaller,0,0
+AeroScapes-SkyScenes-FT,practical only,all endpoints,alternative printed supplement means,100,50,smaller,0,0
+AeroScapes-SkyScenes-FT,practical only,all endpoints,diagnostic class means,100,50,smaller,0,0
+AeroScapes-SkyScenes-JT,qualified,mean only,selected,50,5,smaller,0,0
+AeroScapes-SkyScenes-JT,qualified,mean only,alternative printed supplement means,50,5,smaller,0,0
+AeroScapes-SkyScenes-JT,qualified,mean only,diagnostic class means,50,5,smaller,0,0
+AeroScapes-SkyScenes-JT,qualified,all endpoints,selected,100,25,smaller,0,0
+AeroScapes-SkyScenes-JT,qualified,all endpoints,alternative printed supplement means,100,25,smaller,0,0
+AeroScapes-SkyScenes-JT,qualified,all endpoints,diagnostic class means,100,25,smaller,0,0
+AeroScapes-SynDrone-FT,practical only,mean only,selected,50,25,smaller,0,0
+AeroScapes-SynDrone-FT,practical only,mean only,alternative printed supplement means,50,25,smaller,0,0
+AeroScapes-SynDrone-FT,practical only,mean only,diagnostic class means,50,25,smaller,0,0
+AeroScapes-SynDrone-FT,practical only,all endpoints,selected,100,50,smaller,0,0
+AeroScapes-SynDrone-FT,practical only,all endpoints,alternative printed supplement means,100,50,smaller,0,0
+AeroScapes-SynDrone-FT,practical only,all endpoints,diagnostic class means,100,50,smaller,0,0
+AeroScapes-SynDrone-JT,qualified,mean only,selected,50,10,smaller,0,0
+AeroScapes-SynDrone-JT,qualified,mean only,alternative printed supplement means,50,10,smaller,0,0
+AeroScapes-SynDrone-JT,qualified,mean only,diagnostic class means,50,10,smaller,0,0
+AeroScapes-SynDrone-JT,qualified,all endpoints,selected,100,10,smaller,0,0
+AeroScapes-SynDrone-JT,qualified,all endpoints,alternative printed supplement means,100,10,smaller,0,0
+AeroScapes-SynDrone-JT,qualified,all endpoints,diagnostic class means,100,10,smaller,0,0
+DAFormer-AeroScapes-SkyScenes-FT,practical only,mean only,selected,100,50,smaller,0,0
+DAFormer-AeroScapes-SkyScenes-FT,practical only,mean only,alternative printed supplement means,100,50,smaller,0,0
+DAFormer-AeroScapes-SkyScenes-FT,practical only,mean only,diagnostic class means,100,50,smaller,0,0
+DAFormer-AeroScapes-SkyScenes-FT,practical only,all endpoints,selected,100,,shortfall,0,0
+DAFormer-AeroScapes-SkyScenes-FT,practical only,all endpoints,alternative printed supplement means,100,,shortfall,0,0
+DAFormer-AeroScapes-SkyScenes-FT,practical only,all endpoints,diagnostic class means,100,,shortfall,0,0
+DAFormer-AeroScapes-SkyScenes-JT,qualified,mean only,selected,100,50,smaller,0,0
+DAFormer-AeroScapes-SkyScenes-JT,qualified,mean only,alternative printed supplement means,100,50,smaller,0,0
+DAFormer-AeroScapes-SkyScenes-JT,qualified,mean only,diagnostic class means,100,50,smaller,0,0
+DAFormer-AeroScapes-SkyScenes-JT,qualified,all endpoints,selected,100,100,same,0,0
+DAFormer-AeroScapes-SkyScenes-JT,qualified,all endpoints,alternative printed supplement means,100,100,same,0,0
+DAFormer-AeroScapes-SkyScenes-JT,qualified,all endpoints,diagnostic class means,100,100,same,0,0
+DAFormer-AeroScapes-SynDrone-FT,practical only,mean only,selected,100,,shortfall,0,0
+DAFormer-AeroScapes-SynDrone-FT,practical only,mean only,alternative printed supplement means,100,,shortfall,0,0
+DAFormer-AeroScapes-SynDrone-FT,practical only,mean only,diagnostic class means,100,,shortfall,0,0
+DAFormer-AeroScapes-SynDrone-FT,practical only,all endpoints,selected,100,,shortfall,0,0
+DAFormer-AeroScapes-SynDrone-FT,practical only,all endpoints,alternative printed supplement means,100,,shortfall,0,0
+DAFormer-AeroScapes-SynDrone-FT,practical only,all endpoints,diagnostic class means,100,,shortfall,0,0
+DAFormer-AeroScapes-SynDrone-JT,qualified,mean only,selected,100,25,smaller,0,0
+DAFormer-AeroScapes-SynDrone-JT,qualified,mean only,alternative printed supplement means,100,25,smaller,0,0
+DAFormer-AeroScapes-SynDrone-JT,qualified,mean only,diagnostic class means,100,25,smaller,0,0
+DAFormer-AeroScapes-SynDrone-JT,qualified,all endpoints,selected,100,,shortfall,0,0
+DAFormer-AeroScapes-SynDrone-JT,qualified,all endpoints,alternative printed supplement means,100,,shortfall,0,0
+DAFormer-AeroScapes-SynDrone-JT,qualified,all endpoints,diagnostic class means,100,,shortfall,0,0
+DAFormer-UAVid-SkyScenes-FT,practical only,mean only,selected,200,100,smaller,0,0
+DAFormer-UAVid-SkyScenes-FT,practical only,mean only,alternative printed supplement means,200,100,smaller,0,0
+DAFormer-UAVid-SkyScenes-FT,practical only,mean only,diagnostic class means,200,100,smaller,0,0
+DAFormer-UAVid-SkyScenes-FT,practical only,all endpoints,selected,200,200,same,0,0
+DAFormer-UAVid-SkyScenes-FT,practical only,all endpoints,alternative printed supplement means,200,200,same,0,0
+DAFormer-UAVid-SkyScenes-FT,practical only,all endpoints,diagnostic class means,200,200,same,0,0
+DAFormer-UAVid-SkyScenes-JT,qualified,mean only,selected,200,,shortfall,0,0
+DAFormer-UAVid-SkyScenes-JT,qualified,mean only,alternative printed supplement means,200,,shortfall,0,0
+DAFormer-UAVid-SkyScenes-JT,qualified,mean only,diagnostic class means,200,,shortfall,0,0
+DAFormer-UAVid-SkyScenes-JT,qualified,all endpoints,selected,200,,shortfall,0,0
+DAFormer-UAVid-SkyScenes-JT,qualified,all endpoints,alternative printed supplement means,200,,shortfall,0,0
+DAFormer-UAVid-SkyScenes-JT,qualified,all endpoints,diagnostic class means,200,,shortfall,0,0
+DAFormer-UAVid-SynDrone-FT,practical only,mean only,selected,200,100,smaller,0,0
+DAFormer-UAVid-SynDrone-FT,practical only,mean only,alternative printed supplement means,200,100,smaller,0,0
+DAFormer-UAVid-SynDrone-FT,practical only,mean only,diagnostic class means,200,100,smaller,0,0
+DAFormer-UAVid-SynDrone-FT,practical only,all endpoints,selected,200,200,same,0,0
+DAFormer-UAVid-SynDrone-FT,practical only,all endpoints,alternative printed supplement means,200,200,same,0,0
+DAFormer-UAVid-SynDrone-FT,practical only,all endpoints,diagnostic class means,200,200,same,0,0
+DAFormer-UAVid-SynDrone-JT,qualified,mean only,selected,200,,shortfall,0,0
+DAFormer-UAVid-SynDrone-JT,qualified,mean only,alternative printed supplement means,200,,shortfall,0,0
+DAFormer-UAVid-SynDrone-JT,qualified,mean only,diagnostic class means,200,,shortfall,0,0
+DAFormer-UAVid-SynDrone-JT,qualified,all endpoints,selected,200,,shortfall,0,0
+DAFormer-UAVid-SynDrone-JT,qualified,all endpoints,alternative printed supplement means,200,,shortfall,0,0
+DAFormer-UAVid-SynDrone-JT,qualified,all endpoints,diagnostic class means,200,,shortfall,0,0
+Rein-UAVid-SkyScenes-FT,practical only,mean only,selected,200,200,same,0,0
+Rein-UAVid-SkyScenes-FT,practical only,mean only,alternative printed supplement means,200,200,same,0,0
+Rein-UAVid-SkyScenes-FT,practical only,mean only,diagnostic class means,200,200,same,0,0
+Rein-UAVid-SkyScenes-FT,practical only,all endpoints,selected,200,,shortfall,0,0
+Rein-UAVid-SkyScenes-FT,practical only,all endpoints,alternative printed supplement means,200,,shortfall,0,0
+Rein-UAVid-SkyScenes-FT,practical only,all endpoints,diagnostic class means,200,,shortfall,0,0
+Rein-UAVid-SkyScenes-JT,qualified,mean only,selected,200,,shortfall,0,0
+Rein-UAVid-SkyScenes-JT,qualified,mean only,alternative printed supplement means,200,,shortfall,0,0
+Rein-UAVid-SkyScenes-JT,qualified,mean only,diagnostic class means,200,,shortfall,0,0
+Rein-UAVid-SkyScenes-JT,qualified,all endpoints,selected,200,,shortfall,0,0
+Rein-UAVid-SkyScenes-JT,qualified,all endpoints,alternative printed supplement means,200,,shortfall,0,0
+Rein-UAVid-SkyScenes-JT,qualified,all endpoints,diagnostic class means,200,,shortfall,0,0
+UAVid-SkyScenes-FT,practical only,mean only,selected,200,100,smaller,0,0
+UAVid-SkyScenes-FT,practical only,mean only,alternative printed supplement means,200,100,smaller,0,0
+UAVid-SkyScenes-FT,practical only,mean only,diagnostic class means,200,100,smaller,0,0
+UAVid-SkyScenes-FT,practical only,all endpoints,selected,200,200,same,0,0
+UAVid-SkyScenes-FT,practical only,all endpoints,alternative printed supplement means,200,200,same,0,0
+UAVid-SkyScenes-FT,practical only,all endpoints,diagnostic class means,200,200,same,0,0
+UAVid-SkyScenes-JT,qualified,mean only,selected,200,100,smaller,0,0
+UAVid-SkyScenes-JT,qualified,mean only,alternative printed supplement means,200,100,smaller,0,0
+UAVid-SkyScenes-JT,qualified,mean only,diagnostic class means,200,100,smaller,0,0
+UAVid-SkyScenes-JT,qualified,all endpoints,selected,200,100,smaller,0,0
+UAVid-SkyScenes-JT,qualified,all endpoints,alternative printed supplement means,200,100,smaller,0,0
+UAVid-SkyScenes-JT,qualified,all endpoints,diagnostic class means,200,100,smaller,0,0
+UAVid-SynDrone-FT,practical only,mean only,selected,200,200,same,0,0
+UAVid-SynDrone-FT,practical only,mean only,alternative printed supplement means,200,200,same,0,0
+UAVid-SynDrone-FT,practical only,mean only,diagnostic class means,200,200,same,0,0
+UAVid-SynDrone-FT,practical only,all endpoints,selected,200,,shortfall,0,0
+UAVid-SynDrone-FT,practical only,all endpoints,alternative printed supplement means,200,,shortfall,0,0
+UAVid-SynDrone-FT,practical only,all endpoints,diagnostic class means,200,,shortfall,0,0
+UAVid-SynDrone-JT,qualified,mean only,selected,200,100,smaller,0,0
+UAVid-SynDrone-JT,qualified,mean only,alternative printed supplement means,200,100,smaller,0,0
+UAVid-SynDrone-JT,qualified,mean only,diagnostic class means,200,100,smaller,0,0
+UAVid-SynDrone-JT,qualified,all endpoints,selected,200,,shortfall,0,0
+UAVid-SynDrone-JT,qualified,all endpoints,alternative printed supplement means,200,,shortfall,0,0
+UAVid-SynDrone-JT,qualified,all endpoints,diagnostic class means,200,,shortfall,0,0

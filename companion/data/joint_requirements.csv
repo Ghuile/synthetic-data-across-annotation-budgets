@@ -1,0 +1,7 @@
+report_id,benchmark,minimum_endpoints,source,rationale
+SEG-DATASETDM2023,Pascal VOC 2012,21,Table 4,Five sampled class columns cannot establish the twenty-class intersection with the mean.
+SEG-WU2023,PASCAL VOC 2012,21,Table 1,Thirteen class columns plus the mean. Require the missing seven.
+RPT-S-783e13962ee5964bca4a,PASCAL VOC 2012,21,Table 2,Thirteen class columns plus the mean. Require the missing seven.
+RPT-S-d9a29ba93927ac93e2e7,PASCAL VOC 2012,21,Table 1,Ten class columns plus the mean. Require the missing ten.
+RPT-S-feeb289d4590d1957af1,UAVid,8,Tables 15 and 17 and 19,Mean and seven class endpoints.
+RPT-S-feeb289d4590d1957af1,AeroScapes,9,Tables 16 and 18,Mean and eight class endpoints.

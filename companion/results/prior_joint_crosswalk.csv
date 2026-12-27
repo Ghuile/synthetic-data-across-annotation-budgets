@@ -1,0 +1,15 @@
+prior_outcome,old_grid,current_key,current_grid,result,current_components
+P2-O-147a8a932ce3e06976a5c50e,nowruzi-bdd-p4b-car,nowruzi-BDD-P4B-mixed-car-precision,nowruzi-BDD-P4B-mixed-car,shortfall,nowruzi-BDD-P4B-mixed-car-precision|nowruzi-BDD-P4B-mixed-car-recall
+P2-O-32d6f6d4f4d734fc4ca33008,anysynth-coco-ours,P2-O-32d6f6d4f4d734fc4ca33008,anysynth-coco-ours,same,P2-O-32d6f6d4f4d734fc4ca33008|P2-O-5279a886c08f677fb9f1b9a0|P2-O-5458a20f7af206e77d21442c
+P2-O-51c03892bcb71f47a9cbfb63,li_tt100k_copy_paste_poisson,P2-O-51c03892bcb71f47a9cbfb63,li_tt100k_copy_paste_poisson,same,P2-O-51c03892bcb71f47a9cbfb63|P2-O-b51a127088f548596c11dc4b
+P2-O-5279a886c08f677fb9f1b9a0,anysynth-coco-ours,P2-O-5279a886c08f677fb9f1b9a0,anysynth-coco-ours,same,P2-O-32d6f6d4f4d734fc4ca33008|P2-O-5279a886c08f677fb9f1b9a0|P2-O-5458a20f7af206e77d21442c
+P2-O-5458a20f7af206e77d21442c,anysynth-coco-ours,P2-O-5458a20f7af206e77d21442c,anysynth-coco-ours,same,P2-O-32d6f6d4f4d734fc4ca33008|P2-O-5279a886c08f677fb9f1b9a0|P2-O-5458a20f7af206e77d21442c
+P2-O-5afbc3062d55f6bb7a2949ef,li_tt100k_copy_paste_hard,P2-O-5afbc3062d55f6bb7a2949ef,li_tt100k_copy_paste_hard,same,P2-O-5afbc3062d55f6bb7a2949ef|P2-O-a43b0807d3647353f1c20253
+P2-O-60968d8ce42cf3f0c3104e93,nowruzi-bdd-synscapes-person,nowruzi-BDD-7D-mixed-person-precision,nowruzi-BDD-7D-mixed-person,smaller,nowruzi-BDD-7D-mixed-person-precision|nowruzi-BDD-7D-mixed-person-recall
+P2-O-70d592ef08480f584c089edd,fang-coco-yolox,P2-O-70d592ef08480f584c089edd,fang-coco-yolox,unassessed,P2-O-70d592ef08480f584c089edd|fang-coco-yolox-ap50|fang-coco-yolox-ap75
+P2-O-7515fa39a85b79d58a871e1a,anysynth-coco-acp,P2-O-7515fa39a85b79d58a871e1a,anysynth-coco-acp,shortfall,P2-O-7515fa39a85b79d58a871e1a|P2-O-8f22619cda0c225d82d0d1a7|P2-O-ab4b156fc9dd82e648db9cc0
+P2-O-7d6ea66bc6c87f0d9ea685cd,fang-coco-dino,P2-O-7d6ea66bc6c87f0d9ea685cd,fang-coco-dino,shortfall,P2-O-7d6ea66bc6c87f0d9ea685cd|fang-coco-dino-ap50|fang-coco-dino-ap75
+P2-O-8f22619cda0c225d82d0d1a7,anysynth-coco-acp,P2-O-8f22619cda0c225d82d0d1a7,anysynth-coco-acp,shortfall,P2-O-7515fa39a85b79d58a871e1a|P2-O-8f22619cda0c225d82d0d1a7|P2-O-ab4b156fc9dd82e648db9cc0
+P2-O-a43b0807d3647353f1c20253,li_tt100k_copy_paste_hard,P2-O-a43b0807d3647353f1c20253,li_tt100k_copy_paste_hard,same,P2-O-5afbc3062d55f6bb7a2949ef|P2-O-a43b0807d3647353f1c20253
+P2-O-ab4b156fc9dd82e648db9cc0,anysynth-coco-acp,P2-O-ab4b156fc9dd82e648db9cc0,anysynth-coco-acp,shortfall,P2-O-7515fa39a85b79d58a871e1a|P2-O-8f22619cda0c225d82d0d1a7|P2-O-ab4b156fc9dd82e648db9cc0
+P2-O-b51a127088f548596c11dc4b,li_tt100k_copy_paste_poisson,P2-O-b51a127088f548596c11dc4b,li_tt100k_copy_paste_poisson,same,P2-O-51c03892bcb71f47a9cbfb63|P2-O-b51a127088f548596c11dc4b

@@ -1,0 +1,5 @@
+key,version,budget,value,target,real_min,assisted_min,real_id,assisted_id,result,saving_pct,real_at_pass,B,C
+SkyScenes-3-1,archival,50,75.07,76.55,200,,RPT-S-feeb289d4590d1957af1-C015-A01,,shortfall,,no pass,False,gain
+SkyScenes-3-1,appendix,50,75.08,76.55,200,,RPT-S-feeb289d4590d1957af1-C015-A01,,shortfall,,no pass,False,gain
+SkyScenes-3-2,archival,10,70.07,76.55,200,200,RPT-S-feeb289d4590d1957af1-C015-A01,RPT-S-feeb289d4590d1957af1-C015-A03,same,0,yes,True,gain
+SkyScenes-3-2,appendix,10,70.7,76.55,200,200,RPT-S-feeb289d4590d1957af1-C015-A01,RPT-S-feeb289d4590d1957af1-C015-A03,same,0,yes,True,gain
